@@ -1,0 +1,448 @@
+# Chapter: Week 14 - Giving and Receiving Feedback
+# Phrases for commenting on a coworker's work kindly and clearly, and for asking
+# for and accepting feedback without getting defensive.
+# Structure: Praise -> Suggest -> Encourage (the "feedback sandwich").
+meta:
+  id: feedback
+  title:
+    en: "Giving and Receiving Feedback"
+    ja: "フィードバックを伝える・受ける"
+    zh: "給回饋與接受回饋"
+  description:
+    en: "Comment on work kindly and clearly: What worked well, One thing I'd change, Have you considered. Also how to ask for feedback and take it well."
+    ja: "相手の仕事に、やさしくはっきり意見を言う。What worked well、One thing I'd change、Have you considered。意見の求め方と受け止め方も学びます。"
+    zh: "客氣又清楚地給意見：What worked well、One thing I'd change、Have you considered，也學怎麼請別人給回饋、怎麼接受。"
+  icon: "rate_review"
+  order: 14
+  level: intermediate
+
+words:
+  - id: feedback-sandwich
+    word:
+      en: "Praise → Suggest → Encourage"
+      ja: "ほめる → 提案する → 励ます"
+      zh: "先肯定 → 再建議 → 最後鼓勵"
+    reading: "PRAYZ, suh-JEST, en-KUR-ij"
+    phonetic: "/preɪz səˈdʒest ɪnˈkɜːrɪdʒ/"
+    description:
+      en: "The 'feedback sandwich': start with something good, suggest one change, then end on a positive note. Be specific in all three parts."
+      ja: "「サンドイッチ型」の伝え方。良い点から始め、改善案を1つ出し、前向きに締める。3つとも具体的に。"
+      zh: "「三明治回饋法」：先講優點，再提一個修改建議，最後用鼓勵收尾。三個部分都要講具體。"
+    sentence:
+      en: "The data was clear. Maybe shorten the intro. Overall, it's a strong start."
+      ja: "データはわかりやすかったです。導入は短くしてもいいかも。全体的に、いい出だしです。"
+      zh: "數據很清楚。開場也許可以短一點。整體來說，是很好的開始。"
+
+  - id: can-i-give-you-some-feedback
+    word:
+      en: "can I give you some feedback"
+      ja: "少し意見を言ってもいいですか"
+      zh: "我可以給你一點回饋嗎"
+    reading: "kan ay GIV yoo sum FEED-bak"
+    phonetic: "/kæn aɪ ɡɪv juː sʌm ˈfiːdbæk/"
+    description:
+      en: "Ask before you comment, so the other person is ready to listen. 'Feedback' is uncountable. ✗ a feedback → ✓ some feedback."
+      ja: "意見を言う前に一言聞くと、相手も聞く準備ができる。feedback は数えられない名詞。✗ a feedback → ✓ some feedback"
+      zh: "給意見前先問一聲，讓對方有心理準備。feedback 是不可數名詞。✗ a feedback → ✓ some feedback"
+    sentence:
+      en: "Can I give you some feedback on your presentation?"
+      ja: "プレゼンについて少し意見を言ってもいいですか？"
+      zh: "關於你的簡報，我可以給你一點回饋嗎？"
+
+  - id: what-worked-well
+    word:
+      en: "what worked well"
+      ja: "良かった点は"
+      zh: "做得好的地方是"
+    reading: "wut WURKT WEL"
+    phonetic: "/wʌt wɜːrkt wel/"
+    description:
+      en: "A clear way to start with the good part. Say 'What worked well was...' and name one specific thing."
+      ja: "良い点から切り出す言い方。What worked well was... のあとに、具体的なことを1つ挙げる。"
+      zh: "先講優點的清楚開頭。用 What worked well was...，後面講一個具體的地方。"
+    sentence:
+      en: "What worked well was the customer example at the beginning."
+      ja: "良かった点は、最初のお客様の事例です。"
+      zh: "做得好的地方是開頭那個客戶案例。"
+
+  - id: i-really-liked-how
+    word:
+      en: "I really liked how"
+      ja: "〜したところがとても良かったです"
+      zh: "我很喜歡你……的方式"
+    reading: "ay RIL-ee LAYKT how"
+    phonetic: "/aɪ ˈrɪəli laɪkt haʊ/"
+    description:
+      en: "Praise something the person did. Follow it with a full sentence: subject + past verb. ✗ I really liked how to explain → ✓ I really liked how you explained."
+      ja: "相手の行動をほめる言い方。後ろは主語 + 過去形。✗ I really liked how to explain → ✓ I really liked how you explained"
+      zh: "稱讚對方的做法。後面接完整句子：主詞 + 過去式。✗ I really liked how to explain → ✓ I really liked how you explained"
+    sentence:
+      en: "I really liked how you explained the budget in three simple steps."
+      ja: "予算を3つの簡単なステップで説明したところが、とても良かったです。"
+      zh: "我很喜歡你用三個簡單步驟說明預算的方式。"
+
+  - id: you-did-a-great-job
+    word:
+      en: "you did a great job"
+      ja: "とてもよくできていました"
+      zh: "你做得很好"
+    reading: "yoo DID uh GRAYT JOB"
+    phonetic: "/juː dɪd ə ɡreɪt dʒɑːb/"
+    description:
+      en: "Add 'with' or 'on' to say what was good. ✗ You made a great job → ✓ You did a great job."
+      ja: "何が良かったかは with や on を付けて言う。✗ You made a great job → ✓ You did a great job"
+      zh: "用 with 或 on 說明是哪件事做得好。✗ You made a great job → ✓ You did a great job"
+    sentence:
+      en: "You did a great job handling those tough questions."
+      ja: "難しい質問への対応、とてもよくできていました。"
+      zh: "那些刁鑽的問題你應付得很好。"
+
+  - id: one-thing-id-change
+    word:
+      en: "one thing I'd change"
+      ja: "1つ変えるとしたら"
+      zh: "如果要改一個地方"
+    reading: "WUN THING ayd CHAYNJ"
+    phonetic: "/wʌn θɪŋ aɪd tʃeɪndʒ/"
+    description:
+      en: "Introduces a suggestion without sounding harsh. 'One thing' shows the rest is fine. Say 'One thing I'd change is...'."
+      ja: "きつく聞こえずに改善点を出せる。one thing なので、ほかは大丈夫だと伝わる。One thing I'd change is... の形で使う。"
+      zh: "提建議但聽起來不嚴厲。只講「一個地方」，表示其他都不錯。用法是 One thing I'd change is...。"
+    sentence:
+      en: "One thing I'd change is the order of the last two slides."
+      ja: "1つ変えるとしたら、最後の2枚のスライドの順番です。"
+      zh: "如果要改一個地方，我會改最後兩張投影片的順序。"
+
+  - id: it-might-help-to
+    word:
+      en: "it might help to"
+      ja: "〜するといいかもしれません"
+      zh: "也許可以試著"
+    reading: "it mayt HELP too"
+    phonetic: "/ɪt maɪt help tuː/"
+    description:
+      en: "A soft suggestion. Follow it with a base verb. It sounds much gentler than 'You should'. ✗ It might help to adding → ✓ It might help to add."
+      ja: "やわらかい提案。後ろは動詞の原形。You should よりずっと穏やか。✗ It might help to adding → ✓ It might help to add"
+      zh: "委婉的建議，後面接原形動詞，比 You should 溫和很多。✗ It might help to adding → ✓ It might help to add"
+    sentence:
+      en: "It might help to add a short summary at the top."
+      ja: "冒頭に短い要約を入れるといいかもしれません。"
+      zh: "也許可以試著在最上面加一段簡短摘要。"
+
+  - id: have-you-considered
+    word:
+      en: "have you considered"
+      ja: "〜は考えてみましたか"
+      zh: "你有沒有考慮過"
+    reading: "hav yoo kun-SID-erd"
+    phonetic: "/hæv juː kənˈsɪdərd/"
+    description:
+      en: "Offers an idea as a question, so the other person can decide. Use a noun or verb + -ing. ✗ Have you considered to use → ✓ Have you considered using."
+      ja: "案を質問の形で出すので、決めるのは相手。後ろは名詞か動詞の -ing 形。✗ Have you considered to use → ✓ Have you considered using"
+      zh: "用問句提想法，把決定權留給對方。後面接名詞或動詞 -ing。✗ Have you considered to use → ✓ Have you considered using"
+    sentence:
+      en: "Have you considered using a chart instead of a table?"
+      ja: "表の代わりにグラフを使うことは考えてみましたか？"
+      zh: "你有沒有考慮過用圖表取代表格？"
+
+  - id: what-if-you
+    word:
+      en: "what if you"
+      ja: "〜してみたらどうですか"
+      zh: "如果你……呢"
+    reading: "wut IF yoo"
+    phonetic: "/wʌt ɪf juː/"
+    description:
+      en: "A friendly way to suggest an idea to a teammate. Follow it with a verb in the present or past: 'What if you move...?' or 'What if you moved...?'"
+      ja: "同僚への気軽な提案。後ろは現在形でも過去形でもよい：What if you move...? / What if you moved...?"
+      zh: "對同事提想法的友善說法。後面用現在式或過去式都可以：What if you move...? 或 What if you moved...?"
+    sentence:
+      en: "What if you put the main point on the first slide?"
+      ja: "いちばん言いたいことを1枚目に置いてみたらどうですか？"
+      zh: "如果你把重點放在第一張投影片呢？"
+
+  - id: could-be-clearer
+    word:
+      en: "could be clearer"
+      ja: "もっとわかりやすくできそうです"
+      zh: "可以再清楚一點"
+    reading: "kud bee KLEER-er"
+    phonetic: "/kʊd bi ˈklɪrər/"
+    description:
+      en: "Points out a problem gently. Talk about the work, not the person: 'This part could be clearer', not 'You're not clear'."
+      ja: "問題点をやさしく指摘する。人ではなく仕事の中身について言う。You're not clear ではなく This part could be clearer。"
+      zh: "溫和地指出問題。對事不對人：說 This part could be clearer，不要說 You're not clear。"
+    sentence:
+      en: "I think the timeline could be clearer."
+      ja: "スケジュールはもっとわかりやすくできそうです。"
+      zh: "我覺得時程表可以再清楚一點。"
+
+  - id: keep-it-up
+    word:
+      en: "keep it up"
+      ja: "この調子で頑張って"
+      zh: "繼續保持"
+    reading: "KEEP it UP"
+    phonetic: "/kiːp ɪt ʌp/"
+    description:
+      en: "A short way to end feedback with encouragement. Use it with teammates or people you lead, not with your boss or a client."
+      ja: "フィードバックを励ましで締める短い言い方。同僚や後輩向けで、上司や取引先には使わない。"
+      zh: "用一句鼓勵替回饋收尾。適合對同事或後輩說，不要對主管或客戶用。"
+    sentence:
+      en: "Your reports are much easier to read now. Keep it up!"
+      ja: "レポートがずっと読みやすくなりましたね。この調子で！"
+      zh: "你的報告現在好讀多了，繼續保持！"
+
+  - id: do-you-have-any-feedback
+    word:
+      en: "do you have any feedback"
+      ja: "何かご意見はありますか"
+      zh: "你有什麼建議嗎"
+    reading: "doo yoo hav EN-ee FEED-bak"
+    phonetic: "/duː juː hæv ˈeni ˈfiːdbæk/"
+    description:
+      en: "Asks for opinions on your work. Add 'on' to name the thing: '...on my draft?' ✗ any feedbacks → ✓ any feedback."
+      ja: "自分の仕事への意見を求める。何についてかは on を付ける。✗ any feedbacks → ✓ any feedback"
+      zh: "請別人對你的工作給意見，用 on 說明是哪件事。✗ any feedbacks → ✓ any feedback"
+    sentence:
+      en: "Do you have any feedback on my proposal?"
+      ja: "私の提案について、何かご意見はありますか？"
+      zh: "對我的提案，你有什麼建議嗎？"
+
+  - id: what-could-i-do-better
+    word:
+      en: "what could I do better"
+      ja: "どこを改善できますか"
+      zh: "我哪裡可以做得更好"
+    reading: "wut kud ay doo BET-er"
+    phonetic: "/wʌt kʊd aɪ duː ˈbetər/"
+    description:
+      en: "Gets a more useful answer than 'Was it OK?', because it invites a real suggestion. Add 'next time' to look forward."
+      ja: "Was it OK? より役立つ答えが返ってくる。具体的な提案を引き出せる。next time を付けると前向き。"
+      zh: "比問 Was it OK? 更能得到有用的答案，因為是在邀請對方給具體建議。加上 next time 更有往前看的感覺。"
+    sentence:
+      en: "What could I do better next time?"
+      ja: "次回はどこを改善できますか？"
+      zh: "下次我哪裡可以做得更好？"
+
+  - id: thats-really-helpful
+    word:
+      en: "that's really helpful"
+      ja: "とても参考になります"
+      zh: "這對我很有幫助"
+    reading: "thats RIL-ee HELP-ful"
+    phonetic: "/ðæts ˈrɪəli ˈhelpfəl/"
+    description:
+      en: "A good first reply to feedback. It shows you're listening, not defending yourself. You can start with 'Thanks'."
+      ja: "フィードバックへの最初の返事に最適。言い訳せず聞いていると伝わる。Thanks を前に付けてもよい。"
+      zh: "收到回饋時很好的第一句回應，表示你在聽，而不是急著辯解。前面可以先說 Thanks。"
+    sentence:
+      en: "Thanks, that's really helpful. I hadn't noticed that."
+      ja: "ありがとうございます、とても参考になります。それには気づきませんでした。"
+      zh: "謝謝，這對我很有幫助。我之前沒注意到。"
+
+  - id: i-see-what-you-mean
+    word:
+      en: "I see what you mean"
+      ja: "おっしゃることはわかります"
+      zh: "我懂你的意思"
+    reading: "ay SEE wut yoo MEEN"
+    phonetic: "/aɪ siː wʌt juː miːn/"
+    description:
+      en: "Shows you understand the comment, even if you don't fully agree yet. After it, you can calmly explain your reason."
+      ja: "完全に賛成でなくても、指摘は理解したと伝えられる。そのあと落ち着いて理由を説明できる。"
+      zh: "表示你聽懂了這個意見，就算還沒完全同意。接著可以冷靜說明你的理由。"
+    sentence:
+      en: "I see what you mean. I kept it long because the client asked for details."
+      ja: "おっしゃることはわかります。お客様が詳しい説明を希望したので、長めにしました。"
+      zh: "我懂你的意思。會寫這麼長，是因為客戶要求要有細節。"
+
+  - id: ill-work-on-that
+    word:
+      en: "I'll work on that"
+      ja: "そこは直していきます"
+      zh: "我會改進這一點"
+    reading: "ayl WURK on that"
+    phonetic: "/aɪl wɜːrk ɑːn ðæt/"
+    description:
+      en: "Tells the person you'll act on the feedback. It works for a skill you'll improve or a file you'll fix."
+      ja: "フィードバックを行動に移すと伝える。伸ばしたいスキルにも、直す資料にも使える。"
+      zh: "告訴對方你會照回饋去改。不管是要加強的能力或要修的檔案都能用。"
+    sentence:
+      en: "I speak too fast when I'm nervous. I'll work on that."
+      ja: "緊張すると早口になるんです。そこは直していきます。"
+      zh: "我一緊張就講太快，我會改進這一點。"
+
+chat:
+  conversations:
+    - id: fb-1-after-presentation
+      title:
+        en: "After the Demo"
+        ja: "発表のあとで"
+        zh: "簡報結束後"
+      messages:
+        - role: partner
+          text:
+            en: "I just finished my demo. How did it go?"
+            ja: "デモが終わったところ。どうだった？"
+            zh: "我剛做完展示。你覺得怎麼樣？"
+        - role: user
+          text:
+            en: "You did a great job! I really liked how you showed a real customer case."
+            ja: "とてもよかったよ！実際のお客様の事例を見せたところがすごくよかった。"
+            zh: "你做得很好！我很喜歡你拿真實客戶案例來展示。"
+        - role: partner
+          text:
+            en: "Thanks! Is there anything I should fix?"
+            ja: "ありがとう！直したほうがいいところはある？"
+            zh: "謝啦！有什麼該改的嗎？"
+        - role: user
+          text:
+            en: "One thing I'd change is the pricing slide. It could be clearer."
+            ja: "1つ変えるなら料金のスライドかな。もっとわかりやすくできそう。"
+            zh: "如果要改一個地方，我會改價格那張投影片，它可以再清楚一點。"
+        - role: partner
+          text:
+            en: "Yeah, there's a lot of text on it."
+            ja: "確かに、文字が多いよね。"
+            zh: "對耶，那張字很多。"
+        - role: user
+          text:
+            en: "What if you split it into two slides? The rest was great. Keep it up!"
+            ja: "2枚に分けてみたら？ほかはすごくよかったよ。この調子で！"
+            zh: "如果你把它拆成兩張呢？其他部分都很棒，繼續保持！"
+
+    - id: fb-2-ask-manager
+      title:
+        en: "Asking My Manager"
+        ja: "上司に意見を聞く"
+        zh: "請主管給回饋"
+      messages:
+        - role: partner
+          text:
+            en: "Thanks for sending the monthly report."
+            ja: "月次レポート、送ってくれてありがとう。"
+            zh: "謝謝你把月報寄來。"
+        - role: user
+          text:
+            en: "You're welcome. Do you have any feedback on it?"
+            ja: "いえ。何かご意見はありますか？"
+            zh: "不客氣。你對月報有什麼建議嗎？"
+        - role: partner
+          text:
+            en: "The numbers are solid, but it's hard to find the key points."
+            ja: "数字はしっかりしているけど、要点が見つけにくいかな。"
+            zh: "數字很扎實，但重點不太好找。"
+        - role: user
+          text:
+            en: "I see what you mean. What could I do better next time?"
+            ja: "おっしゃることはわかります。次回はどこを改善できますか？"
+            zh: "我懂你的意思。下次我哪裡可以做得更好？"
+        - role: partner
+          text:
+            en: "Put three main findings on the first page."
+            ja: "1ページ目に主な結果を3つ載せてみて。"
+            zh: "在第一頁放三個主要發現。"
+        - role: user
+          text:
+            en: "Thanks, that's really helpful. I'll work on that this week."
+            ja: "ありがとうございます、とても参考になります。今週中に直していきます。"
+            zh: "謝謝，這對我很有幫助。我這週就來改進。"
+
+    - id: fb-3-new-teammate
+      title:
+        en: "Helping a New Hire"
+        ja: "新人へのアドバイス"
+        zh: "給新同事建議"
+      messages:
+        - role: partner
+          text:
+            en: "I wrote my first email to a client. Could you check it?"
+            ja: "お客様への初めてのメールを書きました。見てもらえますか？"
+            zh: "我寫了第一封給客戶的信，可以幫我看一下嗎？"
+        - role: user
+          text:
+            en: "Sure. Can I give you some feedback now?"
+            ja: "いいよ。今、少し意見を言ってもいい？"
+            zh: "好啊。我現在可以給你一點回饋嗎？"
+        - role: partner
+          text:
+            en: "Yes, please. I'm a bit nervous about it."
+            ja: "お願いします。ちょっと緊張しています。"
+            zh: "好，麻煩你了。我有點緊張。"
+        - role: user
+          text:
+            en: "What worked well was your polite tone. It might help to put your question first."
+            ja: "良かった点は丁寧な書き方。質問を最初に書くといいかもしれないよ。"
+            zh: "做得好的地方是你的語氣很有禮貌。也許可以試著把問題放在最前面。"
+        - role: partner
+          text:
+            en: "Good idea. What about the subject line?"
+            ja: "なるほど。件名はどうですか？"
+            zh: "好主意。那主旨呢？"
+        - role: user
+          text:
+            en: "Have you considered adding the project name? You did a great job for a first try."
+            ja: "プロジェクト名を入れることは考えてみた？初めてにしては、とてもよくできているよ。"
+            zh: "你有沒有考慮過加上專案名稱？第一次寫成這樣，你做得很好。"
+
+quiz:
+  questionsPerRound: 5
+  xpReward: 25
+  cloze:
+    - sentence: "Your slides are ready? ___ before you send them? I noticed a few small things."
+      options: ["can I give you some feedback", "do you have any feedback", "what could I do better", "keep it up"]
+      answer: "can I give you some feedback"
+      explain:
+        en: "You noticed things and want to comment, so ask 'Can I give you some feedback' first."
+        ja: "気づいた点を伝えたいので、まず Can I give you some feedback と聞く。"
+        zh: "你發現了一些地方想提出來，所以先問 Can I give you some feedback。"
+    - sentence: "___ you stayed calm when the client complained."
+      options: ["I really liked how", "have you considered", "it might help to", "one thing I'd change"]
+      answer: "I really liked how"
+      explain:
+        en: "'I really liked how' + subject + past verb praises something the person did."
+        ja: "I really liked how + 主語 + 過去形で、相手の行動をほめる。"
+        zh: "I really liked how + 主詞 + 過去式，用來稱讚對方的做法。"
+    - sentence: "___ is the length. Ten pages is too long for this meeting."
+      options: ["one thing I'd change", "what worked well", "I see what you mean", "what if you"]
+      answer: "one thing I'd change"
+      explain:
+        en: "The second sentence is about a problem, so use 'One thing I'd change', not 'What worked well'."
+        ja: "次の文は問題点の話なので、What worked well ではなく One thing I'd change。"
+        zh: "後面那句在講問題，所以用 One thing I'd change，不是 What worked well。"
+    - sentence: "___ using a shared calendar? It could save you a lot of time."
+      options: ["have you considered", "what if you", "it might help to", "I really liked how"]
+      answer: "have you considered"
+      explain:
+        en: "Only 'have you considered' fits before a verb + -ing ('using') in this question."
+        ja: "この質問で using（動詞の -ing 形）の前に入るのは have you considered だけ。"
+        zh: "這個問句後面是動詞 -ing（using），只有 have you considered 接得上。"
+    - sentence: "___ practice with a timer before the real presentation."
+      options: ["it might help to", "have you considered", "what worked well", "I'll work on that"]
+      answer: "it might help to"
+      explain:
+        en: "'It might help to' is followed by a base verb like 'practice'."
+        ja: "It might help to の後ろは practice のような動詞の原形。"
+        zh: "It might help to 後面接原形動詞，例如 practice。"
+    - sentence: "This was my first time leading the meeting. ___ next time?"
+      options: ["what could I do better", "can I give you some feedback", "what if you", "have you considered"]
+      answer: "what could I do better"
+      explain:
+        en: "You led the meeting and want advice, so ask 'What could I do better'."
+        ja: "自分が進行したので、アドバイスを求めて What could I do better と聞く。"
+        zh: "主持的人是你，想請對方給建議，所以問 What could I do better。"
+    - sentence: "Thank you, ___. I didn't know the chart was hard to read."
+      options: ["that's really helpful", "keep it up", "you did a great job", "it might help to"]
+      answer: "that's really helpful"
+      explain:
+        en: "You're receiving feedback, so thank the person and say it's helpful."
+        ja: "フィードバックを受ける側なので、お礼と「参考になる」を伝える。"
+        zh: "你是收到回饋的人，所以道謝並說這很有幫助。"
+    - sentence: "Your English emails are getting better every week. ___!"
+      options: ["keep it up", "I'll work on that", "I see what you mean", "what could I do better"]
+      answer: "keep it up"
+      explain:
+        en: "'Keep it up' encourages someone who is already doing well."
+        ja: "Keep it up は、うまくやっている人を励ます言葉。"
+        zh: "Keep it up 是鼓勵已經做得不錯的人。"
