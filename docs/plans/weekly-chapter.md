@@ -180,7 +180,7 @@ EOF
 - [x] Week 12 跟同事閒聊（small talk：weekend、lunch、commute、天氣與颱風假、How's your week going? / Any plans for…? / 怎麼自然結束對話） — `12-small-talk.yml`
 - [x] Week 13 有禮貌地提出請求（making requests politely：Could you…? / Would you mind…-ing? / I was wondering if… / Is there any chance… / when you get a chance） — `13-making-requests.yml`
 - [x] Week 14 給回饋與接受回饋（giving & receiving feedback：What worked well… / One thing I'd change… / Have you considered…? / Thanks, that's helpful / 三明治法） — `14-feedback.yml`
-- [ ] Week 15 電話與視訊會議（phone & video calls：You're on mute / Can you see my screen? / You broke up a bit / Let me share my screen / I'll drop off now）
+- [x] Week 15 電話與視訊會議（phone & video calls：You're on mute / Can you see my screen? / You broke up a bit / Let me share my screen / I'll drop off now） — `15-phone-video-calls.yml`
 - [ ] Week 16 協調期限與工作量（negotiating deadlines：Would it work if… / The earliest I can do is… / If we push X, we can… / I can commit to… / What's flexible here?）
 - [ ] Week 17 說明問題與狀況（explaining a problem：It's not working since… / The issue seems to be… / Here's what happened / We've tried… / The impact is…）
 - [ ] Week 18 報告數字與趨勢（presenting numbers：increased by / dropped to / roughly / compared to last quarter / doubled / a slight dip / peaked）

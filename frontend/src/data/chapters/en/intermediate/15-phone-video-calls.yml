@@ -1,0 +1,448 @@
+# Chapter: Week 15 - Phone and Video Calls
+# Phrases for fixing sound and screen problems, handling a work phone call,
+# and leaving a meeting politely.
+# Structure: Check -> Share -> Sign off.
+meta:
+  id: phone-video-calls
+  title:
+    en: "Phone and Video Calls"
+    ja: "電話とビデオ会議"
+    zh: "電話與視訊會議"
+  description:
+    en: "Keep a call going: You're on mute, Can you see my screen, You broke up a bit. Also how to answer phone problems and leave a meeting politely."
+    ja: "通話を止めずに進める。You're on mute、Can you see my screen、You broke up a bit。電話の対応と、失礼にならない抜け方も学びます。"
+    zh: "讓通話順利進行：You're on mute、Can you see my screen、You broke up a bit，也學怎麼講公事電話、怎麼有禮貌地先離開。"
+  icon: "video_call"
+  order: 15
+  level: intermediate
+
+words:
+  - id: call-flow
+    word:
+      en: "Check → Share → Sign off"
+      ja: "確認する → 共有する → 抜ける"
+      zh: "先確認 → 再分享 → 最後道別"
+    reading: "CHEK, SHAIR, SAYN AWF"
+    phonetic: "/tʃek ʃer saɪn ɔːf/"
+    description:
+      en: "A simple flow for any call: check that people can hear you, share your point or screen, then sign off clearly."
+      ja: "どんな通話にも使える流れ。まず聞こえるか確認し、要点や画面を共有して、最後にはっきり挨拶して抜ける。"
+      zh: "任何通話都適用的流程：先確認大家聽得到，再分享重點或畫面，最後清楚道別離開。"
+    sentence:
+      en: "Can you hear me? Here's the plan. Thanks, bye for now."
+      ja: "聞こえますか？こちらが計画です。ありがとうございました、ではまた。"
+      zh: "聽得到嗎？這是我們的計畫。謝謝，先這樣。"
+
+  - id: can-you-hear-me-okay
+    word:
+      en: "can you hear me okay"
+      ja: "私の声、ちゃんと聞こえますか"
+      zh: "聽得清楚我的聲音嗎"
+    reading: "kan yoo HEER mee oh-KAY"
+    phonetic: "/kæn juː hɪr miː oʊˈkeɪ/"
+    description:
+      en: "Check your sound at the start. Use 'hear', not 'listen'. ✗ Can you listen me? → ✓ Can you hear me okay?"
+      ja: "最初に音声を確認する言い方。listen ではなく hear を使う。✗ Can you listen me? → ✓ Can you hear me okay?"
+      zh: "一開始確認聲音用。要用 hear，不是 listen。✗ Can you listen me? → ✓ Can you hear me okay?"
+    sentence:
+      en: "Hi, I just joined. Can you hear me okay?"
+      ja: "こんにちは、今入りました。声は聞こえますか？"
+      zh: "嗨，我剛加入。聽得清楚我的聲音嗎？"
+
+  - id: youre-on-mute
+    word:
+      en: "you're on mute"
+      ja: "ミュートになっていますよ"
+      zh: "你開著靜音喔"
+    reading: "yor on MYOOT"
+    phonetic: "/jʊr ɑːn mjuːt/"
+    description:
+      en: "Tell someone their microphone is off. Say 'on mute'. ✗ You are muting → ✓ You're on mute."
+      ja: "相手のマイクが切れていると伝える言い方。on mute で言う。✗ You are muting → ✓ You're on mute"
+      zh: "提醒對方麥克風沒開。固定說 on mute。✗ You are muting → ✓ You're on mute"
+    sentence:
+      en: "Amy, I think you're on mute."
+      ja: "エイミー、ミュートになっているみたいです。"
+      zh: "Amy，你好像開著靜音喔。"
+
+  - id: you-broke-up-a-bit
+    word:
+      en: "you broke up a bit"
+      ja: "少し音声が途切れました"
+      zh: "你剛剛聲音有點斷掉"
+    reading: "yoo BROHK UP uh bit"
+    phonetic: "/juː broʊk ʌp ə bɪt/"
+    description:
+      en: "Say you missed some words because of the signal. It is about the sound, not a relationship. Then ask them to repeat the last part."
+      ja: "電波のせいで一部が聞こえなかったときに使う。ここでは恋人と別れる意味ではない。続けて最後の部分をもう一度お願いする。"
+      zh: "因為訊號不好漏聽時用。這裡指聲音斷掉，不是分手。後面可以接著請對方重講最後那段。"
+    sentence:
+      en: "Sorry, you broke up a bit. What was the last number?"
+      ja: "すみません、少し途切れました。最後の数字は何でしたか？"
+      zh: "抱歉，你剛剛聲音有點斷掉。最後那個數字是多少？"
+
+  - id: youre-cutting-out
+    word:
+      en: "you're cutting out"
+      ja: "音声がぶつぶつ切れています"
+      zh: "你的聲音一直斷斷續續"
+    reading: "yor KUT-ing OWT"
+    phonetic: "/jʊr ˈkʌtɪŋ aʊt/"
+    description:
+      en: "Use it while the problem is still happening. 'You broke up' is for something that just happened."
+      ja: "今まさに途切れ続けているときに使う。少し前の一度きりの途切れは You broke up。"
+      zh: "問題「正在發生」時用。剛剛斷了一下則說 You broke up。"
+    sentence:
+      en: "You're cutting out. Could you try turning off your video?"
+      ja: "音声が途切れています。ビデオを切ってみてもらえますか？"
+      zh: "你的聲音一直斷斷續續。可以試著把視訊關掉嗎？"
+
+  - id: my-connection-is-unstable
+    word:
+      en: "my connection is unstable"
+      ja: "こちらの接続が不安定です"
+      zh: "我這邊網路不太穩"
+    reading: "may kuh-NEK-shun iz un-STAY-bul"
+    phonetic: "/maɪ kəˈnekʃən ɪz ʌnˈsteɪbəl/"
+    description:
+      en: "Explain that the problem is on your side. 'Connection' sounds more natural than 'net'. ✗ My net is not good → ✓ My connection is unstable."
+      ja: "問題が自分側にあると伝える。net より connection が自然。✗ My net is not good → ✓ My connection is unstable"
+      zh: "說明問題出在自己這邊。用 connection 比 net 自然。✗ My net is not good → ✓ My connection is unstable"
+    sentence:
+      en: "Sorry, my connection is unstable today."
+      ja: "すみません、今日は接続が不安定です。"
+      zh: "抱歉，我今天網路不太穩。"
+
+  - id: let-me-rejoin
+    word:
+      en: "let me rejoin"
+      ja: "一度入り直します"
+      zh: "我重新進來一次"
+    reading: "LET mee ree-JOYN"
+    phonetic: "/let miː ˌriːˈdʒɔɪn/"
+    description:
+      en: "Say you will leave and enter the meeting again. No 'again' is needed, because 're-' already means that."
+      ja: "いったん抜けて会議に入り直すと伝える。re- に「もう一度」の意味があるので again は不要。"
+      zh: "表示要先離開再重新進會議。re- 已經有「再一次」的意思，不用加 again。"
+    sentence:
+      en: "The sound is really bad. Let me rejoin."
+      ja: "音がかなり悪いので、一度入り直します。"
+      zh: "聲音真的很差，我重新進來一次。"
+
+  - id: let-me-share-my-screen
+    word:
+      en: "let me share my screen"
+      ja: "画面を共有しますね"
+      zh: "我分享一下畫面"
+    reading: "LET mee SHAIR may SKREEN"
+    phonetic: "/let miː ʃer maɪ skriːn/"
+    description:
+      en: "Announce before you show something. 'Let me' is followed by a base verb. ✗ Let me to share → ✓ Let me share."
+      ja: "何かを見せる前の一言。Let me の後ろは動詞の原形。✗ Let me to share → ✓ Let me share"
+      zh: "要展示東西前先講一聲。Let me 後面接原形動詞。✗ Let me to share → ✓ Let me share"
+    sentence:
+      en: "Let me share my screen so we can look at the file together."
+      ja: "一緒にファイルを見られるように、画面を共有しますね。"
+      zh: "我分享一下畫面，我們一起看這個檔案。"
+
+  - id: can-you-see-my-screen
+    word:
+      en: "can you see my screen"
+      ja: "私の画面は見えていますか"
+      zh: "看得到我的畫面嗎"
+    reading: "kan yoo SEE may SKREEN"
+    phonetic: "/kæn juː siː maɪ skriːn/"
+    description:
+      en: "Check after you start sharing. Use 'see' for screens. ✗ Can you watch my screen? → ✓ Can you see my screen?"
+      ja: "共有を始めたあとの確認。画面が見えるかは see を使う。✗ Can you watch my screen? → ✓ Can you see my screen?"
+      zh: "開始分享後確認用。問看不看得到要用 see。✗ Can you watch my screen? → ✓ Can you see my screen?"
+    sentence:
+      en: "Can you see my screen now, or is it still loading?"
+      ja: "画面は見えましたか？まだ読み込み中ですか？"
+      zh: "現在看得到我的畫面嗎？還是還在跑？"
+
+  - id: ill-put-it-in-the-chat
+    word:
+      en: "I'll put it in the chat"
+      ja: "チャット欄に貼っておきます"
+      zh: "我貼在聊天室"
+    reading: "ayl PUT it in thuh CHAT"
+    phonetic: "/aɪl pʊt ɪt ɪn ðə tʃæt/"
+    description:
+      en: "Offer to type a link, number or name in the meeting chat. Use 'in the chat', not 'on the chat'."
+      ja: "リンクや数字、名前を会議のチャットに書くと伝える。on ではなく in the chat。"
+      zh: "要把連結、數字或名字打在會議聊天室時用。介系詞是 in the chat，不是 on。"
+    sentence:
+      en: "The link is long, so I'll put it in the chat."
+      ja: "リンクが長いので、チャット欄に貼っておきます。"
+      zh: "連結很長，我貼在聊天室。"
+
+  - id: im-calling-about
+    word:
+      en: "I'm calling about"
+      ja: "〜の件でお電話しました"
+      zh: "我打來是想談"
+    reading: "aym KAW-ling uh-BOWT"
+    phonetic: "/aɪm ˈkɔːlɪŋ əˈbaʊt/"
+    description:
+      en: "Give the reason for your phone call right after you say your name. Follow it with a noun."
+      ja: "名乗ったらすぐに電話の用件を伝える。後ろには名詞を置く。"
+      zh: "報上名字後馬上講來電原因。後面接名詞。"
+    sentence:
+      en: "Hi, this is Kevin. I'm calling about our order from last week."
+      ja: "もしもし、ケビンです。先週の注文の件でお電話しました。"
+      zh: "你好，我是 Kevin。我打來是想談上週那筆訂單。"
+
+  - id: could-you-hold-on
+    word:
+      en: "could you hold on a moment"
+      ja: "少々お待ちいただけますか"
+      zh: "可以請你稍等一下嗎"
+    reading: "kud yoo HOHLD ON uh MOH-ment"
+    phonetic: "/kʊd juː hoʊld ɑːn ə ˈmoʊmənt/"
+    description:
+      en: "Ask the caller to wait while you check something. It is much politer than 'Wait'."
+      ja: "何かを確認する間、相手に待ってもらう言い方。Wait よりずっと丁寧。"
+      zh: "要查資料、請對方在線上等時用，比直接說 Wait 客氣很多。"
+    sentence:
+      en: "Could you hold on a moment while I find the file?"
+      ja: "ファイルを探す間、少々お待ちいただけますか？"
+      zh: "我找一下檔案，可以請你稍等一下嗎？"
+
+  - id: ill-call-you-back
+    word:
+      en: "I'll call you back"
+      ja: "折り返しお電話します"
+      zh: "我再回電給你"
+    reading: "ayl KAWL yoo BAK"
+    phonetic: "/aɪl kɔːl juː bæk/"
+    description:
+      en: "Promise to phone again, ideally with a time. No 'to' after 'call'. ✗ I'll call back to you → ✓ I'll call you back."
+      ja: "かけ直す約束。時間も添えるとよい。call の後ろに to は不要。✗ I'll call back to you → ✓ I'll call you back"
+      zh: "答應回電，最好附上時間。call 後面不加 to。✗ I'll call back to you → ✓ I'll call you back"
+    sentence:
+      en: "I need to check with my manager, so I'll call you back at three."
+      ja: "上司に確認が必要なので、3時に折り返しお電話します。"
+      zh: "我得先問主管，三點再回電給你。"
+
+  - id: im-having-trouble-hearing-you
+    word:
+      en: "I'm having trouble hearing you"
+      ja: "お声が聞き取りにくいです"
+      zh: "我聽不太清楚你的聲音"
+    reading: "aym HAV-ing TRUB-ul HEER-ing yoo"
+    phonetic: "/aɪm ˈhævɪŋ ˈtrʌbəl ˈhɪrɪŋ juː/"
+    description:
+      en: "A polite way to report bad sound on a call. Use verb + -ing after 'trouble'. ✗ trouble to hear → ✓ trouble hearing."
+      ja: "通話の音が悪いことを丁寧に伝える。trouble の後ろは動詞の -ing 形。✗ trouble to hear → ✓ trouble hearing"
+      zh: "客氣地說通話聲音不清楚。trouble 後面接動詞 -ing。✗ trouble to hear → ✓ trouble hearing"
+    sentence:
+      en: "I'm having trouble hearing you. Is there a lot of noise there?"
+      ja: "お声が聞き取りにくいです。そちらは騒がしいですか？"
+      zh: "我聽不太清楚你的聲音。你那邊是不是很吵？"
+
+  - id: i-have-another-call
+    word:
+      en: "I have another call"
+      ja: "次の通話があります"
+      zh: "我接著還有一個會要開"
+    reading: "ay HAV uh-NUTH-er KAWL"
+    phonetic: "/aɪ hæv əˈnʌðər kɔːl/"
+    description:
+      en: "Give a short reason before you leave. Add a time to make it clear: 'I have another call at four'."
+      ja: "抜ける前に短く理由を伝える。I have another call at four のように時間を添えるとわかりやすい。"
+      zh: "離開前簡短交代原因。加上時間更清楚，例如 I have another call at four。"
+    sentence:
+      en: "Sorry, I have another call in two minutes."
+      ja: "すみません、2分後に次の通話があります。"
+      zh: "抱歉，兩分鐘後我接著還有一個會要開。"
+
+  - id: ill-drop-off-now
+    word:
+      en: "I'll drop off now"
+      ja: "ここで抜けますね"
+      zh: "我先下線了"
+    reading: "ayl DROP AWF now"
+    phonetic: "/aɪl drɑːp ɔːf naʊ/"
+    description:
+      en: "Say you are leaving an online meeting. It is casual and polite, often followed by 'thanks, everyone'."
+      ja: "オンライン会議から退出するときの言い方。カジュアルで失礼がなく、thanks, everyone を続けることが多い。"
+      zh: "要離開線上會議時用，口語又不失禮，常接 thanks, everyone。"
+    sentence:
+      en: "I think my part is done, so I'll drop off now."
+      ja: "私の担当分は終わったと思うので、ここで抜けますね。"
+      zh: "我的部分應該講完了，我先下線了。"
+
+chat:
+  conversations:
+    - id: call-1-weekly-meeting
+      title:
+        en: "Weekly Video Call"
+        ja: "週次ビデオ会議"
+        zh: "每週視訊會議"
+      messages:
+        - role: partner
+          text:
+            en: "Hi, it's the Tokyo team. Are you there?"
+            ja: "こんにちは、東京チームです。入っていますか？"
+            zh: "嗨，這裡是東京團隊。你在嗎？"
+        - role: user
+          text:
+            en: "Yes, I'm here. Can you hear me okay?"
+            ja: "はい、います。声は聞こえますか？"
+            zh: "在，我在。聽得清楚我的聲音嗎？"
+        - role: partner
+          text:
+            en: "Loud and clear. Can you show us the new schedule?"
+            ja: "はっきり聞こえます。新しいスケジュールを見せてもらえますか？"
+            zh: "很清楚。可以給我們看新的時程嗎？"
+        - role: user
+          text:
+            en: "Sure, let me share my screen. Can you see my screen now?"
+            ja: "はい、画面を共有しますね。今、画面は見えていますか？"
+            zh: "好，我分享一下畫面。現在看得到我的畫面嗎？"
+        - role: partner
+          text:
+            en: "Yes, we can. Could you send us the file too?"
+            ja: "見えています。ファイルも送ってもらえますか？"
+            zh: "看得到。檔案也可以給我們嗎？"
+        - role: user
+          text:
+            en: "Of course. I'll put it in the chat. I have another call, so I'll drop off now."
+            ja: "もちろんです。チャット欄に貼っておきます。次の通話があるので、ここで抜けますね。"
+            zh: "當然，我貼在聊天室。我接著還有一個會要開，先下線了。"
+
+    - id: call-2-vendor
+      title:
+        en: "Calling a Vendor"
+        ja: "業者への電話"
+        zh: "打電話給廠商"
+      messages:
+        - role: partner
+          text:
+            en: "Good morning, Star Printing. How can I help you?"
+            ja: "おはようございます、スター印刷です。ご用件をどうぞ。"
+            zh: "早安，星辰印刷，您好。"
+        - role: user
+          text:
+            en: "Hi, this is Jenny. I'm calling about the brochures we ordered."
+            ja: "おはようございます、ジェニーです。注文したパンフレットの件でお電話しました。"
+            zh: "你好，我是 Jenny。我打來是想談我們訂的型錄。"
+        - role: partner
+          text:
+            en: "Sure. Do you have the order number?"
+            ja: "かしこまりました。注文番号はおわかりですか？"
+            zh: "好的。請問有訂單編號嗎？"
+        - role: user
+          text:
+            en: "Yes. Could you hold on a moment? I need to find it."
+            ja: "はい。少々お待ちいただけますか？探します。"
+            zh: "有。可以請你稍等一下嗎？我找一下。"
+        - role: partner
+          text:
+            en: "No problem. I also need to check the delivery date with our factory."
+            ja: "承知しました。こちらも納期を工場に確認する必要があります。"
+            zh: "沒問題。我這邊也得跟工廠確認交貨日期。"
+        - role: user
+          text:
+            en: "Okay. The number is 5820. I'll call you back this afternoon to confirm the date."
+            ja: "わかりました。番号は 5820 です。日付の確認のため、午後に折り返しお電話します。"
+            zh: "好。編號是 5820。我下午再回電給你確認日期。"
+
+    - id: call-3-bad-connection
+      title:
+        en: "Bad Connection"
+        ja: "接続トラブル"
+        zh: "網路不穩"
+      messages:
+        - role: partner
+          text:
+            en: "So the client wants the demo on... Friday... and the..."
+            ja: "それで、お客様はデモを……金曜に……それと……"
+            zh: "所以客戶希望展示排在……星期五……然後……"
+        - role: user
+          text:
+            en: "Sorry, you broke up a bit. Did you say Friday?"
+            ja: "すみません、少し途切れました。金曜と言いましたか？"
+            zh: "抱歉，你剛剛聲音有點斷掉。你是說星期五嗎？"
+        - role: partner
+          text:
+            en: "Yes, Friday. They also want... two more..."
+            ja: "そう、金曜です。あと……もう2つ……"
+            zh: "對，星期五。他們還想要……再兩個……"
+        - role: user
+          text:
+            en: "You're cutting out. I'm having trouble hearing you."
+            ja: "音声がぶつぶつ切れています。お声が聞き取りにくいです。"
+            zh: "你的聲音一直斷斷續續，我聽不太清楚。"
+        - role: partner
+          text:
+            en: "Is it my side or yours?"
+            ja: "こちらの問題ですか、そちらですか？"
+            zh: "是我這邊還是你那邊的問題？"
+        - role: user
+          text:
+            en: "Maybe my connection is unstable. Let me rejoin."
+            ja: "こちらの接続が不安定なのかもしれません。一度入り直します。"
+            zh: "可能是我這邊網路不太穩。我重新進來一次。"
+
+quiz:
+  questionsPerRound: 5
+  xpReward: 25
+  cloze:
+    - sentence: "Ben, we can see your lips moving, but there's no sound. I think ___."
+      options: ["you're on mute", "you're cutting out", "you broke up a bit", "I'll drop off now"]
+      answer: "you're on mute"
+      explain:
+        en: "There is no sound at all, so the microphone is off. 'Cutting out' means the sound comes and goes."
+        ja: "音がまったくないのでマイクがオフ。cutting out は音が途切れ途切れのとき。"
+        zh: "完全沒聲音代表麥克風沒開；cutting out 是聲音斷斷續續。"
+    - sentence: "Sorry, ___ for a second there. Could you repeat the price?"
+      options: ["you broke up a bit", "you're on mute", "let me rejoin", "I have another call"]
+      answer: "you broke up a bit"
+      explain:
+        en: "The sound was lost for a moment and it is over now, so use the past: 'you broke up a bit'."
+        ja: "一瞬だけ途切れて今は戻っているので、過去形の you broke up a bit。"
+        zh: "聲音剛剛斷了一下、現在恢復了，所以用過去式 you broke up a bit。"
+    - sentence: "I'm going to show you the sales chart, so ___."
+      options: ["let me share my screen", "let me rejoin", "can you see my screen", "I'll call you back"]
+      answer: "let me share my screen"
+      explain:
+        en: "You have not shown anything yet, so announce it with 'let me share my screen'."
+        ja: "まだ何も見せていないので、let me share my screen と予告する。"
+        zh: "還沒開始展示，所以先說 let me share my screen。"
+    - sentence: "I've just started sharing. ___, or is it still black?"
+      options: ["can you see my screen", "can you hear me okay", "let me share my screen", "could you hold on a moment"]
+      answer: "can you see my screen"
+      explain:
+        en: "'Still black' is about the picture, so ask if they can see your screen."
+        ja: "still black は映像の話なので、画面が見えるかを聞く。"
+        zh: "still black 講的是畫面，所以問對方看不看得到你的畫面。"
+    - sentence: "Hello, this is Lisa from the sales team. ___ the invoice you sent yesterday."
+      options: ["I'm calling about", "I'll put it in the chat", "I'm having trouble hearing you", "I have another call"]
+      answer: "I'm calling about"
+      explain:
+        en: "After your name, give the reason for the call: 'I'm calling about' + noun."
+        ja: "名乗ったあとは用件。I'm calling about + 名詞。"
+        zh: "報上名字後講來電原因：I'm calling about + 名詞。"
+    - sentence: "I don't have the answer right now. ___ before five o'clock."
+      options: ["I'll call you back", "I'll drop off now", "let me rejoin", "I'm calling about"]
+      answer: "I'll call you back"
+      explain:
+        en: "You will phone again later with the answer, so say 'I'll call you back'."
+        ja: "あとで答えを持ってかけ直すので、I'll call you back。"
+        zh: "晚點有答案再打給對方，所以說 I'll call you back。"
+    - sentence: "The meeting link is not easy to read out. ___."
+      options: ["I'll put it in the chat", "I'll call you back", "let me share my screen", "you're on mute"]
+      answer: "I'll put it in the chat"
+      explain:
+        en: "A link is hard to say aloud, so type it: 'I'll put it in the chat'."
+        ja: "リンクは読み上げにくいので、文字で送る。I'll put it in the chat。"
+        zh: "連結很難用唸的，所以打字貼出來：I'll put it in the chat。"
+    - sentence: "That's everything from my side. ___. Thanks, everyone!"
+      options: ["I'll drop off now", "let me rejoin", "could you hold on a moment", "can you hear me okay"]
+      answer: "I'll drop off now"
+      explain:
+        en: "You are finished and saying goodbye. 'Let me rejoin' means you are coming back."
+        ja: "話が終わって挨拶する場面。let me rejoin は戻ってくるという意味になる。"
+        zh: "講完要道別了；let me rejoin 表示你還會再回來。"
