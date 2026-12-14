@@ -1,0 +1,431 @@
+# Chapter: Week 16 - Negotiating Deadlines
+# Phrases for pushing back on a date, offering another plan, and agreeing on what you can really deliver.
+# Structure: Ask -> Offer -> Confirm.
+meta:
+  id: negotiating-deadlines
+  title:
+    en: "Negotiating Deadlines"
+    ja: "締め切りと作業量の調整"
+    zh: "協調期限與工作量"
+  description:
+    en: "Say no without a flat no: Would it work if, The earliest I can do is, I can commit to. Also ask what is flexible and agree on a plan."
+    ja: "きっぱり断らずに調整する。Would it work if、The earliest I can do is、I can commit to。何が動かせるかを聞いて合意する方法も学びます。"
+    zh: "不直接說不，而是協調：Would it work if、The earliest I can do is、I can commit to，也學怎麼問哪裡有彈性、談出雙方都接受的做法。"
+  icon: "event_available"
+  order: 16
+  level: intermediate
+
+words:
+  - id: ask-offer-confirm
+    word:
+      en: "Ask → Offer → Confirm"
+      ja: "確認する → 提案する → 合意する"
+      zh: "先問 → 再提議 → 最後確認"
+    reading: "ASK, AW-fer, kun-FURM"
+    phonetic: "/æsk ˈɔːfər kənˈfɝːm/"
+    description:
+      en: "A calm way to answer a tight date: ask what matters, offer another plan, then confirm what you both agreed."
+      ja: "厳しい期日への落ち着いた答え方。何が大事かを聞き、別案を出し、最後に合意内容を確認する。"
+      zh: "面對很趕的期限時的穩妥做法：先問什麼最重要，再提出別的方案，最後確認彼此談定的內容。"
+    sentence:
+      en: "What matters most? I can do half by Friday. So we agreed on Friday for part one?"
+      ja: "何が一番大事ですか？金曜までに半分はできます。では第1弾は金曜、ということでいいですか？"
+      zh: "最重要的是什麼？週五前我可以先做完一半。所以第一部分就說定週五，對嗎？"
+
+  - id: how-firm-is-the-deadline
+    word:
+      en: "how firm is the deadline"
+      ja: "締め切りはどのくらい動かせませんか"
+      zh: "這個期限有多硬"
+    reading: "how FURM iz thuh DED-line"
+    phonetic: "/haʊ fɝːm ɪz ðə ˈdedlaɪn/"
+    description:
+      en: "Check if a date can move before you argue. Use 'firm', not 'strong'. ✗ How strong is the deadline? → ✓ How firm is the deadline?"
+      ja: "言い争う前に、期日が動かせるかを確かめる。strong ではなく firm。✗ How strong is the deadline? → ✓ How firm is the deadline?"
+      zh: "先確認日期能不能動，再來討論。要用 firm，不是 strong。✗ How strong is the deadline? → ✓ How firm is the deadline?"
+    sentence:
+      en: "Before I say yes, how firm is the deadline?"
+      ja: "お返事する前に、この締め切りはどのくらい動かせませんか？"
+      zh: "我答應之前，想先問這個期限有多硬？"
+
+  - id: what-should-come-first
+    word:
+      en: "what should come first"
+      ja: "何を先にやるべきですか"
+      zh: "什麼要先做"
+    reading: "WUT shood kum FURST"
+    phonetic: "/wʌt ʃʊd kʌm ˈfɝːst/"
+    description:
+      en: "Ask your manager to choose when two tasks fight for your time. It shows you want to help, not to refuse."
+      ja: "2つの仕事が重なったとき、上司に優先順位を選んでもらう言い方。断るのではなく協力したい姿勢が伝わる。"
+      zh: "兩件事卡在同一段時間時，請主管排優先順序。這樣聽起來是想幫忙，而不是在拒絕。"
+    sentence:
+      en: "I have the report and the slides due Monday. What should come first?"
+      ja: "週明け月曜が期限のレポートとスライドがあります。何を先にやるべきでしょうか？"
+      zh: "我有報告跟簡報都是週一要交。哪一個要先做？"
+
+  - id: thats-tight
+    word:
+      en: "that's tight"
+      ja: "それはかなりきついです"
+      zh: "這樣時間很趕"
+    reading: "thats TYT"
+    phonetic: "/ðæts ˈtaɪt/"
+    description:
+      en: "A soft way to say a date is hard to meet, without a flat no. Follow it with a reason or another plan."
+      ja: "きっぱり断らずに、期日が厳しいと伝える柔らかい言い方。理由か別案を続ける。"
+      zh: "不直接拒絕、只說明時間很趕的委婉講法。後面接理由或另一個方案。"
+    sentence:
+      en: "Wednesday is tight, because we still need legal to check it."
+      ja: "水曜はかなりきついです。まだ法務の確認が必要なので。"
+      zh: "週三很趕，因為還要法務確認。"
+
+  - id: realistically
+    word:
+      en: "realistically"
+      ja: "現実的に言うと"
+      zh: "說實際一點"
+    reading: "REE-uh-LIS-tik-lee"
+    phonetic: "/ˌriːəˈlɪstɪkli/"
+    description:
+      en: "Put it before your honest estimate. It makes a hard answer sound practical, not negative."
+      ja: "正直な見積もりの前に置く。厳しい答えが否定的でなく、現実的に聞こえる。"
+      zh: "放在你的真實估計前面，讓困難的答案聽起來務實，而不是負面。"
+    sentence:
+      en: "Realistically, I need four days for the testing."
+      ja: "現実的に言うと、テストに4日必要です。"
+      zh: "說實際一點，測試我需要四天。"
+
+  - id: would-it-work-if
+    word:
+      en: "would it work if"
+      ja: "〜ではいかがでしょうか"
+      zh: "如果這樣可以嗎"
+    reading: "wood it WURK if"
+    phonetic: "/wʊd ɪt ˈwɝːk ɪf/"
+    description:
+      en: "Offer another plan as a question. After 'if', use the past: ✗ Would it work if I will send it Monday? → ✓ Would it work if I sent it Monday?"
+      ja: "別案を質問の形で出す。if の後は過去形。✗ Would it work if I will send it Monday? → ✓ Would it work if I sent it Monday?"
+      zh: "用問句提出替代方案。if 後面用過去式。✗ Would it work if I will send it Monday? → ✓ Would it work if I sent it Monday?"
+    sentence:
+      en: "Would it work if I sent you the first draft on Monday?"
+      ja: "初稿を月曜にお送りする、ではいかがでしょうか？"
+      zh: "如果我週一先給你初稿，這樣可以嗎？"
+
+  - id: the-earliest-i-can-do-is
+    word:
+      en: "the earliest I can do is"
+      ja: "早くても〜になります"
+      zh: "我最快只能"
+    reading: "thee UR-lee-ist eye kan DOO iz"
+    phonetic: "/ði ˈɝːliɪst aɪ kæn duː ɪz/"
+    description:
+      en: "Give your real earliest date instead of saying no. Add the day right after 'is'."
+      ja: "断る代わりに、実際に可能な最短の日を伝える。is の直後に日付を置く。"
+      zh: "不直接說不行，而是給出你最快能做到的日子。is 後面直接接日期。"
+    sentence:
+      en: "The earliest I can do is Thursday afternoon."
+      ja: "早くても木曜の午後になります。"
+      zh: "我最快只能週四下午。"
+
+  - id: if-we-push-it-to
+    word:
+      en: "if we push it to"
+      ja: "〜に延ばせるなら"
+      zh: "如果我們延到"
+    reading: "if wee PUSH it too"
+    phonetic: "/ɪf wi pʊʃ ɪt tu/"
+    description:
+      en: "Link a later date to a better result. Follow with 'we can...'. ✗ If we delay to Friday → ✓ If we push it to Friday, we can add the test."
+      ja: "期日を遅らせる代わりに得られる成果を結びつける。後ろに we can... を続ける。✗ If we delay to Friday → ✓ If we push it to Friday, we can add the test."
+      zh: "把延後的日期跟更好的結果連在一起，後面接 we can...。✗ If we delay to Friday → ✓ If we push it to Friday, we can add the test."
+    sentence:
+      en: "If we push it to Friday, we can add the final test."
+      ja: "金曜に延ばせるなら、最終テストも入れられます。"
+      zh: "如果我們延到週五，就能把最後的測試加進去。"
+
+  - id: split-it-into-phases
+    word:
+      en: "split it into phases"
+      ja: "段階に分ける"
+      zh: "分成幾個階段"
+    reading: "split it IN-too FAY-ziz"
+    phonetic: "/splɪt ɪt ˈɪntu ˈfeɪzɪz/"
+    description:
+      en: "Suggest delivering a big task in parts. Say 'into', not 'to'. ✗ Split it to phases → ✓ Split it into phases."
+      ja: "大きな仕事を分けて納品する提案。to ではなく into。✗ Split it to phases → ✓ Split it into phases"
+      zh: "建議把大工作拆開、分批交付。要用 into，不是 to。✗ Split it to phases → ✓ Split it into phases"
+    sentence:
+      en: "Can we split it into phases and launch the main page first?"
+      ja: "段階に分けて、まずメインページから公開できませんか？"
+      zh: "我們可以分成幾個階段，先上線主頁面嗎？"
+
+  - id: what-is-flexible-here
+    word:
+      en: "what's flexible here"
+      ja: "ここで調整できるのはどこですか"
+      zh: "這裡有什麼可以調整"
+    reading: "wuts FLEK-suh-bul HEER"
+    phonetic: "/wʌts ˈfleksəbəl hɪr/"
+    description:
+      en: "Ask which part can change: date, scope or budget. It opens the talk instead of ending it."
+      ja: "日程・範囲・予算のどこが動かせるかを聞く。話を終わらせず、広げる質問。"
+      zh: "問日期、範圍、預算哪一個能動。這是打開討論，而不是結束討論。"
+    sentence:
+      en: "I want to help, so what's flexible here, the date or the scope?"
+      ja: "力になりたいので、ここで調整できるのは日程と範囲のどちらですか？"
+      zh: "我想幫忙，所以這裡哪個可以調整，日期還是範圍？"
+
+  - id: a-bit-of-buffer
+    word:
+      en: "a bit of buffer"
+      ja: "少し余裕"
+      zh: "一點緩衝時間"
+    reading: "uh BIT uv BUF-er"
+    phonetic: "/ə bɪt əv ˈbʌfər/"
+    description:
+      en: "Time you keep for surprises. 'Buffer' is a noun, so say 'a bit of buffer', not 'a bit buffer'."
+      ja: "想定外に備えて残しておく時間。buffer は名詞なので a bit of buffer と言う。"
+      zh: "為突發狀況預留的時間。buffer 是名詞，所以說 a bit of buffer。"
+    sentence:
+      en: "Let's leave a bit of buffer in case the client changes something."
+      ja: "客先が何か変更するかもしれないので、少し余裕を残しましょう。"
+      zh: "客戶可能還會改東西，我們留一點緩衝時間吧。"
+
+  - id: im-at-capacity
+    word:
+      en: "I'm at capacity"
+      ja: "もう手一杯です"
+      zh: "我的工作量已經滿了"
+    reading: "im at kuh-PAS-uh-tee"
+    phonetic: "/aɪm æt kəˈpæsəti/"
+    description:
+      en: "Say your workload is full without sounding lazy. Add what you are already doing."
+      ja: "怠けているように聞こえずに、もう余裕がないと伝える。今やっていることを添える。"
+      zh: "說自己工作已經滿載，又不會顯得在偷懶。後面補上你手上正在做的事。"
+    sentence:
+      en: "I'm at capacity this week with the audit."
+      ja: "今週は監査対応で手一杯です。"
+      zh: "這週我被稽核的事塞滿了。"
+
+  - id: i-can-take-that-on
+    word:
+      en: "I can take that on"
+      ja: "それは引き受けられます"
+      zh: "這個我可以接"
+    reading: "eye kan TAYK that AWN"
+    phonetic: "/aɪ kæn teɪk ðæt ɑːn/"
+    description:
+      en: "Agree to a new task, often with a condition. ✗ I can take on that → ✓ I can take that on, if we move the other report."
+      ja: "新しい仕事を引き受けるときに使い、条件を付けることが多い。✗ I can take on that → ✓ I can take that on, if we move the other report."
+      zh: "答應接新任務，常會附帶條件。✗ I can take on that → ✓ I can take that on, if we move the other report."
+    sentence:
+      en: "I can take that on, if the other report moves to next week."
+      ja: "もう一つのレポートが来週になるなら、それは引き受けられます。"
+      zh: "如果另一份報告延到下週，這個我可以接。"
+
+  - id: i-can-commit-to
+    word:
+      en: "I can commit to"
+      ja: "〜ならお約束できます"
+      zh: "我可以保證"
+    reading: "eye kan kuh-MIT too"
+    phonetic: "/aɪ kæn kəˈmɪt tu/"
+    description:
+      en: "Promise only what you are sure of. Use a noun or -ing after 'to'. ✗ I can commit to finish → ✓ I can commit to finishing the first part."
+      ja: "確実にできることだけ約束する。to の後は名詞か -ing。✗ I can commit to finish → ✓ I can commit to finishing the first part."
+      zh: "只承諾你有把握的事。to 後面接名詞或 -ing。✗ I can commit to finish → ✓ I can commit to finishing the first part."
+    sentence:
+      en: "I can commit to finishing the first part by Friday."
+      ja: "第1部分は金曜までに終えるとお約束できます。"
+      zh: "第一部分我可以保證週五前完成。"
+
+  - id: meet-in-the-middle
+    word:
+      en: "meet in the middle"
+      ja: "間を取る"
+      zh: "各讓一步"
+    reading: "MEET in thuh MID-ul"
+    phonetic: "/miːt ɪn ðə ˈmɪdəl/"
+    description:
+      en: "Agree on something between two positions, like a date in between. It sounds friendly, not weak."
+      ja: "両者の中間で折り合う。日程を間に取るなど。弱腰ではなく、友好的に聞こえる。"
+      zh: "雙方各退一步，例如日期取中間。聽起來是友善，不是示弱。"
+    sentence:
+      en: "You need it Tuesday and I need Friday, so let's meet in the middle."
+      ja: "そちらは火曜、こちらは金曜が希望なので、間を取りましょう。"
+      zh: "你要週二、我需要到週五，那我們各讓一步吧。"
+
+chat:
+  conversations:
+    - id: deadline-1-manager-request
+      title:
+        en: "A Tight Request"
+        ja: "急な依頼"
+        zh: "臨時趕件"
+      messages:
+        - role: partner
+          text:
+            en: "Hi Kevin, can you finish the pricing deck by Wednesday? The director wants it early."
+            ja: "ケビン、価格資料を水曜までに仕上げられる？部長が早めに見たいって。"
+            zh: "Kevin，價格簡報可以週三前做完嗎？處長想早點看。"
+        - role: user
+          text:
+            en: "Wednesday is tight, because I'm still waiting for the new numbers. How firm is the deadline?"
+            ja: "水曜はかなりきついです。まだ新しい数字待ちなので。締め切りはどのくらい動かせませんか？"
+            zh: "週三很趕，因為新的數字我還在等。這個期限有多硬？"
+        - role: partner
+          text:
+            en: "The meeting is Friday morning, so it's not fully fixed. What can you do?"
+            ja: "会議は金曜の朝だから、完全に固定ではないよ。何ができそう？"
+            zh: "會議是週五早上，所以不算完全卡死。你覺得可以怎麼做？"
+        - role: user
+          text:
+            en: "The earliest I can do is Thursday noon. Would it work if I sent you the first half on Wednesday?"
+            ja: "早くても木曜の昼になります。前半を水曜にお送りする、ではいかがでしょうか？"
+            zh: "我最快只能週四中午。如果我週三先給你前半部，這樣可以嗎？"
+        - role: partner
+          text:
+            en: "That works. The director can check the structure first."
+            ja: "それならいいよ。部長が先に構成を確認できるし。"
+            zh: "可以。處長就能先看架構。"
+        - role: user
+          text:
+            en: "Great. I can commit to sending the first half by 5 p.m. on Wednesday."
+            ja: "よかったです。水曜の午後5時までに前半をお送りするとお約束します。"
+            zh: "太好了。我可以保證週三下午五點前把前半部寄給你。"
+
+    - id: deadline-2-two-priorities
+      title:
+        en: "Two Priorities"
+        ja: "仕事が重なった"
+        zh: "兩件事撞期"
+      messages:
+        - role: partner
+          text:
+            en: "Rachel, sales also needs a customer list from you by Friday."
+            ja: "レイチェル、営業からも金曜までに顧客リストがほしいって。"
+            zh: "Rachel，業務那邊也要你週五前給客戶名單。"
+        - role: user
+          text:
+            en: "I'm at capacity this week with the month-end closing. What should come first?"
+            ja: "今週は月末の締め処理で手一杯です。何を先にやるべきでしょうか？"
+            zh: "這週我被月結塞滿了。哪一個要先做？"
+        - role: partner
+          text:
+            en: "The closing is the priority. Can the list wait a few days?"
+            ja: "月末の締めが最優先。リストは数日待てそう？"
+            zh: "月結是第一優先。名單可以晚幾天嗎？"
+        - role: user
+          text:
+            en: "I can take that on, if we move the list to next Tuesday. Realistically, I need two days."
+            ja: "リストが来週の火曜になるなら、それは引き受けられます。現実的に言うと、2日必要です。"
+            zh: "如果名單延到下週二，這個我可以接。說實際一點，我需要兩天。"
+        - role: partner
+          text:
+            en: "Let me ask sales. What's flexible here, the date or the list size?"
+            ja: "営業に聞いてみる。ここで調整できるのは日程とリストの量、どっちかな？"
+            zh: "我去問業務。這裡有什麼能調整，日期還是名單的量？"
+        - role: user
+          text:
+            en: "Both. I could send the top 50 customers on Friday and the rest on Tuesday."
+            ja: "どちらも可能です。上位50社は金曜、残りは火曜にお送りできます。"
+            zh: "兩個都可以。我週五先給前 50 大客戶，其他的週二給。"
+
+    - id: deadline-3-client-scope
+      title:
+        en: "Client Scope Talk"
+        ja: "客先との範囲調整"
+        zh: "跟客戶談範圍"
+      messages:
+        - role: partner
+          text:
+            en: "We need the full website live by the 15th. All ten pages, no exceptions."
+            ja: "15日までにサイト全体を公開したいです。10ページすべて、例外なしで。"
+            zh: "我們希望 15 號前整個網站上線。十個頁面全部，不能少。"
+        - role: user
+          text:
+            en: "I understand. Could we split it into phases and launch the main pages first?"
+            ja: "承知しました。段階に分けて、まず主要ページから公開できませんか？"
+            zh: "了解。我們可以分成幾個階段，先上線主要頁面嗎？"
+        - role: partner
+          text:
+            en: "Why? We already paid for the whole project."
+            ja: "なぜですか？プロジェクト全体の費用はもう払っています。"
+            zh: "為什麼？整個案子的費用我們都付了。"
+        - role: user
+          text:
+            en: "If we push the last four pages to the 22nd, we can leave a bit of buffer for testing."
+            ja: "最後の4ページを22日に延ばせるなら、テストの余裕を少し残せます。"
+            zh: "如果最後四頁延到 22 號，我們就能留一點緩衝時間做測試。"
+        - role: partner
+          text:
+            en: "Hmm. We have a campaign on the 18th. We need at least six pages by then."
+            ja: "うーん。18日にキャンペーンがあるので、それまでに最低6ページは必要です。"
+            zh: "嗯，我們 18 號有活動，那之前至少要有六頁。"
+        - role: user
+          text:
+            en: "Then let's meet in the middle. Six pages on the 17th, and the rest on the 22nd."
+            ja: "では間を取りましょう。6ページを17日に、残りを22日に。"
+            zh: "那我們各讓一步：17 號上線六頁，剩下的 22 號。"
+
+quiz:
+  questionsPerRound: 5
+  xpReward: 25
+  cloze:
+    - sentence: "I can't finish it by Monday. Honestly, ___ Wednesday morning."
+      options: ["the earliest I can do is", "how firm is", "I'm at capacity with", "let's meet in the middle of"]
+      answer: "the earliest I can do is"
+      explain:
+        en: "You are giving your real earliest date, so use 'The earliest I can do is' plus the day."
+        ja: "実際に可能な最短の日を伝えているので、The earliest I can do is のあとに日付を置く。"
+        zh: "你是在告知自己最快能做到的日子，所以用 The earliest I can do is 加上日期。"
+    - sentence: "Before I answer, ___? Can it move at all?"
+      options: ["how firm is the deadline", "what should come first", "I can take that on", "a bit of buffer"]
+      answer: "how firm is the deadline"
+      explain:
+        en: "'Can it move at all' asks about the date, so check how firm the deadline is."
+        ja: "動かせるかどうかは期日の話なので、how firm is the deadline で確認する。"
+        zh: "能不能動是在問日期，所以用 how firm is the deadline 來確認。"
+    - sentence: "Both reports are due Friday. Tell me, ___, the budget or the audit?"
+      options: ["what should come first", "I can commit to", "that's tight", "meet in the middle"]
+      answer: "what should come first"
+      explain:
+        en: "Two tasks compete for your time, so ask which one to do first."
+        ja: "2つの仕事が時間を取り合っているので、どちらを先にやるか聞く。"
+        zh: "兩件事在搶你的時間，所以問哪一個要先做。"
+    - sentence: "Hmm, ___ I sent you a draft tonight and the final version tomorrow?"
+      options: ["would it work if", "how firm is", "I'm at capacity if", "realistically if"]
+      answer: "would it work if"
+      explain:
+        en: "You are offering another plan as a question, and 'sent' (past) follows 'if'."
+        ja: "別案を質問の形で出しており、if の後は過去形の sent になる。"
+        zh: "你是用問句提出替代方案，if 後面接過去式 sent。"
+    - sentence: "___ Friday, we can include the security check."
+      options: ["if we push it to", "if we split it into", "if I take that on", "if I commit to"]
+      answer: "if we push it to"
+      explain:
+        en: "A later date is linked to a better result, so use 'push it to' plus the day."
+        ja: "遅い日付とより良い成果を結びつけているので、push it to のあとに日付を置く。"
+        zh: "把較晚的日期和更好的結果連起來，所以用 push it to 加上日期。"
+    - sentence: "The project is big, so can we ___ and deliver the login part first?"
+      options: ["split it into phases", "meet in the middle", "take that on", "push it to"]
+      answer: "split it into phases"
+      explain:
+        en: "Delivering a big task in parts is 'split it into phases'. Remember 'into'."
+        ja: "大きな仕事を分けて納品するのは split it into phases。into を忘れずに。"
+        zh: "把大工作分批交付就是 split it into phases，別忘了 into。"
+    - sentence: "I don't want to promise too much, but ___ finishing the first draft by Friday."
+      options: ["I can commit to", "I'm at capacity for", "what's flexible about", "I can take that on"]
+      answer: "I can commit to"
+      explain:
+        en: "You promise only what you are sure of, and 'commit to' is followed by -ing."
+        ja: "確実にできることだけ約束する場面で、commit to の後は -ing になる。"
+        zh: "只承諾有把握的事，而且 commit to 後面接 -ing。"
+    - sentence: "You want it Tuesday and I need Friday. Let's ___ and say Thursday."
+      options: ["meet in the middle", "split it into phases", "push it to", "take that on"]
+      answer: "meet in the middle"
+      explain:
+        en: "Thursday sits between Tuesday and Friday, so both sides give a little: meet in the middle."
+        ja: "木曜は火曜と金曜の間なので、お互いに歩み寄る meet in the middle。"
+        zh: "週四介於週二與週五之間，雙方各讓一步，就是 meet in the middle。"
