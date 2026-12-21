@@ -1,0 +1,415 @@
+# Chapter: Week 17 - Explaining a Problem
+# Phrases for describing what is wrong, what you already tried, and what it affects.
+# Structure: Problem -> Tried -> Impact.
+meta:
+  id: explaining-a-problem
+  title:
+    en: "Explaining a Problem"
+    ja: "問題と状況の説明"
+    zh: "說明問題與狀況"
+  description:
+    en: "Describe a problem clearly: It's not working since, The issue seems to be, We've tried, The impact is. Say what happened, what you did and what it affects."
+    ja: "問題を分かりやすく説明する。It's not working since、The issue seems to be、We've tried、The impact is。何が起きて、何を試し、何に影響するかを伝えます。"
+    zh: "把問題講清楚：It's not working since、The issue seems to be、We've tried、The impact is，也學怎麼說發生什麼事、試過什麼、影響到哪裡。"
+  icon: "build"
+  order: 17
+  level: intermediate
+
+words:
+  - id: problem-tried-impact
+    word:
+      en: "Problem → Tried → Impact"
+      ja: "問題 → 試したこと → 影響"
+      zh: "問題 → 試過什麼 → 影響"
+    reading: "PRAH-blum, TRYD, IM-pakt"
+    phonetic: "/ˈprɑːbləm traɪd ˈɪmpækt/"
+    description:
+      en: "A clear order for reporting a problem: say what is wrong, what you already tried, then who or what it affects."
+      ja: "問題を報告するときの分かりやすい順番。何がおかしいか、何を試したか、誰や何に影響するかを話す。"
+      zh: "回報問題時的清楚順序：先說哪裡出錯，再說已經試過什麼，最後說影響到誰或什麼。"
+    sentence:
+      en: "The upload fails. We restarted it twice. Customers can't send files."
+      ja: "アップロードが失敗します。2回再起動しました。お客様がファイルを送れません。"
+      zh: "上傳會失敗。我們重開過兩次。客戶沒辦法傳檔案。"
+
+  - id: im-having-trouble-with
+    word:
+      en: "I'm having trouble with"
+      ja: "〜がうまくいかなくて困っています"
+      zh: "我在處理...時遇到困難"
+    reading: "im HAV-ing TRUB-ul with"
+    phonetic: "/aɪm ˈhævɪŋ ˈtrʌbəl wɪð/"
+    description:
+      en: "A polite way to open a problem. Use 'with' plus a noun or -ing. ✗ I have trouble to log in → ✓ I'm having trouble logging in."
+      ja: "問題を切り出す丁寧な言い方。with の後は名詞か -ing。✗ I have trouble to log in → ✓ I'm having trouble logging in."
+      zh: "禮貌地開啟問題的說法。with 後面接名詞或 -ing。✗ I have trouble to log in → ✓ I'm having trouble logging in."
+    sentence:
+      en: "I'm having trouble with the VPN since this morning."
+      ja: "今朝から VPN がうまくつながらなくて困っています。"
+      zh: "我從今天早上開始，VPN 就一直有問題。"
+
+  - id: its-not-working-since
+    word:
+      en: "it hasn't worked since"
+      ja: "〜から動かなくなりました"
+      zh: "從...開始就不能用"
+    reading: "it HAZ-unt WURKT sins"
+    phonetic: "/ɪt ˈhæzənt wɝːkt sɪns/"
+    description:
+      en: "Say when a problem started. Use the present perfect with 'since'. ✗ It doesn't work since Monday → ✓ It hasn't worked since Monday."
+      ja: "問題がいつ始まったかを言う。since と現在完了を使う。✗ It doesn't work since Monday → ✓ It hasn't worked since Monday."
+      zh: "說明問題從什麼時候開始。since 要搭配現在完成式。✗ It doesn't work since Monday → ✓ It hasn't worked since Monday."
+    sentence:
+      en: "The printer on our floor hasn't worked since the update on Monday."
+      ja: "うちのフロアのプリンターは、月曜のアップデート以来動いていません。"
+      zh: "我們這層的印表機，從週一更新之後就不能用了。"
+
+  - id: heres-what-happened
+    word:
+      en: "here's what happened"
+      ja: "何があったかというと"
+      zh: "事情是這樣的"
+    reading: "heerz WUT HAP-und"
+    phonetic: "/hɪrz wʌt ˈhæpənd/"
+    description:
+      en: "Start a short story of the problem. Keep it in the past tense and in time order."
+      ja: "問題の経緯を短く話し始める言い方。過去形で、時間の順に話す。"
+      zh: "開始簡短交代事情經過。用過去式，並照時間順序講。"
+    sentence:
+      en: "Here's what happened: I clicked send, and the file disappeared."
+      ja: "何があったかというと、送信を押したら、ファイルが消えました。"
+      zh: "事情是這樣的：我按下傳送，檔案就不見了。"
+
+  - id: the-issue-seems-to-be
+    word:
+      en: "the issue seems to be"
+      ja: "原因は〜のようです"
+      zh: "問題似乎出在"
+    reading: "thee ISH-oo SEEMZ too BEE"
+    phonetic: "/ði ˈɪʃu siːmz tə bi/"
+    description:
+      en: "Share your guess about the cause without sounding too sure. Use it when you have not checked everything."
+      ja: "原因についての推測を、断定せずに伝える。まだ全部は確認していないときに使う。"
+      zh: "說出你對原因的推測，但不顯得太篤定。還沒全部確認時很好用。"
+    sentence:
+      en: "The issue seems to be the file size. Anything over 20 MB fails."
+      ja: "原因はファイルサイズのようです。20 MB を超えるものは失敗します。"
+      zh: "問題似乎出在檔案大小。超過 20 MB 的都會失敗。"
+
+  - id: as-far-as-i-can-tell
+    word:
+      en: "as far as I can tell"
+      ja: "私が見る限りでは"
+      zh: "就我所知"
+    reading: "az FAR az eye kan TEL"
+    phonetic: "/æz fɑːr æz aɪ kæn ˈtel/"
+    description:
+      en: "Add it when you are not fully sure. It tells people what you can see, not the whole picture."
+      ja: "完全には確信がないときに添える。見えている範囲の話だと伝わる。"
+      zh: "還沒百分之百確定時加上它，表示這只是你目前看得到的範圍。"
+    sentence:
+      en: "As far as I can tell, only the Taipei office is affected."
+      ja: "私が見る限りでは、影響があるのは台北オフィスだけです。"
+      zh: "就我所知，只有台北辦公室受影響。"
+
+  - id: it-keeps-happening
+    word:
+      en: "it keeps happening"
+      ja: "何度も起きます"
+      zh: "一直重複發生"
+    reading: "it KEEPS HAP-un-ing"
+    phonetic: "/ɪt kiːps ˈhæpənɪŋ/"
+    description:
+      en: "Describe a problem that repeats. Use -ing after 'keeps'. ✗ It keeps to crash → ✓ It keeps crashing."
+      ja: "繰り返し起きる問題を言う。keeps の後は -ing。✗ It keeps to crash → ✓ It keeps crashing."
+      zh: "描述一再發生的問題。keeps 後面接 -ing。✗ It keeps to crash → ✓ It keeps crashing."
+    sentence:
+      en: "The app keeps crashing when I open the report."
+      ja: "レポートを開くと、アプリが何度もクラッシュします。"
+      zh: "我一打開報表，App 就一直當掉。"
+
+  - id: weve-tried
+    word:
+      en: "we've tried"
+      ja: "すでに〜は試しました"
+      zh: "我們已經試過"
+    reading: "weev TRYD"
+    phonetic: "/wiv ˈtraɪd/"
+    description:
+      en: "Say what you already did, so nobody suggests it again. Add the result: 'We've tried restarting it, but it didn't help.'"
+      ja: "すでにやったことを伝え、同じ提案を避ける。結果も添える。We've tried restarting it, but it didn't help."
+      zh: "說明已經做過的事，避免別人再建議同一招。最好附上結果。We've tried restarting it, but it didn't help."
+    sentence:
+      en: "We've tried clearing the cache, but it didn't help."
+      ja: "キャッシュを消してみましたが、効果はありませんでした。"
+      zh: "我們已經試過清除快取，但沒有用。"
+
+  - id: i-ruled-out
+    word:
+      en: "I've ruled out"
+      ja: "〜の可能性は除外しました"
+      zh: "我已經排除"
+    reading: "ive ROOLD OWT"
+    phonetic: "/aɪv ruːld ˈaʊt/"
+    description:
+      en: "Say which causes you checked and crossed off. It shows you did your homework before asking for help."
+      ja: "確認して原因から外したものを伝える。助けを求める前に調べたことが伝わる。"
+      zh: "說明你檢查過、已經劃掉的原因。表示求助前你有先做功課。"
+    sentence:
+      en: "I've ruled out the Wi-Fi, because a cable gives the same error."
+      ja: "Wi-Fi は除外しました。有線でも同じエラーが出るので。"
+      zh: "我已經排除 Wi-Fi，因為接網路線也是同樣的錯誤。"
+
+  - id: the-impact-is
+    word:
+      en: "the impact is"
+      ja: "影響としては"
+      zh: "影響是"
+    reading: "thee IM-pakt iz"
+    phonetic: "/ði ˈɪmpækt ɪz/"
+    description:
+      en: "Explain who or what is affected, and how much. Numbers help: how many people, how many hours."
+      ja: "誰や何にどのくらい影響があるかを説明する。人数や時間など、数字があると伝わりやすい。"
+      zh: "說明誰或什麼受到影響、影響多大。加上人數、小時數這類數字會更清楚。"
+    sentence:
+      en: "The impact is about 30 orders waiting since this morning."
+      ja: "影響としては、今朝から約30件の注文が止まっています。"
+      zh: "影響是從早上到現在，大約有 30 張訂單卡住了。"
+
+  - id: its-affecting
+    word:
+      en: "it's affecting"
+      ja: "〜に影響が出ています"
+      zh: "這會影響到"
+    reading: "its uh-FEK-ting"
+    phonetic: "/ɪts əˈfektɪŋ/"
+    description:
+      en: "Name what is hurt by the problem. Use 'affect' as a verb: ✗ It's effecting the team → ✓ It's affecting the team."
+      ja: "問題で何が困っているかを挙げる。affect は動詞。✗ It's effecting the team → ✓ It's affecting the team."
+      zh: "指出問題影響到哪裡。affect 是動詞。✗ It's effecting the team → ✓ It's affecting the team."
+    sentence:
+      en: "It's affecting the whole sales team, not just me."
+      ja: "私だけでなく、営業チーム全体に影響が出ています。"
+      zh: "這影響到整個業務團隊，不只是我。"
+
+  - id: its-urgent-because
+    word:
+      en: "it's time-sensitive"
+      ja: "急ぎの対応が必要です"
+      zh: "這件事很急"
+    reading: "its TYM SEN-suh-tiv"
+    phonetic: "/ɪts ˈtaɪm ˈsensətɪv/"
+    description:
+      en: "Tell people they need to act soon. Give the deadline right after: it's time-sensitive because the client call is at 3."
+      ja: "早めの対応が必要だと伝える。すぐ後に期限を添える。It's time-sensitive because the client call is at 3."
+      zh: "告訴對方需要盡快處理。後面直接接上期限。It's time-sensitive because the client call is at 3."
+    sentence:
+      en: "It's time-sensitive, because the client call is at three today."
+      ja: "急ぎの対応が必要です。今日の3時にお客様との電話会議があるので。"
+      zh: "這件事很急，因為今天下午三點有客戶電話會議。"
+
+  - id: could-you-take-a-look
+    word:
+      en: "could you take a look at"
+      ja: "〜を見ていただけますか"
+      zh: "可以請你看一下"
+    reading: "kood yoo TAYK uh LOOK at"
+    phonetic: "/kʊd ju teɪk ə ˈlʊk æt/"
+    description:
+      en: "Ask someone to check the problem. Say 'take a look at', not 'see at'. ✗ Could you see at this error? → ✓ Could you take a look at this error?"
+      ja: "問題を確認してほしいと頼む。see at ではなく take a look at。✗ Could you see at this error? → ✓ Could you take a look at this error?"
+      zh: "請對方幫忙看問題。是 take a look at，不是 see at。✗ Could you see at this error? → ✓ Could you take a look at this error?"
+    sentence:
+      en: "Could you take a look at the error log when you get a chance?"
+      ja: "お手すきのときに、エラーログを見ていただけますか？"
+      zh: "你有空的時候，可以幫我看一下錯誤紀錄嗎？"
+
+  - id: in-the-meantime
+    word:
+      en: "in the meantime"
+      ja: "それまでの間は"
+      zh: "在那之前"
+    reading: "in thuh MEEN-tym"
+    phonetic: "/ɪn ðə ˈmiːntaɪm/"
+    description:
+      en: "Offer a temporary fix while the real fix is not ready. Put a comma after it."
+      ja: "本当の解決までの間の一時対応を示す。後ろにカンマを置く。"
+      zh: "正式解法還沒好之前，提出暫時的做法。後面要加逗號。"
+    sentence:
+      en: "In the meantime, I'll enter the orders by hand."
+      ja: "それまでの間は、注文を手入力で対応します。"
+      zh: "在那之前，我會先手動輸入訂單。"
+
+chat:
+  conversations:
+    - id: problem-1-it-support
+      title:
+        en: "Calling IT Support"
+        ja: "IT への問い合わせ"
+        zh: "找資訊部門求助"
+      messages:
+        - role: partner
+          text:
+            en: "IT helpdesk, this is Leo. How can I help?"
+            ja: "IT ヘルプデスクのレオです。どうされましたか？"
+            zh: "資訊部服務台，我是 Leo。需要什麼協助？"
+        - role: user
+          text:
+            en: "Hi Leo, I'm having trouble with the VPN. It hasn't worked since the update last night."
+            ja: "こんにちは、レオさん。VPN がうまくつながらなくて困っています。昨夜のアップデートから動いていません。"
+            zh: "嗨 Leo，我的 VPN 有問題。從昨晚更新之後就不能用了。"
+        - role: partner
+          text:
+            en: "Okay. Did you try anything yet?"
+            ja: "なるほど。何かもう試しましたか？"
+            zh: "了解。你有先試過什麼嗎？"
+        - role: user
+          text:
+            en: "We've tried restarting the laptop, and I've ruled out the Wi-Fi, because a cable gives the same error."
+            ja: "ノートパソコンの再起動は試しました。Wi-Fi は除外しました。有線でも同じエラーが出るので。"
+            zh: "我們試過重開筆電，也排除了 Wi-Fi，因為接網路線也是同樣的錯誤。"
+        - role: partner
+          text:
+            en: "Thanks. The issue could be your password. It might have expired."
+            ja: "ありがとうございます。パスワードが原因かもしれません。期限切れの可能性があります。"
+            zh: "謝謝。可能跟密碼有關，也許已經過期了。"
+        - role: user
+          text:
+            en: "That makes sense. It's time-sensitive, because I have a client call at two."
+            ja: "なるほど。急ぎの対応が必要です。2時にお客様との電話会議があるので。"
+            zh: "有道理。這件事很急，因為我兩點有客戶電話會議。"
+
+    - id: problem-2-warehouse-update
+      title:
+        en: "Warehouse Problem"
+        ja: "倉庫でのトラブル"
+        zh: "倉庫出問題"
+      messages:
+        - role: partner
+          text:
+            en: "Nina, I saw your message about the shipments. What's going on?"
+            ja: "ニーナ、出荷についてのメッセージを見たよ。何が起きているの？"
+            zh: "Nina，我看到你傳的出貨訊息了。發生什麼事？"
+        - role: user
+          text:
+            en: "Here's what happened: the system keeps rejecting new labels, so we can't print them."
+            ja: "何があったかというと、システムが新しいラベルを何度も拒否して、印刷できないんです。"
+            zh: "事情是這樣的：系統一直拒絕新的標籤，所以我們沒辦法印。"
+        - role: partner
+          text:
+            en: "Is it only your warehouse?"
+            ja: "そちらの倉庫だけ？"
+            zh: "只有你們倉庫這樣嗎？"
+        - role: user
+          text:
+            en: "As far as I can tell, yes. But the impact is about 40 parcels waiting since noon."
+            ja: "私が見る限りでは、そうです。ただ、影響としては、昼から約40個の荷物が止まっています。"
+            zh: "就我所知是的。但影響是從中午到現在，大約有 40 個包裹卡住了。"
+        - role: partner
+          text:
+            en: "Okay, I'll ask the vendor to take a look. What can you do now?"
+            ja: "わかった、ベンダーに見てもらうよう頼むね。今できることは？"
+            zh: "好，我請廠商來看看。你們現在能怎麼處理？"
+        - role: user
+          text:
+            en: "In the meantime, we'll write the labels by hand for the urgent orders."
+            ja: "それまでの間は、急ぎの注文のラベルを手書きで対応します。"
+            zh: "在那之前，急件的標籤我們會先手寫。"
+
+    - id: problem-3-customer-complaint
+      title:
+        en: "Customer Issue"
+        ja: "お客様のトラブル"
+        zh: "客戶遇到問題"
+      messages:
+        - role: partner
+          text:
+            en: "Hi, I'm calling about your invoice. I can't open the file you sent."
+            ja: "もしもし、請求書の件でお電話しました。送っていただいたファイルが開けません。"
+            zh: "你好，我打來是為了發票的事。你寄的檔案我打不開。"
+        - role: user
+          text:
+            en: "Sorry about that. Could you tell me what you see? Does it show an error?"
+            ja: "申し訳ありません。何が表示されるか教えていただけますか？エラーは出ますか？"
+            zh: "抱歉造成困擾。可以告訴我你看到什麼嗎？有出現錯誤訊息嗎？"
+        - role: partner
+          text:
+            en: "Yes, it says the file is damaged. It keeps happening, even on my phone."
+            ja: "はい、ファイルが壊れていると出ます。何度やっても同じで、スマホでもダメです。"
+            zh: "有，它說檔案毀損了。一直都這樣，用手機也一樣。"
+        - role: user
+          text:
+            en: "I see. The issue seems to be the file format. I'll send it again as a PDF."
+            ja: "なるほど。原因はファイル形式のようです。PDF でもう一度お送りします。"
+            zh: "了解。問題似乎出在檔案格式。我再用 PDF 寄一次給你。"
+        - role: partner
+          text:
+            en: "Thank you. It's affecting our payment, so please be quick."
+            ja: "ありがとうございます。支払い手続きに影響が出ているので、お急ぎください。"
+            zh: "謝謝。這會影響我們付款，所以麻煩快一點。"
+        - role: user
+          text:
+            en: "Of course. You'll get it in five minutes, and I'll call you to check it opens."
+            ja: "もちろんです。5分以内にお送りして、開けるかお電話で確認します。"
+            zh: "沒問題。五分鐘內寄給你，我再打電話確認能不能開。"
+
+quiz:
+  questionsPerRound: 5
+  xpReward: 25
+  cloze:
+    - sentence: "The shared drive is down. ___ Monday, and nobody knows why."
+      options: ["it hasn't worked since", "it doesn't work since", "it isn't working for", "it didn't work from"]
+      answer: "it hasn't worked since"
+      explain:
+        en: "A problem that started in the past and continues now needs the present perfect with 'since'."
+        ja: "過去に始まって今も続く問題なので、since と現在完了を使う。"
+        zh: "問題從過去開始、現在還在，所以 since 要搭配現在完成式。"
+    - sentence: "This error is not a one-time thing. ___ every hour."
+      options: ["it keeps happening", "it hasn't worked", "it's time-sensitive", "it's affecting"]
+      answer: "it keeps happening"
+      explain:
+        en: "A problem that repeats uses 'keeps' plus -ing: it keeps happening."
+        ja: "繰り返し起きる問題は keeps のあとに -ing を置く。"
+        zh: "一再發生的問題用 keeps 加 -ing。"
+    - sentence: "We restarted the router and changed the password. ___ both, but nothing changed."
+      options: ["we've tried", "the impact is", "in the meantime", "it's affecting"]
+      answer: "we've tried"
+      explain:
+        en: "You are telling what you already did, so use 'We've tried' plus the action."
+        ja: "すでにやったことを伝えているので、We've tried のあとに行動を置く。"
+        zh: "你在說已經做過的事，所以用 We've tried 加上動作。"
+    - sentence: "I haven't checked everything yet, but ___ the old software version."
+      options: ["the issue seems to be", "the impact is", "I've ruled out", "it's time-sensitive"]
+      answer: "the issue seems to be"
+      explain:
+        en: "This is a guess about the cause, so 'seems to be' keeps it from sounding too sure."
+        ja: "原因の推測なので、seems to be で断定を避ける。"
+        zh: "這是對原因的推測，用 seems to be 不會顯得太篤定。"
+    - sentence: "___ about 200 customers can't log in, and the team is getting angry calls."
+      options: ["the impact is", "here's what happened", "in the meantime", "could you take a look at"]
+      answer: "the impact is"
+      explain:
+        en: "Numbers of people and what it causes are the impact of the problem."
+        ja: "影響を受ける人数や起きていることは、問題の影響にあたる。"
+        zh: "受影響的人數與造成的狀況，就是問題的影響。"
+    - sentence: "The fix needs two days. ___, I'll send the reports by email."
+      options: ["in the meantime", "as far as I can tell", "it keeps", "could you take a look at"]
+      answer: "in the meantime"
+      explain:
+        en: "A temporary plan until the real fix is ready starts with 'In the meantime,'."
+        ja: "本当の解決までの一時対応は In the meantime, で始める。"
+        zh: "正式解法完成前的暫時做法，用 In the meantime, 開頭。"
+    - sentence: "I've seen two warnings in the log. ___ the error message when you have time?"
+      options: ["could you take a look at", "I'm having trouble with", "we've tried", "it's affecting"]
+      answer: "could you take a look at"
+      explain:
+        en: "You ask someone to check something, so use 'take a look at', not 'see at'."
+        ja: "確認を頼む場面なので、see at ではなく take a look at を使う。"
+        zh: "你是請人幫忙看，所以用 take a look at，不是 see at。"
+    - sentence: "I tested it on three computers, so ___ my laptop as the cause."
+      options: ["I've ruled out", "it's affecting", "here's what happened", "the impact is"]
+      answer: "I've ruled out"
+      explain:
+        en: "You checked and crossed off a possible cause, which is 'rule out'."
+        ja: "確認して原因から外したので、rule out を使う。"
+        zh: "你檢查過並把可能原因劃掉，就是 rule out。"
