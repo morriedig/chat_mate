@@ -58,7 +58,11 @@ chat_mate/
 │   ├── public-zh/                # Chinese edition icons (public/ is the English one)
 │   ├── scripts/
 │   │   ├── check-chapter.mjs     # YAML chapter checks
-│   │   └── check-zh.mjs          # zh content checks (Traditional only, pinyin per character)
+│   │   ├── check-zh.mjs          # zh content checks (Traditional only, pinyin per character)
+│   │   └── build-widget-data.mjs # npm run widget:data: daily en yml → ios/App/ChatMateWidget/widget-data.json
+│   ├── ios/App/
+│   │   ├── ChatMateWidget/       # iOS lock screen widget extension (WidgetKit, iOS 16+): random word/pattern
+│   │   └── WidgetSnapshots/      # Mac-only swiftc scripts (timeline test, PNG render); not in any target
 │   ├── index.html                # viewport-fit=cover, apple-mobile-web-app-capable
 │   ├── src/
 │   │   ├── main.js               # App init: Vue 3, i18n, router
@@ -285,6 +289,9 @@ cd frontend && VITE_EDITION=zh npm run dev
 
 # Backend (port 3000)
 cd backend && npm start
+
+# Lock screen widget data (after changing daily en beginner/intermediate yml; ships with the next TestFlight build)
+cd frontend && npm run widget:data
 ```
 
 ## API Endpoints
@@ -394,7 +401,7 @@ Push to `master` triggers `.github/workflows/deploy.yml`:
 2. Build again with `VITE_EDITION=zh` into `frontend/dist-zh/` (base `/chat_mate/zh/app/`, assets from `public-zh/`)
 3. Publish `frontend/landing/` at `/chat_mate/`, `frontend/dist/` at `/chat_mate/app/`, `frontend/landing-zh/` at `/chat_mate/zh/` and `frontend/dist-zh/` at `/chat_mate/zh/app/` to the `gh-pages` branch
 
-The iOS app is the primary client (see `docs/ios.md`): it loads `/chat_mate/app/`, so web pushes reach the app without a new build. In a normal browser `/chat_mate/app/` redirects to the landing page; add `?web=1` once to use the app in a browser for testing.
+The iOS app is the primary client (see `docs/ios.md`): it loads `/chat_mate/app/`, so web pushes reach the app without a new build. Exception: changes to the lock screen widget's code (`frontend/ios/App/ChatMateWidget/`) or its data (daily en beginner/intermediate yml → `npm run widget:data`) need a new TestFlight build. In a normal browser `/chat_mate/app/` redirects to the landing page; add `?web=1` once to use the app in a browser for testing.
 
 ### Backend
 - **Production**: Google Apps Script (`Code.gs`) deployed as web app

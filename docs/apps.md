@@ -2,7 +2,7 @@
 
 這個資料夾（`chat_mate`）同時產出兩個 iPhone App 和它們的網頁版。兩個 App 共用同一份程式碼和同一個後端，建置時用一個參數決定做出哪一個。
 
-最後更新：2026-11-16
+最後更新：2026-12-20
 
 ## 一眼看完
 
@@ -14,7 +14,7 @@
 | 聊天對象 | Emma、Marcus、Sophia、James、Yuki | 美玲（Mei-ling，台北上班族）、志偉（Chih-wei，台南咖啡店老闆） |
 | iOS bundle ID | `com.morrie.chatmate` | `com.morrie.chatmate.zh` |
 | App Store Connect 名稱 | Chat Mate: AI English … | Chat Mate 華語 |
-| TestFlight | Build 5（內部群組「Me」） | Build 1（內部群組「Me」） |
+| TestFlight | Build 6（內部群組「Me」，2026-12-21，加鎖定畫面小工具） | Build 1（內部群組「Me」） |
 | 網頁版（App 本體） | https://morriedig.github.io/chat_mate/app/ | https://morriedig.github.io/chat_mate/zh/app/ |
 | 著陸頁 | https://morriedig.github.io/chat_mate/ | https://morriedig.github.io/chat_mate/zh/ |
 | 原生專案 | `frontend/ios/` | `frontend/ios-zh/` |
@@ -40,6 +40,7 @@
 - **聊天**：自由聊天、任務對話、角色扮演情境、觀點聊天；語音模式；「我卡住了」（只有英文對話有）；聊完的小結和「明天再說這句」。
 - **學習**：單字、字卡、測驗、填空、對話練習；英文中級每週一自動新增一章。
 - **其他**：日記、今日觀點、文章、等級測驗、完整備份與還原（iCloud Drive）。
+- **鎖定畫面小工具**（iOS，Build 6 起）：鎖定畫面（一行、長方形）與主畫面（小、中）隨機顯示一則初級／中級的單字或句型，附中文、用法說明與例句；每 20 分鐘自動換，iOS 17 以上可以按「換一則」。資料打包在 App 裡（`frontend/ios/App/ChatMateWidget/widget-data.json`），不連網、不存狀態。只有英文版有。
 
 ### 中文版（Chat Mate 華語）
 
@@ -71,6 +72,8 @@
 | 介面文字 | `frontend/src/i18n/locales/en.json`、`zh.json` | 用 `en.json`，再以 `zh-edition.en.json` 覆寫提到 English 的字串 |
 
 章節格式檢查：`node frontend/scripts/check-chapter.mjs <檔案>`（中文檔會自動改用 `check-zh.mjs`：檢查繁體、拼音、題數）。
+
+**小工具的資料**：英文版每日練習的初級、中級 `vocab.yml`、`patterns.yml` 改了以後，要跑 `cd frontend && npm run widget:data` 重新產生 `widget-data.json`，再重新上傳 TestFlight（資料在 App 裡，推網頁不會更新小工具）。`frontend/src/__tests__/unit/widgetData.spec.js` 會檢查 commit 進去的 JSON 跟 yml 一致；GitHub Actions 不跑 vitest，所以只有本機跑測試時擋得到。每週排程會先跑 vitest，如果有人改了每日練習的 yml 卻沒重跑，每週新章節會因為這支測試紅掉推不上去：修法是跑 `npm run widget:data` 再 commit（每週排程自己只寫 `chapters/en/intermediate/`，不碰每日練習，不會自己觸發這個問題）。
 
 ## 自動排程
 
@@ -105,7 +108,7 @@ cd ../backend && npm test
 |---|---|
 | 網頁（兩版一起） | 推上 `master`，GitHub Actions（`.github/workflows/deploy.yml`）會建英文版到 `/chat_mate/app/`、中文版到 `/chat_mate/zh/app/`，兩個著陸頁一起發佈。中文版建置失敗時英文版也會發佈不了。 |
 | 後端 | 用 clasp 推 Code.gs，再 `clasp deploy -i <production deployment id>` 更新同一個部署。**部署前一定確認 id 不是空的**，空的會另開一個新部署。clasp 設定與 deployment id 放在 repo 外。 |
-| iOS App | 見 `docs/ios.md`：建網頁 → `cap sync` → `xcodebuild archive` → 用手動簽章 `-exportArchive` 上傳。中文版加 `CHATMATE_EDITION=zh VITE_EDITION=zh`、專案改用 `ios-zh/`；上傳前檢查 archive 的 bundle ID，避免傳錯 App。 |
+| iOS App | 見 `docs/ios.md`：建網頁 → `cap sync` → `xcodebuild archive` → 用手動簽章 `-exportArchive` 上傳。中文版加 `CHATMATE_EDITION=zh VITE_EDITION=zh`、專案改用 `ios-zh/`；上傳前檢查 archive 的 bundle ID，避免傳錯 App。英文版的 build 號在 archive 指令帶 `CURRENT_PROJECT_VERSION=<號碼>`（App 與小工具一起套用）；小工具 `com.morrie.chatmate.widget` 也要自己的 App Store 描述檔，ExportOptions 兩個都要列。 |
 
 上線順序：有改後端 API 時，**先部署後端、再推前端**。後端新增的欄位都要做成選填，舊版前端才不會壞。
 
@@ -116,6 +119,7 @@ cd ../backend && npm test
 - `docs/plans/zh-edition.md`：中文版的計畫書（為什麼這樣做、做了什麼、不做什麼）
 - `docs/plans/voice-and-zh-checklist.md`：這一輪工作的 checklist 和之後再做的小問題
 - `docs/plans/weekly-chapter.md`：每週英文章節的寫法與路線圖
+- `docs/plans/lockscreen-widget.md`：鎖定畫面小工具的計畫書；`docs/plans/build-6-checklist.md`：Build 6 要實機確認的項目
 - `design/zh-icon/`：中文版圖示原稿（字型 Noto Sans TC Bold，SIL Open Font License）
 
 ## 之後再做的小問題

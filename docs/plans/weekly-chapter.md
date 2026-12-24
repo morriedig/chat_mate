@@ -121,6 +121,8 @@ npm run build
 
 （`check-chapter.mjs` 對舊章節會報 icon／emoji／cloze 的錯，那是舊規則，只對新檔案跑。）
 
+（vitest 若只有 `widgetData.spec.js` 的「matches the committed widget-data.json」失敗，原因是有人改了 `src/data/daily/en/` 的 yml 卻沒重新產生鎖定畫面小工具的資料，跟本週章節無關。不要自己修小工具相關檔案：停下來，在通知裡寫明這個原因，由人跑 `npm run widget:data` 並重新上傳 TestFlight。）
+
 建議再做一次畫面檢查（手機寬度不能有水平捲動）：
 
 1. `VITE_API_URL=http://api.test/chat npx vite --port 5210 --strictPort`（背景執行）
