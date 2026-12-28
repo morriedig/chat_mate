@@ -1,0 +1,11 @@
+{
+  "note": "Chinese small / medium at the default text size: id + device + size combinations the owner agreed may stay cut. Only add one with the owner's agreement. render.swift fails when an id is no longer in the data.",
+  "exceptions": [
+    {
+      "id": "pattern:intermediate:where-youre-coming-from",
+      "device": "se",
+      "size": "small",
+      "reason": "標題最小字級仍 4 行，意思放不下；使用者 2026-12-26 同意"
+    }
+  ]
+}

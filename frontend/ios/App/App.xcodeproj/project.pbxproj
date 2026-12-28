@@ -21,6 +21,10 @@
 		F0C4A7E1D000000000000013 /* WidgetItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0C4A7E1D000000000000004 /* WidgetItem.swift */; };
 		F0C4A7E1D000000000000014 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F0C4A7E1D000000000000006 /* Assets.xcassets */; };
 		F0C4A7E1D000000000000015 /* widget-data.json in Resources */ = {isa = PBXBuildFile; fileRef = F0C4A7E1D000000000000007 /* widget-data.json */; };
+		F0C4A7E1D000000000000017 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F0C4A7E1D000000000000008 /* PrivacyInfo.xcprivacy */; };
+		F0C4A7E1D000000000000019 /* SpeakIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0C4A7E1D00000000000000A /* SpeakIntent.swift */; };
+		F0C4A7E1D00000000000001A /* SpeakIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0C4A7E1D00000000000000A /* SpeakIntent.swift */; };
+		F0C4A7E1D000000000000018 /* ChatMateWidget.intentdefinition in Sources */ = {isa = PBXBuildFile; fileRef = F0C4A7E1D000000000000009 /* ChatMateWidget.intentdefinition */; };
 		F0C4A7E1D000000000000016 /* ChatMateWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = F0C4A7E1D000000000000001 /* ChatMateWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
@@ -67,6 +71,9 @@
 		F0C4A7E1D000000000000005 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		F0C4A7E1D000000000000006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		F0C4A7E1D000000000000007 /* widget-data.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = "widget-data.json"; sourceTree = "<group>"; };
+		F0C4A7E1D000000000000008 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		F0C4A7E1D00000000000000A /* SpeakIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeakIntent.swift; sourceTree = "<group>"; };
+		F0C4A7E1D000000000000009 /* ChatMateWidget.intentdefinition */ = {isa = PBXFileReference; lastKnownFileType = file.intentdefinition; path = ChatMateWidget.intentdefinition; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -129,9 +136,12 @@
 				F0C4A7E1D000000000000002 /* ChatMateWidget.swift */,
 				F0C4A7E1D000000000000003 /* WidgetViews.swift */,
 				F0C4A7E1D000000000000004 /* WidgetItem.swift */,
+				F0C4A7E1D00000000000000A /* SpeakIntent.swift */,
+				F0C4A7E1D000000000000009 /* ChatMateWidget.intentdefinition */,
 				F0C4A7E1D000000000000007 /* widget-data.json */,
 				F0C4A7E1D000000000000006 /* Assets.xcassets */,
 				F0C4A7E1D000000000000005 /* Info.plist */,
+				F0C4A7E1D000000000000008 /* PrivacyInfo.xcprivacy */,
 			);
 			path = ChatMateWidget;
 			sourceTree = "<group>";
@@ -236,6 +246,7 @@
 			files = (
 				F0C4A7E1D000000000000015 /* widget-data.json in Resources */,
 				F0C4A7E1D000000000000014 /* Assets.xcassets in Resources */,
+				F0C4A7E1D000000000000017 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -248,6 +259,7 @@
 			files = (
 				504EC3081FED79650016851F /* AppDelegate.swift in Sources */,
 				9582B6832FE993A70072D4E8 /* SceneDelegate.swift in Sources */,
+				F0C4A7E1D00000000000001A /* SpeakIntent.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -258,6 +270,8 @@
 				F0C4A7E1D000000000000011 /* ChatMateWidget.swift in Sources */,
 				F0C4A7E1D000000000000012 /* WidgetViews.swift in Sources */,
 				F0C4A7E1D000000000000013 /* WidgetItem.swift in Sources */,
+				F0C4A7E1D000000000000019 /* SpeakIntent.swift in Sources */,
+				F0C4A7E1D000000000000018 /* ChatMateWidget.intentdefinition in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

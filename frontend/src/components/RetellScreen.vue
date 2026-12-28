@@ -80,6 +80,12 @@ async function listenLoop() {
       if (text) transcript.value = [transcript.value, text].filter(Boolean).join(' ')
       interim.value = ''
     } catch (e) {
+      // The app went to the background: keep what was heard, and do not listen again there
+      if (e.message === 'interrupted') {
+        if (e.heard) transcript.value = [transcript.value, e.heard].filter(Boolean).join(' ')
+        interim.value = ''
+        break
+      }
       micError.value = e.message === 'not-allowed' ? t('voiceChat.micBlocked') : t('retell.micFailed')
       break
     }

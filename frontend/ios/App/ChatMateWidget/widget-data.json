@@ -4,87 +4,101 @@
       "id": "word:beginner:borrow",
       "word": "borrow",
       "phonetic": "/ˈbɑːroʊ/",
-      "meaning": "（向別人）借入",
+      "meaning": "（向⁠別⁠人⁠）借⁠入",
+      "definition": "to take something and give it back later",
       "example": {
         "en": "Can I borrow your umbrella?",
-        "zh": "我可以借你的傘嗎？"
+        "zh": "我可⁠以借你⁠的傘嗎⁠？"
       },
-      "note": "borrow 是「借入」，lend 是「借出」：Can you lend me your pen?"
+      "note": "borrow 是「借⁠入⁠」⁠，lend 是「借⁠出⁠」⁠：Can you lend me your pen?",
+      "lockMeaning": "借⁠入"
     },
     {
       "id": "word:beginner:lend",
       "word": "lend",
       "phonetic": "/lɛnd/",
-      "meaning": "借出（給別人）",
+      "meaning": "借⁠出（給⁠別⁠人⁠）",
+      "definition": "to let someone use something for a while",
       "example": {
         "en": "Could you lend me 100 dollars?",
-        "zh": "你可以借我一百元嗎？"
+        "zh": "你可⁠以借我一⁠百元嗎⁠？"
       },
-      "note": "lend 是「把東西借給別人」，句型是 lend + 人 + 東西；不要說 Can you borrow me…?"
+      "note": "lend 是「把東⁠西借⁠給別⁠人⁠」⁠，句⁠型⁠是 lend + 人 + 東⁠西⁠；不⁠要⁠說 Can you borrow me⁠…?",
+      "lockMeaning": "借⁠出"
     },
     {
       "id": "word:beginner:bring",
       "word": "bring",
       "phonetic": "/brɪŋ/",
-      "meaning": "帶來（往說話者這邊）",
+      "meaning": "帶⁠來（往⁠說⁠話⁠者⁠這⁠邊⁠）",
+      "definition": "to carry something to this place",
       "example": {
         "en": "Please bring your laptop to the meeting.",
-        "zh": "開會請帶你的筆電來。"
+        "zh": "開⁠會請⁠帶你⁠的筆電來⁠。"
       },
-      "note": "bring 是帶「過來」，take 是帶「過去」。中文都說「帶」，要看方向。"
+      "note": "bring 是⁠帶「過⁠來⁠」⁠，take 是⁠帶「過⁠去⁠」⁠。中⁠文⁠都⁠說「帶⁠」⁠，要⁠看⁠方⁠向⁠。",
+      "lockMeaning": "帶⁠來"
     },
     {
       "id": "word:beginner:take",
       "word": "take",
       "phonetic": "/teɪk/",
-      "meaning": "帶走；拿去（往別處）；搭乘",
+      "meaning": "帶⁠走⁠；拿⁠去（往⁠別⁠處⁠）⁠；搭⁠乘",
+      "definition": "to carry something to another place",
       "example": {
         "en": "Don't forget to take a jacket.",
-        "zh": "別忘了帶件外套。"
+        "zh": "別忘⁠了帶件外⁠套⁠。"
       },
-      "note": "離開現在的地方帶東西去別處用 take：Take this to your mom."
+      "note": "離⁠開現⁠在的地⁠方帶東⁠西去別⁠處用 take⁠：Take this to your mom.",
+      "lockMeaning": "帶⁠走"
     },
     {
       "id": "word:beginner:tired",
       "word": "tired",
       "phonetic": "/ˈtaɪərd/",
-      "meaning": "（人）累的",
+      "meaning": "（人⁠）累⁠的",
+      "definition": "needing rest or sleep",
       "example": {
         "en": "I'm so tired after work today.",
-        "zh": "我今天下班後好累。"
+        "zh": "我今⁠天下⁠班後好⁠累⁠。"
       },
-      "note": "-ed 形容詞描述「人的感覺」：I'm tired。不要說 I'm tiring（意思是「我很累人」）。"
+      "note": "-ed 形⁠容⁠詞⁠描⁠述「人⁠的⁠感⁠覺⁠」⁠：I'm tired⁠。不⁠要⁠說 I'm tiring（意⁠思⁠是「我⁠很⁠累⁠人⁠」⁠）⁠。",
+      "lockMeaning": "累⁠的"
     },
     {
       "id": "word:beginner:tiring",
       "word": "tiring",
       "phonetic": "/ˈtaɪərɪŋ/",
-      "meaning": "令人疲累的",
+      "meaning": "令⁠人⁠疲⁠累⁠的",
+      "definition": "making you want to rest",
       "example": {
         "en": "Moving to a new apartment is really tiring.",
-        "zh": "搬新家真的很累人。"
+        "zh": "搬新⁠家真⁠的很累⁠人⁠。"
       },
-      "note": "-ing 形容詞描述「事情帶給人的感覺」：The job is tiring. I'm tired."
+      "note": "-ing 形⁠容⁠詞⁠描⁠述「事⁠情帶⁠給人⁠的感⁠覺⁠」⁠：The job is tiring. I'm tired."
     },
     {
       "id": "word:beginner:bored",
       "word": "bored",
       "phonetic": "/bɔːrd/",
-      "meaning": "（人）感到無聊的",
+      "meaning": "（人⁠）感⁠到⁠無⁠聊⁠的",
+      "definition": "feeling that nothing is interesting",
       "example": {
         "en": "I was bored, so I called my friend.",
-        "zh": "我很無聊，所以打給朋友。"
+        "zh": "我⁠很⁠無⁠聊⁠，所⁠以⁠打⁠給⁠朋⁠友⁠。"
       },
-      "note": "說自己無聊要說 I'm bored；I'm boring 是「我這個人很無趣」。"
+      "note": "說自⁠己無⁠聊要說 I'm bored⁠；I'm boring 是「我這⁠個人很無⁠趣⁠」⁠。",
+      "lockMeaning": "感⁠到⁠無⁠聊⁠的"
     },
     {
       "id": "word:beginner:boring",
       "word": "boring",
       "phonetic": "/ˈbɔːrɪŋ/",
-      "meaning": "令人無聊的、無趣的",
+      "meaning": "令⁠人⁠無⁠聊⁠的⁠、無⁠趣⁠的",
+      "definition": "not interesting at all",
       "example": {
         "en": "The movie was long and boring.",
-        "zh": "那部電影又長又無聊。"
+        "zh": "那⁠部電⁠影又長又無⁠聊⁠。"
       },
       "collocations": [
         "a boring class",
@@ -95,336 +109,386 @@
       "id": "word:beginner:fun",
       "word": "fun",
       "phonetic": "/fʌn/",
-      "meaning": "好玩的、有趣的（令人開心）",
+      "meaning": "好⁠玩⁠的⁠、有⁠趣⁠的（令⁠人⁠開⁠心⁠）",
+      "definition": "giving you a good time",
       "example": {
         "en": "The beach trip was so much fun.",
-        "zh": "這趟海邊之旅超好玩。"
+        "zh": "這⁠趟海⁠邊之旅超好⁠玩⁠。"
       },
-      "note": "fun 是「好玩、開心」，funny 是「好笑」。The party was funny 意思是派對很滑稽。"
+      "note": "fun 是「好⁠玩⁠、開⁠心⁠」⁠，funny 是「好⁠笑⁠」⁠。The party was funny 意⁠思是派⁠對很滑⁠稽⁠。",
+      "lockMeaning": "好⁠玩⁠的⁠、有⁠趣⁠的"
     },
     {
       "id": "word:beginner:funny",
       "word": "funny",
       "phonetic": "/ˈfʌni/",
-      "meaning": "好笑的；奇怪的",
+      "meaning": "好⁠笑⁠的⁠；奇⁠怪⁠的",
+      "definition": "making you laugh, or a bit strange",
       "example": {
         "en": "My brother tells really funny stories.",
-        "zh": "我哥哥講的故事真的很好笑。"
+        "zh": "我哥⁠哥講的故⁠事真⁠的很⁠好笑⁠。"
       },
       "collocations": [
         "a funny video",
         "funny smell"
-      ]
+      ],
+      "lockMeaning": "好⁠笑⁠的"
     },
     {
       "id": "word:beginner:see",
       "word": "see",
       "phonetic": "/siː/",
-      "meaning": "看見；見面",
+      "meaning": "看⁠見⁠；見⁠面",
+      "definition": "to notice with your eyes, or meet",
       "example": {
         "en": "I saw my teacher at the night market.",
-        "zh": "我在夜市看到我的老師。"
+        "zh": "我⁠在夜⁠市看⁠到我⁠的老⁠師⁠。"
       },
-      "note": "see 是「自然看到」；look 是「刻意去看」；watch 是「盯著看會動的東西」。"
+      "note": "see 是「自⁠然⁠看⁠到⁠」⁠；look 是「刻⁠意⁠去⁠看⁠」⁠；watch 是「盯⁠著看會⁠動的東⁠西⁠」⁠。",
+      "lockMeaning": "看⁠見"
     },
     {
       "id": "word:beginner:look",
       "word": "look",
       "phonetic": "/lʊk/",
-      "meaning": "（刻意）看；看起來",
+      "meaning": "（刻⁠意⁠）看⁠；看⁠起⁠來",
+      "definition": "to turn your eyes toward something",
       "example": {
         "en": "Look at this photo of my cat.",
-        "zh": "你看這張我家貓的照片。"
+        "zh": "你看這張我⁠家貓的照⁠片⁠。"
       },
-      "note": "look 後面接東西時要加 at：look at the board，不說 look the board。"
+      "note": "look 後面⁠接東⁠西時要加 at⁠：look at the board⁠，不⁠說 look the board⁠。",
+      "lockMeaning": "看"
     },
     {
       "id": "word:beginner:watch",
       "word": "watch",
       "phonetic": "/wɑːtʃ/",
-      "meaning": "觀看（一段時間、會動的東西）",
+      "meaning": "觀⁠看（一⁠段⁠時⁠間⁠、會⁠動⁠的⁠東⁠西⁠）",
+      "definition": "to look at something for a while",
       "example": {
         "en": "We watched a baseball game last night.",
-        "zh": "我們昨晚看了一場棒球賽。"
+        "zh": "我⁠們昨⁠晚看⁠了一⁠場棒⁠球⁠賽⁠。"
       },
       "collocations": [
         "watch TV",
         "watch a video"
-      ]
+      ],
+      "lockMeaning": "觀⁠看"
     },
     {
       "id": "word:beginner:say",
       "word": "say",
       "phonetic": "/seɪ/",
-      "meaning": "說（說出某些話）",
+      "meaning": "說（說⁠出⁠某⁠些⁠話⁠）",
+      "definition": "to speak words out loud",
       "example": {
         "en": "She said she was busy today.",
-        "zh": "她說她今天很忙。"
+        "zh": "她說她今⁠天很忙⁠。"
       },
-      "note": "say 重點在「說的內容」，後面不直接接人：He said to me…，不說 He said me…。"
+      "note": "say 重⁠點⁠在「說⁠的⁠內⁠容⁠」⁠，後⁠面不直⁠接接人⁠：He said to me⁠…⁠，不⁠說 He said me⁠…⁠。",
+      "lockMeaning": "說"
     },
     {
       "id": "word:beginner:tell",
       "word": "tell",
       "phonetic": "/tɛl/",
-      "meaning": "告訴（某人）",
+      "meaning": "告⁠訴（某⁠人⁠）",
+      "definition": "to give information to someone",
       "example": {
         "en": "Can you tell me the way to the station?",
-        "zh": "你可以告訴我去車站怎麼走嗎？"
+        "zh": "你可⁠以告⁠訴我⁠去車⁠站怎⁠麼走嗎⁠？"
       },
-      "note": "tell 後面通常直接接人：tell me、tell him。"
+      "note": "tell 後⁠面通⁠常直⁠接接人⁠：tell me⁠、tell him⁠。",
+      "lockMeaning": "告⁠訴"
     },
     {
       "id": "word:beginner:speak",
       "word": "speak",
       "phonetic": "/spiːk/",
-      "meaning": "說（某種語言）；發言",
+      "meaning": "說（某⁠種⁠語⁠言⁠）⁠；發⁠言",
+      "definition": "to use a language or talk to people",
       "example": {
         "en": "I speak a little Japanese.",
-        "zh": "我會說一點日文。"
+        "zh": "我會⁠說一⁠點日⁠文⁠。"
       },
-      "note": "說語言用 speak：speak English，不說 talk English。"
+      "note": "說⁠語⁠言⁠用 speak⁠：speak English⁠，不⁠說 talk English⁠。",
+      "lockMeaning": "說"
     },
     {
       "id": "word:beginner:talk",
       "word": "talk",
       "phonetic": "/tɔːk/",
-      "meaning": "聊天、談話",
+      "meaning": "聊⁠天⁠、談⁠話",
+      "definition": "to speak with someone",
       "example": {
         "en": "We talked for hours at the cafe.",
-        "zh": "我們在咖啡店聊了好幾個小時。"
+        "zh": "我⁠們在咖⁠啡⁠店聊了好⁠幾⁠個小⁠時⁠。"
       },
-      "note": "talk 強調雙方的對話，後面常接 to / about：talk about work。"
+      "note": "talk 強⁠調雙⁠方的對⁠話⁠，後⁠面⁠常⁠接 to / about⁠：talk about work⁠。"
     },
     {
       "id": "word:beginner:wear",
       "word": "wear",
       "phonetic": "/wɛr/",
-      "meaning": "穿著、戴著（狀態）",
+      "meaning": "穿⁠著⁠、戴⁠著（狀⁠態⁠）",
+      "definition": "to have clothes or glasses on",
       "example": {
         "en": "She always wears glasses at work.",
-        "zh": "她上班時總是戴眼鏡。"
+        "zh": "她上⁠班時總⁠是戴眼⁠鏡⁠。"
       },
-      "note": "wear 是「穿著的狀態」，put on 是「穿上的動作」。衣服、眼鏡、手錶、口罩都用 wear。"
+      "note": "wear 是「穿⁠著⁠的⁠狀⁠態⁠」⁠，put on 是「穿⁠上⁠的⁠動⁠作⁠」⁠。衣⁠服⁠、眼⁠鏡⁠、手⁠錶⁠、口⁠罩⁠都⁠用 wear⁠。",
+      "lockMeaning": "穿⁠著⁠、戴⁠著"
     },
     {
       "id": "word:beginner:put-on",
       "word": "put on",
       "phonetic": "/pʊt ˈɑːn/",
-      "meaning": "穿上、戴上（動作）",
+      "meaning": "穿⁠上⁠、戴⁠上（動⁠作⁠）",
+      "definition": "to start wearing something",
       "example": {
         "en": "Put on your coat. It's cold outside.",
-        "zh": "穿上外套，外面很冷。"
+        "zh": "穿⁠上⁠外⁠套⁠，外⁠面⁠很⁠冷⁠。"
       },
       "collocations": [
         "put on shoes",
         "put on sunscreen"
-      ]
+      ],
+      "lockMeaning": "穿⁠上⁠、戴⁠上"
     },
     {
       "id": "word:beginner:ago",
       "word": "ago",
       "phonetic": "/əˈɡoʊ/",
-      "meaning": "（從現在算起）……以前",
+      "meaning": "（從⁠現⁠在算⁠起⁠）⁠…⁠…以⁠前",
+      "definition": "in the past, counting from now",
       "example": {
         "en": "I moved to Taipei three years ago.",
-        "zh": "我三年前搬到台北。"
+        "zh": "我三⁠年前搬⁠到台⁠北⁠。"
       },
-      "note": "ago 放在時間後面：three years ago；不說 before three years。"
+      "note": "ago 放⁠在⁠時⁠間⁠後⁠面⁠：three years ago⁠；不⁠說 before three years⁠。",
+      "lockMeaning": "…⁠…以⁠前"
     },
     {
       "id": "word:beginner:before",
       "word": "before",
       "phonetic": "/bɪˈfɔːr/",
-      "meaning": "以前、之前",
+      "meaning": "以⁠前⁠、之⁠前",
+      "definition": "at an earlier time",
       "example": {
         "en": "Have we met before?",
-        "zh": "我們以前見過嗎？"
+        "zh": "我⁠們以⁠前見⁠過嗎⁠？"
       },
-      "note": "單獨用的 before 是「以前（不特定時間）」；有確切時間長度時用 ago。"
+      "note": "單⁠獨⁠用⁠的 before 是「以⁠前（不⁠特⁠定⁠時⁠間⁠）⁠」⁠；有確⁠切時⁠間長⁠度時用 ago⁠。"
     },
     {
       "id": "word:beginner:already",
       "word": "already",
       "phonetic": "/ɔːlˈrɛdi/",
-      "meaning": "已經",
+      "meaning": "已⁠經",
+      "definition": "before now, or sooner than expected",
       "example": {
         "en": "I've already eaten, thanks.",
-        "zh": "我已經吃過了，謝謝。"
+        "zh": "我⁠已⁠經⁠吃⁠過⁠了⁠，謝⁠謝⁠。"
       },
-      "note": "already 多用在肯定句；問「還沒」、「了嗎」通常用 yet。"
+      "note": "already 多⁠用⁠在⁠肯⁠定⁠句⁠；問「還⁠沒⁠」⁠、「了⁠嗎⁠」通⁠常⁠用 yet⁠。"
     },
     {
       "id": "word:beginner:yet",
       "word": "yet",
       "phonetic": "/jɛt/",
-      "meaning": "（否定句）還沒；（問句）已經……了嗎",
+      "meaning": "（否⁠定⁠句⁠）還⁠沒⁠；（問⁠句⁠）已⁠經⁠…⁠…了⁠嗎",
+      "definition": "until now, in questions or with 'not'",
       "example": {
         "en": "I haven't finished my homework yet.",
-        "zh": "我還沒寫完作業。"
+        "zh": "我還⁠沒寫⁠完作⁠業⁠。"
       },
-      "note": "yet 放在句尾。回答「還沒」直接說 Not yet。"
+      "note": "yet 放⁠在⁠句⁠尾⁠。回⁠答「還⁠沒⁠」直⁠接⁠說 Not yet⁠。",
+      "lockMeaning": "還⁠沒"
     },
     {
       "id": "word:beginner:a-few",
       "word": "a few",
       "phonetic": "/ə ˈfjuː/",
-      "meaning": "幾個、一些（可數）",
+      "meaning": "幾⁠個⁠、一⁠些（可⁠數⁠）",
+      "definition": "a small number of",
       "example": {
         "en": "I have a few questions about the plan.",
-        "zh": "我對這個計畫有幾個問題。"
+        "zh": "我對這⁠個計⁠畫有幾⁠個問⁠題⁠。"
       },
-      "note": "a few 接可數名詞（questions、days）；a little 接不可數名詞（time、money）。"
+      "note": "a few 接⁠可⁠數⁠名⁠詞（questions⁠、days⁠）⁠；a little 接⁠不⁠可⁠數⁠名⁠詞（time⁠、money⁠）⁠。",
+      "lockMeaning": "幾⁠個⁠、一⁠些"
     },
     {
       "id": "word:beginner:a-little",
       "word": "a little",
       "phonetic": "/ə ˈlɪtəl/",
-      "meaning": "一點點（不可數）；有點",
+      "meaning": "一⁠點⁠點（不⁠可⁠數⁠）⁠；有⁠點",
+      "definition": "a small amount of",
       "example": {
         "en": "Can I have a little more rice?",
-        "zh": "我可以再多一點飯嗎？"
+        "zh": "我可⁠以再多一⁠點飯嗎⁠？"
       },
       "collocations": [
         "a little time",
         "a little tired"
-      ]
+      ],
+      "lockMeaning": "一⁠點⁠點"
     },
     {
       "id": "word:beginner:hear",
       "word": "hear",
       "phonetic": "/hɪr/",
-      "meaning": "聽到",
+      "meaning": "聽⁠到",
+      "definition": "to notice sounds with your ears",
       "example": {
         "en": "Did you hear the news?",
-        "zh": "你聽說那個消息了嗎？"
+        "zh": "你聽⁠說那⁠個消⁠息了嗎⁠？"
       },
-      "note": "hear 是「自然聽到」，listen 是「專心去聽」，類似 see 和 look 的差別。"
+      "note": "hear 是「自⁠然⁠聽⁠到⁠」⁠，listen 是「專⁠心⁠去⁠聽⁠」⁠，類⁠似 see 和 look 的⁠差⁠別⁠。"
     },
     {
       "id": "word:beginner:listen",
       "word": "listen",
       "phonetic": "/ˈlɪsən/",
-      "meaning": "（專心）聽",
+      "meaning": "（專⁠心⁠）聽",
+      "definition": "to pay attention to a sound",
       "example": {
         "en": "I listen to podcasts on the bus.",
-        "zh": "我在公車上聽 podcast。"
+        "zh": "我⁠在⁠公⁠車⁠上⁠聽 podcast⁠。"
       },
-      "note": "listen 後面接東西要加 to：listen to music，不說 listen music。"
+      "note": "listen 後面⁠接東⁠西要加 to⁠：listen to music⁠，不⁠說 listen music⁠。",
+      "lockMeaning": "聽"
     },
     {
       "id": "word:beginner:excited",
       "word": "excited",
       "phonetic": "/ɪkˈsaɪtɪd/",
-      "meaning": "（人）興奮的、期待的",
+      "meaning": "（人⁠）興⁠奮⁠的⁠、期⁠待⁠的",
+      "definition": "happy and looking forward to something",
       "example": {
         "en": "I'm excited about my trip next week.",
-        "zh": "我很期待下週的旅行。"
+        "zh": "我很期⁠待下週的旅⁠行⁠。"
       },
-      "note": "I'm excited 是「我很興奮」；I'm exciting 是「我是個令人興奮的人」。"
+      "note": "I'm excited 是「我⁠很⁠興⁠奮⁠」⁠；I'm exciting 是「我⁠是個令⁠人興⁠奮的人⁠」⁠。",
+      "lockMeaning": "興⁠奮⁠的⁠、期⁠待⁠的"
     },
     {
       "id": "word:beginner:interested",
       "word": "interested",
       "phonetic": "/ˈɪntrəstɪd/",
-      "meaning": "（人）感興趣的",
+      "meaning": "（人⁠）感⁠興⁠趣⁠的",
+      "definition": "wanting to know more about something",
       "example": {
         "en": "I'm interested in cooking.",
-        "zh": "我對做菜有興趣。"
+        "zh": "我對做⁠菜有興⁠趣⁠。"
       },
-      "note": "對某事有興趣說 I'm interested in…，介系詞用 in，不用 about 或 on。"
+      "note": "對某⁠事有興⁠趣說 I'm interested in⁠…⁠，介⁠系⁠詞⁠用 in⁠，不⁠用 about 或 on⁠。",
+      "lockMeaning": "感⁠興⁠趣⁠的"
     },
     {
       "id": "word:beginner:expensive",
       "word": "expensive",
       "phonetic": "/ɪkˈspɛnsɪv/",
-      "meaning": "昂貴的",
+      "meaning": "昂⁠貴⁠的",
+      "definition": "costing a lot of money",
       "example": {
         "en": "Rent in Taipei is really expensive.",
-        "zh": "台北的房租真的很貴。"
+        "zh": "台⁠北的房⁠租真⁠的很貴⁠。"
       },
-      "note": "說價格高低用 high / low：The price is high；說東西貴才用 expensive。"
+      "note": "說⁠價⁠格⁠高⁠低⁠用 high / low⁠：The price is high⁠；說⁠東⁠西⁠貴⁠才⁠用 expensive⁠。"
     },
     {
       "id": "word:beginner:cheap",
       "word": "cheap",
       "phonetic": "/tʃiːp/",
-      "meaning": "便宜的；（形容東西）廉價的",
+      "meaning": "便⁠宜⁠的⁠；（形⁠容⁠東⁠西⁠）廉⁠價⁠的",
+      "definition": "costing little money",
       "example": {
         "en": "This lunch box is cheap and tasty.",
-        "zh": "這個便當便宜又好吃。"
+        "zh": "這⁠個便⁠當便⁠宜又好⁠吃⁠。"
       },
       "collocations": [
         "cheap tickets",
         "really cheap"
-      ]
+      ],
+      "lockMeaning": "便⁠宜⁠的"
     },
     {
       "id": "word:beginner:busy",
       "word": "busy",
       "phonetic": "/ˈbɪzi/",
-      "meaning": "忙碌的",
+      "meaning": "忙⁠碌⁠的",
+      "definition": "having a lot to do",
       "example": {
         "en": "I'm busy with a report today.",
-        "zh": "我今天忙著寫報告。"
+        "zh": "我今⁠天忙⁠著寫報⁠告⁠。"
       },
-      "note": "忙著做某事說 busy + V-ing：I'm busy cooking，不說 busy to cook。"
+      "note": "忙⁠著⁠做⁠某⁠事⁠說 busy + V‑ing⁠：I'm busy cooking⁠，不⁠說 busy to cook⁠。"
     },
     {
       "id": "word:beginner:free",
       "word": "free",
       "phonetic": "/friː/",
-      "meaning": "有空的；免費的",
+      "meaning": "有⁠空⁠的⁠；免⁠費⁠的",
+      "definition": "having nothing planned; costing nothing",
       "example": {
         "en": "Are you free on Saturday afternoon?",
-        "zh": "你星期六下午有空嗎？"
+        "zh": "你星⁠期⁠六下⁠午有⁠空嗎⁠？"
       },
-      "note": "問人有沒有空說 Are you free?，不說 Do you have empty?"
+      "note": "問人有⁠沒⁠有空說 Are you free?⁠，不⁠說 Do you have empty?",
+      "lockMeaning": "有⁠空⁠的"
     },
     {
       "id": "word:beginner:spend",
       "word": "spend",
       "phonetic": "/spɛnd/",
-      "meaning": "花（錢、時間）",
+      "meaning": "花（錢⁠、時⁠間⁠）",
+      "definition": "to use money or time on something",
       "example": {
         "en": "I spend too much money on snacks.",
-        "zh": "我花太多錢在零食上。"
+        "zh": "我花太⁠多錢在零⁠食上⁠。"
       },
-      "note": "主詞是「人」用 spend；主詞是「東西」用 cost。花時間做某事說 spend time + V-ing。"
+      "note": "主⁠詞⁠是「人⁠」用 spend⁠；主⁠詞⁠是「東⁠西⁠」用 cost⁠。花時⁠間做某⁠事說 spend time + V‑ing⁠。",
+      "lockMeaning": "花"
     },
     {
       "id": "word:beginner:cost",
       "word": "cost",
       "phonetic": "/kɔːst/",
-      "meaning": "（東西）花費、價值多少錢",
+      "meaning": "（東⁠西⁠）花⁠費⁠、價⁠值⁠多⁠少⁠錢",
+      "definition": "to have a certain price",
       "example": {
         "en": "How much does this shirt cost?",
-        "zh": "這件襯衫多少錢？"
+        "zh": "這⁠件襯⁠衫多⁠少⁠錢⁠？"
       },
       "collocations": [
         "cost a lot",
         "cost money"
-      ]
+      ],
+      "lockMeaning": "花⁠費⁠、價⁠值⁠多⁠少⁠錢"
     },
     {
       "id": "word:beginner:forget",
       "word": "forget",
       "phonetic": "/fərˈɡɛt/",
-      "meaning": "忘記",
+      "meaning": "忘⁠記",
+      "definition": "to not remember something",
       "example": {
         "en": "I forgot my keys at home again.",
-        "zh": "我又把鑰匙忘在家裡了。"
+        "zh": "我⁠又把鑰⁠匙忘在家⁠裡了⁠。"
       },
-      "note": "forget to do 是「忘了去做」，forget doing 是「忘了做過」。"
+      "note": "forget to do 是「忘⁠了⁠去⁠做⁠」⁠，forget doing 是「忘⁠了⁠做⁠過⁠」⁠。"
     },
     {
       "id": "word:beginner:remember",
       "word": "remember",
       "phonetic": "/rɪˈmɛmbər/",
-      "meaning": "記得",
+      "meaning": "記⁠得",
+      "definition": "to keep in mind; to not forget",
       "example": {
         "en": "Remember to drink more water.",
-        "zh": "記得多喝水。"
+        "zh": "記⁠得⁠多⁠喝⁠水⁠。"
       },
       "collocations": [
         "remember to do",
@@ -435,71 +499,80 @@
       "id": "word:beginner:lose",
       "word": "lose",
       "phonetic": "/luːz/",
-      "meaning": "遺失；輸掉",
+      "meaning": "遺⁠失⁠；輸⁠掉",
+      "definition": "to no longer have something",
       "example": {
         "en": "I lost my phone on the train.",
-        "zh": "我的手機在火車上掉了。"
+        "zh": "我⁠的手⁠機在火⁠車上掉⁠了⁠。"
       },
-      "note": "lose 是動詞，lost 是過去式；loose /luːs/ 是形容詞「鬆的」，拼法和發音都不同。"
+      "note": "lose 是⁠動⁠詞⁠，lost 是⁠過⁠去⁠式⁠；loose /luːs/ 是⁠形⁠容⁠詞「鬆⁠的⁠」⁠，拼⁠法和發⁠音都不⁠同⁠。",
+      "lockMeaning": "遺⁠失"
     },
     {
       "id": "word:beginner:miss",
       "word": "miss",
       "phonetic": "/mɪs/",
-      "meaning": "想念；錯過",
+      "meaning": "想⁠念⁠；錯⁠過",
+      "definition": "to be too late for something",
       "example": {
         "en": "Hurry up, or we'll miss the bus.",
-        "zh": "快點，不然我們會錯過公車。"
+        "zh": "快⁠點⁠，不⁠然我⁠們會錯⁠過公⁠車⁠。"
       },
       "collocations": [
         "miss the train",
         "miss someone"
-      ]
+      ],
+      "lockMeaning": "想⁠念"
     },
     {
       "id": "word:beginner:arrive",
       "word": "arrive",
       "phonetic": "/əˈraɪv/",
-      "meaning": "抵達",
+      "meaning": "抵⁠達",
+      "definition": "to get to a place",
       "example": {
         "en": "We arrived at the hotel around nine.",
-        "zh": "我們大約九點到飯店。"
+        "zh": "我⁠們大⁠約九⁠點到飯⁠店⁠。"
       },
-      "note": "arrive 後面要加 at（小地點）或 in（城市、國家），不能直接接地點；但 arrive home 不加。"
+      "note": "arrive 後⁠面⁠要⁠加 at（小⁠地⁠點⁠）或 in（城⁠市⁠、國⁠家⁠）⁠，不⁠能直⁠接接地⁠點⁠；但 arrive home 不⁠加⁠。"
     },
     {
       "id": "word:beginner:join",
       "word": "join",
       "phonetic": "/dʒɔɪn/",
-      "meaning": "加入；跟（某人）一起",
+      "meaning": "加⁠入⁠；跟（某⁠人⁠）一⁠起",
+      "definition": "to be with others in an activity",
       "example": {
         "en": "Do you want to join us for dinner?",
-        "zh": "你要跟我們一起吃晚餐嗎？"
+        "zh": "你⁠要跟我⁠們一⁠起吃晚⁠餐嗎⁠？"
       },
       "collocations": [
         "join a club",
         "join a meeting"
-      ]
+      ],
+      "lockMeaning": "加⁠入"
     },
     {
       "id": "word:beginner:wait",
       "word": "wait",
       "phonetic": "/weɪt/",
-      "meaning": "等待",
+      "meaning": "等⁠待",
+      "definition": "to stay until something happens",
       "example": {
         "en": "Can you wait for me at the door?",
-        "zh": "你可以在門口等我嗎？"
+        "zh": "你可⁠以在門⁠口等我⁠嗎⁠？"
       },
-      "note": "等某人要說 wait for me，不說 wait me。"
+      "note": "等⁠某⁠人⁠要⁠說 wait for me⁠，不⁠說 wait me⁠。"
     },
     {
       "id": "word:beginner:invite",
       "word": "invite",
       "phonetic": "/ɪnˈvaɪt/",
-      "meaning": "邀請",
+      "meaning": "邀⁠請",
+      "definition": "to ask someone to come to an event",
       "example": {
         "en": "She invited me to her wedding.",
-        "zh": "她邀請我參加她的婚禮。"
+        "zh": "她邀⁠請我參⁠加她⁠的婚⁠禮⁠。"
       },
       "collocations": [
         "invite someone to",
@@ -510,21 +583,24 @@
       "id": "word:beginner:enjoy",
       "word": "enjoy",
       "phonetic": "/ɪnˈdʒɔɪ/",
-      "meaning": "享受、喜歡（做某事）",
+      "meaning": "享⁠受⁠、喜⁠歡（做⁠某⁠事⁠）",
+      "definition": "to like doing something",
       "example": {
         "en": "I really enjoy walking by the river.",
-        "zh": "我很喜歡在河邊散步。"
+        "zh": "我很⁠喜⁠歡在河⁠邊散⁠步⁠。"
       },
-      "note": "enjoy 後面要接東西或 V-ing，不能單獨用：I enjoyed it，不說 I enjoyed。"
+      "note": "enjoy 後⁠面要接東⁠西或 V‑ing⁠，不⁠能⁠單⁠獨⁠用⁠：I enjoyed it⁠，不⁠說 I enjoyed⁠。",
+      "lockMeaning": "享⁠受⁠、喜⁠歡"
     },
     {
       "id": "word:beginner:decide",
       "word": "decide",
       "phonetic": "/dɪˈsaɪd/",
-      "meaning": "決定",
+      "meaning": "決⁠定",
+      "definition": "to choose what to do",
       "example": {
         "en": "We decided to eat at home tonight.",
-        "zh": "我們決定今晚在家吃。"
+        "zh": "我⁠們決⁠定今⁠晚在⁠家吃⁠。"
       },
       "collocations": [
         "decide to do",
@@ -535,21 +611,23 @@
       "id": "word:beginner:maybe",
       "word": "maybe",
       "phonetic": "/ˈmeɪbi/",
-      "meaning": "也許、可能",
+      "meaning": "也⁠許⁠、可⁠能",
+      "definition": "possibly, but not for sure",
       "example": {
         "en": "Maybe we can go hiking next week.",
-        "zh": "也許我們下週可以去爬山。"
+        "zh": "也⁠許我⁠們下週可⁠以去爬⁠山⁠。"
       },
-      "note": "maybe 通常放句首；may be（兩個字）是動詞片語：It may be true."
+      "note": "maybe 通⁠常⁠放⁠句⁠首⁠；may be（兩⁠個⁠字⁠）是⁠動⁠詞⁠片⁠語⁠：It may be true."
     },
     {
       "id": "word:beginner:still",
       "word": "still",
       "phonetic": "/stɪl/",
-      "meaning": "還、仍然",
+      "meaning": "還⁠、仍⁠然",
+      "definition": "continuing until now",
       "example": {
         "en": "Are you still at the office?",
-        "zh": "你還在辦公室嗎？"
+        "zh": "你還⁠在辦⁠公⁠室嗎⁠？"
       },
       "collocations": [
         "still working",
@@ -560,32 +638,35 @@
       "id": "word:beginner:almost",
       "word": "almost",
       "phonetic": "/ˈɔːlmoʊst/",
-      "meaning": "幾乎、差不多",
+      "meaning": "幾⁠乎⁠、差⁠不⁠多",
+      "definition": "very nearly, but not quite",
       "example": {
         "en": "Dinner is almost ready.",
-        "zh": "晚餐快好了。"
+        "zh": "晚⁠餐⁠快⁠好⁠了⁠。"
       },
-      "note": "「大部分的人」說 most people 或 almost all people，不說 almost people。"
+      "note": "「大⁠部⁠分⁠的⁠人⁠」說 most people 或 almost all people⁠，不⁠說 almost people⁠。"
     },
     {
       "id": "word:beginner:during",
       "word": "during",
       "phonetic": "/ˈdʊrɪŋ/",
-      "meaning": "在……期間",
+      "meaning": "在⁠…⁠…期⁠間",
+      "definition": "while something is happening",
       "example": {
         "en": "I fell asleep during the movie.",
-        "zh": "我看電影時睡著了。"
+        "zh": "我看⁠電⁠影時睡⁠著⁠了⁠。"
       },
-      "note": "during 後面接名詞（during the meeting）；接句子要用 while：while I was eating。"
+      "note": "during 後⁠面⁠接⁠名⁠詞（during the meeting⁠）⁠；接⁠句⁠子⁠要⁠用 while⁠：while I was eating⁠。"
     },
     {
       "id": "word:beginner:until",
       "word": "until",
       "phonetic": "/ənˈtɪl/",
-      "meaning": "直到……為止",
+      "meaning": "直⁠到⁠…⁠…為⁠止",
+      "definition": "up to a certain time",
       "example": {
         "en": "The store is open until ten.",
-        "zh": "這家店開到十點。"
+        "zh": "這⁠家店開到十⁠點⁠。"
       },
       "collocations": [
         "until tomorrow",
@@ -596,10 +677,11 @@
       "id": "word:beginner:weekend",
       "word": "weekend",
       "phonetic": "/ˈwiːkɛnd/",
-      "meaning": "週末",
+      "meaning": "週⁠末",
+      "definition": "the two days at the end of the week",
       "example": {
         "en": "What did you do last weekend?",
-        "zh": "你上週末做了什麼？"
+        "zh": "你上週⁠末做⁠了什⁠麼⁠？"
       },
       "collocations": [
         "on the weekend",
@@ -610,79 +692,92 @@
       "id": "word:beginner:homework",
       "word": "homework",
       "phonetic": "/ˈhoʊmwɜːrk/",
-      "meaning": "回家作業",
+      "meaning": "回⁠家⁠作⁠業",
+      "definition": "school work you do at home",
       "example": {
         "en": "I have a lot of homework tonight.",
-        "zh": "我今晚有很多作業。"
+        "zh": "我今⁠晚有很⁠多作⁠業⁠。"
       },
-      "note": "homework 是不可數名詞，不說 homeworks；寫作業是 do homework，不說 write homework。"
+      "note": "homework 是⁠不⁠可⁠數⁠名⁠詞⁠，不⁠說 homeworks⁠；寫⁠作⁠業⁠是 do homework⁠，不⁠說 write homework⁠。"
     },
     {
       "id": "word:beginner:advice",
       "word": "advice",
       "phonetic": "/ədˈvaɪs/",
-      "meaning": "建議、忠告",
+      "meaning": "建⁠議⁠、忠⁠告",
+      "definition": "ideas about what someone should do",
       "example": {
         "en": "Can you give me some advice?",
-        "zh": "你可以給我一些建議嗎？"
+        "zh": "你可⁠以給我一⁠些建⁠議嗎⁠？"
       },
-      "note": "advice 不可數，不說 an advice 或 advices；動詞是 advise /ədˈvaɪz/。"
+      "note": "advice 不⁠可⁠數⁠，不⁠說 an advice 或 advices⁠；動⁠詞⁠是 advise /ədˈvaɪz/⁠。"
     },
     {
       "id": "word:beginner:information",
       "word": "information",
       "phonetic": "/ˌɪnfərˈmeɪʃən/",
-      "meaning": "資訊、資料",
+      "meaning": "資⁠訊⁠、資⁠料",
+      "definition": "facts about something",
       "example": {
         "en": "I need more information about the class.",
-        "zh": "我需要更多關於這門課的資訊。"
+        "zh": "我需⁠要更⁠多關⁠於這門課的資⁠訊⁠。"
       },
-      "note": "information 不可數，不加 s。"
+      "lockExample": {
+        "en": "Where can I get more information?",
+        "zh": "哪⁠裡可⁠以拿⁠到更⁠多資⁠訊⁠？"
+      },
+      "note": "information 不⁠可⁠數⁠，不⁠加 s⁠。"
     },
     {
       "id": "word:beginner:trip",
       "word": "trip",
       "phonetic": "/trɪp/",
-      "meaning": "（一趟）旅行、行程",
+      "meaning": "（一⁠趟⁠）旅⁠行⁠、行⁠程",
+      "definition": "going somewhere and coming back",
       "example": {
         "en": "We took a short trip to Tainan.",
-        "zh": "我們去台南玩了一趟。"
+        "zh": "我⁠們去台⁠南玩⁠了一⁠趟⁠。"
       },
       "collocations": [
         "take a trip",
         "business trip"
-      ]
+      ],
+      "lockMeaning": "旅⁠行⁠、行⁠程"
     },
     {
       "id": "word:beginner:travel",
       "word": "travel",
       "phonetic": "/ˈtrævəl/",
-      "meaning": "旅行、移動",
+      "meaning": "旅⁠行⁠、移⁠動",
+      "definition": "to go to places far from home",
       "example": {
         "en": "I love to travel with my family.",
-        "zh": "我喜歡和家人一起旅行。"
+        "zh": "我喜⁠歡和家⁠人一⁠起旅⁠行⁠。"
       },
-      "note": "travel 通常當動詞；「一趟旅行」用 a trip，不說 a travel。"
+      "note": "travel 通⁠常⁠當⁠動⁠詞⁠；「一⁠趟⁠旅⁠行⁠」用 a trip⁠，不⁠說 a travel⁠。"
     },
     {
       "id": "word:beginner:appointment",
       "word": "appointment",
       "phonetic": "/əˈpɔɪntmənt/",
-      "meaning": "（看醫生、洽公等）預約、約診",
+      "meaning": "（看⁠醫⁠生⁠、洽⁠公⁠等⁠）預⁠約⁠、約⁠診",
+      "definition": "a planned time to see someone",
       "example": {
         "en": "I have a dentist appointment at four.",
-        "zh": "我四點要去看牙醫。"
+        "zh": "我四⁠點要去看牙⁠醫⁠。"
       },
-      "note": "跟醫生、客戶的正式約定用 appointment；跟朋友出去玩用 plans：I have plans tonight。"
+      "note": "跟⁠醫⁠生⁠、客⁠戶的正⁠式約⁠定用 appointment⁠；跟朋⁠友出⁠去玩用 plans⁠：I have plans tonight⁠。",
+      "lockMeaning": "預⁠約⁠、約⁠診"
     },
     {
       "id": "word:beginner:schedule",
       "word": "schedule",
       "phonetic": "/ˈskɛdʒuːl/",
-      "meaning": "行程表、時間表",
+      "meaning": "行⁠程⁠表⁠、時⁠間⁠表",
+      "definition": "a list of when things will happen",
       "example": {
         "en": "My schedule is full this week.",
-        "zh": "我這週的行程排滿了。"
+        "zh": "我這週的行⁠程排⁠滿了⁠。"
       },
       "collocations": [
         "busy schedule",
@@ -693,10 +788,11 @@
       "id": "word:beginner:meeting",
       "word": "meeting",
       "phonetic": "/ˈmiːtɪŋ/",
-      "meaning": "會議",
+      "meaning": "會⁠議",
+      "definition": "a planned time for people to talk",
       "example": {
         "en": "The meeting starts at ten.",
-        "zh": "會議十點開始。"
+        "zh": "會⁠議⁠十⁠點⁠開⁠始⁠。"
       },
       "collocations": [
         "have a meeting",
@@ -707,153 +803,223 @@
       "id": "word:beginner:convenient",
       "word": "convenient",
       "phonetic": "/kənˈviːniənt/",
-      "meaning": "方便的",
+      "meaning": "方⁠便⁠的",
+      "definition": "easy to use or fit your plans",
       "example": {
         "en": "Is Friday convenient for you?",
-        "zh": "星期五你方便嗎？"
+        "zh": "星⁠期⁠五你方⁠便嗎⁠？"
       },
-      "note": "主詞要是時間或事情：Is Friday convenient for you?，不說 Are you convenient?"
+      "note": "主⁠詞要⁠是時⁠間或事⁠情⁠：Is Friday convenient for you?⁠，不⁠說 Are you convenient?"
     },
     {
       "id": "word:intermediate:follow-up-on",
       "word": "follow up on",
       "phonetic": "/ˈfɑːloʊ ʌp ɑːn/",
-      "meaning": "追蹤、後續處理（某件事）",
+      "meaning": "追⁠蹤⁠、後⁠續⁠處⁠理（某⁠件⁠事⁠）",
+      "definition": "to check again about something",
       "example": {
         "en": "I'll follow up on the invoice with the client tomorrow.",
-        "zh": "我明天會跟客戶追一下發票的事。"
+        "zh": "我明⁠天會⁠跟客⁠戶追一⁠下發⁠票的事⁠。"
       },
-      "note": "follow up on + 事情；follow up with + 人。名詞 follow-up 中間有連字號。"
+      "lockExample": {
+        "en": "I'll follow up on the invoice tomorrow.",
+        "zh": "我明⁠天會追一⁠下發⁠票的事⁠。"
+      },
+      "note": "follow up on + 事⁠情⁠；follow up with + 人⁠。名⁠詞 follow‑up 中⁠間⁠有⁠連⁠字⁠號⁠。",
+      "lockMeaning": "追⁠蹤⁠、後⁠續⁠處⁠理"
     },
     {
       "id": "word:intermediate:look-into",
       "word": "look into",
       "phonetic": "/lʊk ˈɪntuː/",
-      "meaning": "調查、研究一下",
+      "meaning": "調⁠查⁠、研⁠究⁠一⁠下",
+      "definition": "to find out more about a problem",
       "example": {
         "en": "I'll look into why the order hasn't shipped yet.",
-        "zh": "我會查一下為什麼訂單還沒出貨。"
+        "zh": "我⁠會查一⁠下為⁠什⁠麼訂⁠單還⁠沒出⁠貨⁠。"
       },
-      "note": "look into = 調查（還不知道答案）；look at = 看一眼；look for = 找。"
+      "lockExample": {
+        "en": "I'll look into the problem today.",
+        "zh": "我今⁠天會查一⁠下這⁠個問⁠題⁠。"
+      },
+      "note": "look into = 調⁠查（還⁠不⁠知⁠道⁠答⁠案⁠）⁠；look at = 看⁠一⁠眼⁠；look for = 找⁠。"
     },
     {
       "id": "word:intermediate:run-into",
       "word": "run into",
       "phonetic": "/rʌn ˈɪntuː/",
-      "meaning": "遇到（問題）；巧遇（某人）",
+      "meaning": "遇⁠到（問⁠題⁠）⁠；巧⁠遇（某⁠人⁠）",
+      "definition": "to meet by chance, or hit a problem",
       "example": {
         "en": "We ran into a few problems while moving the data to the new server.",
-        "zh": "我們把資料搬到新伺服器時遇到了一些問題。"
+        "zh": "我⁠們把資⁠料搬⁠到新伺⁠服⁠器時遇⁠到了一⁠些問⁠題⁠。"
       },
-      "note": "遇到困難說 run into problems，比 meet problems 自然；meet 通常只用在人。"
+      "lockExample": {
+        "en": "We ran into a small problem.",
+        "zh": "我⁠們遇⁠到了一⁠個小問⁠題⁠。"
+      },
+      "note": "遇⁠到⁠困⁠難⁠說 run into problems⁠，比 meet problems 自⁠然⁠；meet 通⁠常⁠只⁠用⁠在⁠人⁠。",
+      "lockMeaning": "遇⁠到"
     },
     {
       "id": "word:intermediate:push-back",
       "word": "push back",
       "phonetic": "/pʊʃ ˈbæk/",
-      "meaning": "反對、抗拒；把時間往後延",
+      "meaning": "反⁠對⁠、抗⁠拒⁠；把⁠時⁠間⁠往⁠後⁠延",
+      "definition": "to disagree with a plan, or delay it",
       "example": {
         "en": "Several managers pushed back on the new dress code.",
-        "zh": "好幾位主管對新的服裝規定提出反對。"
+        "zh": "好幾⁠位主⁠管對新⁠的服⁠裝規⁠定提⁠出反⁠對⁠。"
       },
-      "note": "push back on + 事情 = 提出反對；push + 事情 + back = 延後（push the deadline back）。"
+      "lockExample": {
+        "en": "The managers pushed back on the plan.",
+        "zh": "主⁠管們反⁠對這⁠個計⁠畫⁠。"
+      },
+      "note": "push back on + 事⁠情 = 提⁠出⁠反⁠對⁠；push + 事⁠情 + back = 延⁠後（push the deadline back⁠）⁠。",
+      "lockMeaning": "反⁠對⁠、抗⁠拒"
     },
     {
       "id": "word:intermediate:get-back-to",
       "word": "get back to",
       "phonetic": "/ɡɛt ˈbæk tuː/",
-      "meaning": "之後再回覆（某人）",
+      "meaning": "之⁠後⁠再⁠回⁠覆（某⁠人⁠）",
+      "definition": "to answer someone after some time",
       "example": {
         "en": "Let me check my calendar and get back to you by Friday.",
-        "zh": "我查一下行事曆，週五前回覆你。"
+        "zh": "我查一⁠下行⁠事⁠曆⁠，週⁠五⁠前⁠回⁠覆⁠你⁠。"
       },
-      "note": "中文「我再回覆你」不要說 reply you later（reply 要加 to）；get back to you 最自然。"
+      "lockExample": {
+        "en": "I'll get back to you by Friday.",
+        "zh": "我週⁠五前回⁠覆你⁠。"
+      },
+      "note": "中⁠文「我⁠再⁠回⁠覆⁠你⁠」不⁠要⁠說 reply you later（reply 要⁠加 to⁠）⁠；get back to you 最⁠自⁠然⁠。",
+      "lockMeaning": "之⁠後⁠再⁠回⁠覆"
     },
     {
       "id": "word:intermediate:figure-out",
       "word": "figure out",
       "phonetic": "/ˈfɪɡjər aʊt/",
-      "meaning": "想出、搞懂",
+      "meaning": "想⁠出⁠、搞⁠懂",
+      "definition": "to find the answer by thinking",
       "example": {
         "en": "I finally figured out how to change the language settings.",
-        "zh": "我終於搞懂怎麼改語言設定了。"
+        "zh": "我終⁠於搞⁠懂怎⁠麼改語⁠言設⁠定了⁠。"
       },
-      "note": "代名詞要放中間：figure it out，不說 figure out it。"
+      "lockExample": {
+        "en": "I finally figured out how the settings work.",
+        "zh": "我終⁠於搞⁠懂設⁠定怎⁠麼用了⁠。"
+      },
+      "note": "代⁠名⁠詞要放中⁠間⁠：figure it out⁠，不⁠說 figure out it⁠。"
     },
     {
       "id": "word:intermediate:end-up",
       "word": "end up",
       "phonetic": "/ɛnd ˈʌp/",
-      "meaning": "最後（結果）……",
+      "meaning": "最⁠後（結⁠果⁠）⁠…⁠…",
+      "definition": "to do something in the end, not planned",
       "example": {
         "en": "We planned to cook, but we ended up ordering pizza.",
-        "zh": "我們本來打算自己煮，結果最後叫了披薩。"
+        "zh": "我⁠們本⁠來打⁠算自⁠己煮⁠，結⁠果最⁠後叫⁠了披⁠薩⁠。"
       },
-      "note": "end up 後面接 V-ing：ended up ordering，不是 ended up to order。"
+      "lockExample": {
+        "en": "We ended up ordering pizza.",
+        "zh": "我⁠們最⁠後叫⁠了披⁠薩⁠。"
+      },
+      "note": "end up 後⁠面⁠接 V‑ing⁠：ended up ordering⁠，不⁠是 ended up to order⁠。",
+      "lockMeaning": "最⁠後⁠…⁠…"
     },
     {
       "id": "word:intermediate:deal-with",
       "word": "deal with",
       "phonetic": "/ˈdiːl wɪð/",
-      "meaning": "處理、應付",
+      "meaning": "處⁠理⁠、應⁠付",
+      "definition": "to take action to solve something",
       "example": {
         "en": "She deals with customer complaints almost every day.",
-        "zh": "她幾乎每天都要處理客訴。"
+        "zh": "她幾⁠乎每⁠天都⁠要處⁠理客訴⁠。"
       },
-      "note": "一定要有 with：deal with a problem，不說 deal a problem。"
+      "note": "一⁠定⁠要⁠有 with⁠：deal with a problem⁠，不⁠說 deal a problem⁠。"
     },
     {
       "id": "word:intermediate:come-up-with",
       "word": "come up with",
       "phonetic": "/kʌm ˈʌp wɪð/",
-      "meaning": "想出（點子、方案）",
+      "meaning": "想⁠出（點⁠子⁠、方⁠案⁠）",
+      "definition": "to think of an idea or a plan",
       "example": {
         "en": "Can you come up with a better name for the newsletter?",
-        "zh": "你能想一個更好的電子報名稱嗎？"
+        "zh": "你能想一⁠個更⁠好的電⁠子⁠報名⁠稱嗎⁠？"
       },
-      "note": "come up with 是「自己想出來」；think of 偏向「想到、記起」。"
+      "lockExample": {
+        "en": "Can you come up with a better name?",
+        "zh": "你能想個更⁠好的名⁠字嗎⁠？"
+      },
+      "note": "come up with 是「自⁠己⁠想⁠出⁠來⁠」⁠；think of 偏⁠向「想⁠到⁠、記⁠起⁠」⁠。",
+      "lockMeaning": "想⁠出"
     },
     {
       "id": "word:intermediate:bring-up",
       "word": "bring up",
       "phonetic": "/brɪŋ ˈʌp/",
-      "meaning": "提起（話題）",
+      "meaning": "提⁠起（話⁠題⁠）",
+      "definition": "to start talking about a topic",
       "example": {
         "en": "I'll bring up the parking issue at the next team meeting.",
-        "zh": "我會在下次團隊會議提出停車的問題。"
+        "zh": "我⁠會在下⁠次團⁠隊會⁠議提⁠出停⁠車的問⁠題⁠。"
       },
-      "note": "bring up 也有「養育」的意思（I was brought up in Tainan.），要看上下文判斷。"
+      "lockExample": {
+        "en": "I'll bring it up at the meeting.",
+        "zh": "我⁠會在會⁠議上提⁠出來⁠。"
+      },
+      "note": "bring up 也⁠有「養⁠育⁠」的⁠意⁠思（I was brought up in Tainan.⁠）⁠，要看上⁠下⁠文判⁠斷⁠。",
+      "lockMeaning": "提⁠起"
     },
     {
       "id": "word:intermediate:set-up",
       "word": "set up",
       "phonetic": "/sɛt ˈʌp/",
-      "meaning": "安排、設定、建立",
+      "meaning": "安⁠排⁠、設⁠定⁠、建⁠立",
+      "definition": "to arrange or prepare something",
       "example": {
         "en": "Could you set up a call with the design team next week?",
-        "zh": "下週可以幫我跟設計團隊約一個通話嗎？"
+        "zh": "下週可⁠以幫我跟設⁠計團⁠隊約一⁠個通⁠話嗎⁠？"
       },
-      "note": "動詞 set up 是兩個字；名詞 setup 是一個字（The setup only takes five minutes.）。"
+      "lockExample": {
+        "en": "Could you set up a call next week?",
+        "zh": "下週可⁠以幫我約個通⁠話嗎⁠？"
+      },
+      "note": "動⁠詞 set up 是⁠兩⁠個⁠字⁠；名⁠詞 setup 是⁠一⁠個⁠字（The setup only takes five minutes.⁠）⁠。"
     },
     {
       "id": "word:intermediate:catch-up",
       "word": "catch up",
       "phonetic": "/kætʃ ˈʌp/",
-      "meaning": "敘舊；跟上進度",
+      "meaning": "敘⁠舊⁠；跟⁠上⁠進⁠度",
+      "definition": "to share news, or reach the same point",
       "example": {
         "en": "Let's grab coffee and catch up sometime next week.",
-        "zh": "下週找時間喝個咖啡聊聊近況吧。"
+        "zh": "下週找時⁠間喝⁠個咖⁠啡聊⁠聊近⁠況吧⁠。"
       },
-      "note": "catch up with + 人 = 跟上或敘舊；catch up on + 事 = 補做落後的事。"
+      "lockExample": {
+        "en": "Let's grab coffee and catch up.",
+        "zh": "我⁠們喝⁠個咖⁠啡聊⁠聊近⁠況吧⁠。"
+      },
+      "note": "catch up with + 人 = 跟⁠上⁠或⁠敘⁠舊⁠；catch up on + 事 = 補⁠做⁠落⁠後⁠的⁠事⁠。",
+      "lockMeaning": "敘⁠舊"
     },
     {
       "id": "word:intermediate:sort-out",
       "word": "sort out",
       "phonetic": "/sɔːrt ˈaʊt/",
-      "meaning": "解決、處理好",
+      "meaning": "解⁠決⁠、處⁠理⁠好",
+      "definition": "to fix or settle a problem",
       "example": {
         "en": "Don't worry about the hotel booking. I'll sort it out tonight.",
-        "zh": "飯店訂房的事別擔心，我今晚會處理好。"
+        "zh": "飯⁠店訂⁠房的事別擔⁠心⁠，我今晚⁠會處⁠理好⁠。"
+      },
+      "lockExample": {
+        "en": "Don't worry. I'll sort it out tonight.",
+        "zh": "別⁠擔⁠心⁠，我今晚⁠會處⁠理好⁠。"
       },
       "collocations": [
         "sort out a problem",
@@ -864,43 +1030,61 @@
       "id": "word:intermediate:take-care-of",
       "word": "take care of",
       "phonetic": "/teɪk ˈkɛr əv/",
-      "meaning": "照顧；負責處理",
+      "meaning": "照⁠顧⁠；負⁠責⁠處⁠理",
+      "definition": "to look after, or handle something",
       "example": {
         "en": "Can you take care of the slides while I write the summary?",
-        "zh": "我寫摘要的時候，你可以負責投影片嗎？"
+        "zh": "我寫摘⁠要的時⁠候⁠，你可⁠以負⁠責投⁠影⁠片嗎⁠？"
       },
-      "note": "除了「照顧」，職場上常用來表示「這件事交給我」：I'll take care of it."
+      "lockExample": {
+        "en": "I'll take care of the slides.",
+        "zh": "投⁠影⁠片我⁠來負⁠責⁠。"
+      },
+      "note": "除⁠了「照⁠顧⁠」⁠，職⁠場上常⁠用來表⁠示「這⁠件⁠事⁠交⁠給⁠我⁠」⁠：I'll take care of it.",
+      "lockMeaning": "照⁠顧"
     },
     {
       "id": "word:intermediate:put-off",
       "word": "put off",
       "phonetic": "/pʊt ˈɔːf/",
-      "meaning": "拖延、延後",
+      "meaning": "拖⁠延⁠、延⁠後",
+      "definition": "to do something later than planned",
       "example": {
         "en": "I keep putting off my dentist appointment.",
-        "zh": "我一直拖著不去看牙醫。"
+        "zh": "我一⁠直拖⁠著不⁠去看牙⁠醫⁠。"
       },
-      "note": "後面接 V-ing：put off calling her；代名詞放中間：put it off。"
+      "note": "後⁠面⁠接 V‑ing⁠：put off calling her⁠；代⁠名⁠詞⁠放⁠中⁠間⁠：put it off⁠。"
     },
     {
       "id": "word:intermediate:call-off",
       "word": "call off",
       "phonetic": "/kɔːl ˈɔːf/",
-      "meaning": "取消（活動、計畫）",
+      "meaning": "取⁠消（活⁠動⁠、計⁠畫⁠）",
+      "definition": "to say that a plan will not happen",
       "example": {
         "en": "They called off the outdoor concert because of the typhoon.",
-        "zh": "因為颱風，他們取消了戶外演唱會。"
+        "zh": "因⁠為⁠颱⁠風⁠，他⁠們取⁠消了戶⁠外演⁠唱⁠會⁠。"
       },
-      "note": "call off = cancel，口語常用；不要和 call on（拜訪、點名）搞混。"
+      "lockExample": {
+        "en": "They called off the concert.",
+        "zh": "他⁠們取⁠消了演⁠唱⁠會⁠。"
+      },
+      "note": "call off = cancel⁠，口⁠語⁠常⁠用⁠；不⁠要⁠和 call on（拜⁠訪⁠、點⁠名⁠）搞⁠混⁠。",
+      "lockMeaning": "取⁠消"
     },
     {
       "id": "word:intermediate:go-over",
       "word": "go over",
       "phonetic": "/ɡoʊ ˈoʊvər/",
-      "meaning": "檢查、仔細看過一遍",
+      "meaning": "檢⁠查⁠、仔⁠細⁠看⁠過⁠一⁠遍",
+      "definition": "to look at something carefully",
       "example": {
         "en": "Let's go over the budget one more time before we send it.",
-        "zh": "寄出去之前，我們再把預算看一次。"
+        "zh": "寄⁠出⁠去⁠之⁠前⁠，我⁠們再⁠把預⁠算看一⁠次⁠。"
+      },
+      "lockExample": {
+        "en": "Let's go over the budget again.",
+        "zh": "我⁠們再⁠把預⁠算看一⁠次⁠。"
       },
       "collocations": [
         "go over the details",
@@ -911,54 +1095,76 @@
       "id": "word:intermediate:in-charge-of",
       "word": "in charge of",
       "phonetic": "/ɪn ˈtʃɑːrdʒ əv/",
-      "meaning": "負責、主管（某事）",
+      "meaning": "負⁠責⁠、主⁠管（某⁠事⁠）",
+      "definition": "being the one who manages something",
       "example": {
         "en": "Who's in charge of the year-end party this year?",
-        "zh": "今年尾牙誰負責？"
+        "zh": "今⁠年尾⁠牙誰負⁠責⁠？"
       },
-      "note": "be in charge of + 事，意思接近 be responsible for。"
+      "note": "be in charge of + 事⁠，意⁠思⁠接⁠近 be responsible for⁠。",
+      "lockMeaning": "負⁠責⁠、主⁠管"
     },
     {
       "id": "word:intermediate:make-sense",
       "word": "make sense",
       "phonetic": "/meɪk ˈsɛns/",
-      "meaning": "合理、說得通",
+      "meaning": "合⁠理⁠、說⁠得⁠通",
+      "definition": "to be clear or have a good reason",
       "example": {
         "en": "Your plan makes sense, but it might cost too much.",
-        "zh": "你的計畫合理，但可能花費太高。"
+        "zh": "你⁠的⁠計⁠畫⁠合⁠理⁠，但可⁠能花⁠費太⁠高⁠。"
       },
-      "note": "想說「我懂了」可以說 That makes sense；I make sense 是「我說的有道理」，意思不同。"
+      "lockExample": {
+        "en": "Your plan makes sense to me.",
+        "zh": "我覺⁠得你⁠的計⁠畫很合⁠理⁠。"
+      },
+      "note": "想⁠說「我⁠懂⁠了⁠」可⁠以⁠說 That makes sense⁠；I make sense 是「我⁠說⁠的⁠有⁠道⁠理⁠」⁠，意⁠思⁠不⁠同⁠。"
     },
     {
       "id": "word:intermediate:in-advance",
       "word": "in advance",
       "phonetic": "/ɪn ədˈvæns/",
-      "meaning": "事先、提前",
+      "meaning": "事⁠先⁠、提⁠前",
+      "definition": "before something happens",
       "example": {
         "en": "Please let me know in advance if you can't make it.",
-        "zh": "如果你不能來，請事先告訴我。"
+        "zh": "如⁠果⁠你⁠不⁠能⁠來⁠，請⁠事⁠先⁠告⁠訴⁠我⁠。"
       },
-      "note": "不要說 in advance before（意思重複）；「提前三天」說 three days in advance。"
+      "lockExample": {
+        "en": "Please let me know in advance.",
+        "zh": "請⁠事⁠先⁠告⁠訴⁠我⁠。"
+      },
+      "note": "不⁠要⁠說 in advance before（意⁠思⁠重⁠複⁠）⁠；「提⁠前⁠三⁠天⁠」說 three days in advance⁠。"
     },
     {
       "id": "word:intermediate:concern",
       "word": "concern",
       "phonetic": "/kənˈsɝːn/",
-      "meaning": "擔心、顧慮",
+      "meaning": "擔⁠心⁠、顧⁠慮",
+      "definition": "a worry about something",
       "example": {
         "en": "Her main concern is whether the apartment gets enough sunlight.",
-        "zh": "她主要擔心的是公寓採光夠不夠。"
+        "zh": "她主⁠要擔⁠心的⁠是公⁠寓採⁠光夠⁠不⁠夠⁠。"
       },
-      "note": "用名詞委婉說「我擔心……」：I have a concern about ...，比 I'm worried 更適合職場。"
+      "lockExample": {
+        "en": "I understand your concern.",
+        "zh": "我⁠懂⁠你⁠的⁠顧⁠慮⁠。"
+      },
+      "note": "用⁠名⁠詞⁠委⁠婉⁠說「我⁠擔⁠心⁠…⁠…⁠」⁠：I have a concern about ...⁠，比 I'm worried 更⁠適⁠合⁠職⁠場⁠。"
     },
     {
       "id": "word:intermediate:priority",
       "word": "priority",
       "phonetic": "/praɪˈɔːrəti/",
-      "meaning": "優先事項",
+      "meaning": "優⁠先⁠事⁠項",
+      "definition": "something you must do first",
       "example": {
         "en": "Fixing the login bug is our top priority this week.",
-        "zh": "修好登入的 bug 是我們這週的第一優先。"
+        "zh": "修⁠好⁠登⁠入⁠的 bug 是我⁠們這週的第⁠一優⁠先⁠。"
+      },
+      "lockExample": {
+        "en": "Fixing this bug is our top priority.",
+        "zh": "修⁠好⁠這⁠個 bug 是⁠第⁠一⁠優⁠先⁠。"
       },
       "collocations": [
         "top priority",
@@ -969,54 +1175,79 @@
       "id": "word:intermediate:deadline",
       "word": "deadline",
       "phonetic": "/ˈdɛdlaɪn/",
-      "meaning": "截止期限",
+      "meaning": "截⁠止⁠期⁠限",
+      "definition": "the time something must be done by",
       "example": {
         "en": "The deadline for applications is next Monday at noon.",
-        "zh": "申請截止時間是下週一中午。"
+        "zh": "申⁠請截⁠止時⁠間是下週⁠一中⁠午⁠。"
       },
-      "note": "趕上期限說 meet a deadline，不是 catch a deadline。"
+      "lockExample": {
+        "en": "The deadline is next Monday.",
+        "zh": "截⁠止期⁠限是下週⁠一⁠。"
+      },
+      "note": "趕⁠上⁠期⁠限⁠說 meet a deadline⁠，不⁠是 catch a deadline⁠。"
     },
     {
       "id": "word:intermediate:effect",
       "word": "effect",
       "phonetic": "/ɪˈfɛkt/",
-      "meaning": "影響、效果",
+      "meaning": "影⁠響⁠、效⁠果",
+      "definition": "a change caused by something",
       "example": {
         "en": "The new policy had a big effect on how people commute.",
-        "zh": "新政策對大家通勤的方式影響很大。"
+        "zh": "新政⁠策對大⁠家通⁠勤的方⁠式影⁠響很⁠大⁠。"
       },
-      "note": "effect 是名詞，affect 是動詞：A affects B = A has an effect on B。"
+      "lockExample": {
+        "en": "The new rule had a big effect.",
+        "zh": "新規⁠定的影⁠響很⁠大⁠。"
+      },
+      "note": "effect 是⁠名⁠詞⁠，affect 是⁠動⁠詞⁠：A affects B = A has an effect on B⁠。"
     },
     {
       "id": "word:intermediate:feedback",
       "word": "feedback",
       "phonetic": "/ˈfiːdbæk/",
-      "meaning": "意見回饋",
+      "meaning": "意⁠見⁠回⁠饋",
+      "definition": "comments about how well you did",
       "example": {
         "en": "Thanks for the feedback. I'll update the slides tonight.",
-        "zh": "謝謝你的回饋，我今晚會更新投影片。"
+        "zh": "謝⁠謝⁠你⁠的⁠回⁠饋⁠，我今晚⁠會更⁠新投⁠影⁠片⁠。"
       },
-      "note": "不可數名詞，不加 s，也不說 a feedback；要數就說 a piece of feedback。"
+      "lockExample": {
+        "en": "Thanks for the feedback!",
+        "zh": "謝⁠謝⁠你⁠的⁠回⁠饋⁠！"
+      },
+      "note": "不⁠可⁠數⁠名⁠詞⁠，不⁠加 s⁠，也⁠不⁠說 a feedback⁠；要⁠數⁠就⁠說 a piece of feedback⁠。"
     },
     {
       "id": "word:intermediate:advice",
       "word": "advice",
       "phonetic": "/ədˈvaɪs/",
-      "meaning": "建議、忠告",
+      "meaning": "建⁠議⁠、忠⁠告",
+      "definition": "ideas about what someone should do",
       "example": {
         "en": "My aunt gave me some really useful advice about renting.",
-        "zh": "我阿姨給了我一些很實用的租屋建議。"
+        "zh": "我阿⁠姨給了我一⁠些很實⁠用的租⁠屋建⁠議⁠。"
       },
-      "note": "不可數名詞，不說 advices 或 an advice；動詞是 advise /ədˈvaɪz/。"
+      "lockExample": {
+        "en": "My aunt gave me some good advice.",
+        "zh": "我阿⁠姨給了我一⁠些好建⁠議⁠。"
+      },
+      "note": "不⁠可⁠數⁠名⁠詞⁠，不⁠說 advices 或 an advice⁠；動⁠詞⁠是 advise /ədˈvaɪz/⁠。"
     },
     {
       "id": "word:intermediate:option",
       "word": "option",
       "phonetic": "/ˈɑːpʃən/",
-      "meaning": "選擇、選項",
+      "meaning": "選⁠擇⁠、選⁠項",
+      "definition": "one thing you can choose",
       "example": {
         "en": "We have two options: repair the old laptop or buy a new one.",
-        "zh": "我們有兩個選擇：修舊筆電，或買一台新的。"
+        "zh": "我⁠們有兩⁠個選⁠擇⁠：修⁠舊⁠筆⁠電⁠，或⁠買⁠一⁠台⁠新⁠的⁠。"
+      },
+      "lockExample": {
+        "en": "We have two options.",
+        "zh": "我⁠們有兩⁠個選⁠擇⁠。"
       },
       "collocations": [
         "have no option but to",
@@ -1027,120 +1258,175 @@
       "id": "word:intermediate:budget",
       "word": "budget",
       "phonetic": "/ˈbʌdʒɪt/",
-      "meaning": "預算",
+      "meaning": "預⁠算",
+      "definition": "the money planned for something",
       "example": {
         "en": "We're already over budget, and the trip has only just started.",
-        "zh": "旅行才剛開始，我們就已經超出預算了。"
+        "zh": "旅⁠行⁠才⁠剛⁠開⁠始⁠，我⁠們就已⁠經超⁠出預⁠算了⁠。"
       },
-      "note": "「預算有限」說 on a tight budget；「超支」說 over budget。"
+      "lockExample": {
+        "en": "We're already over budget.",
+        "zh": "我⁠們已⁠經超⁠出預⁠算了⁠。"
+      },
+      "note": "「預⁠算⁠有⁠限⁠」說 on a tight budget⁠；「超⁠支⁠」說 over budget⁠。"
     },
     {
       "id": "word:intermediate:opportunity",
       "word": "opportunity",
       "phonetic": "/ˌɑːpərˈtuːnəti/",
-      "meaning": "機會",
+      "meaning": "機⁠會",
+      "definition": "a chance to do something good",
       "example": {
         "en": "This project is a great opportunity to learn new skills.",
-        "zh": "這個專案是學習新技能的好機會。"
+        "zh": "這⁠個專⁠案是學⁠習新技⁠能的好機⁠會⁠。"
       },
-      "note": "比 chance 正式，多指好的機會；後面接 to + V 或 for + 名詞。"
+      "lockExample": {
+        "en": "This is a great opportunity to learn.",
+        "zh": "這⁠是學⁠習的好機⁠會⁠。"
+      },
+      "note": "比 chance 正⁠式⁠，多⁠指⁠好⁠的⁠機⁠會⁠；後⁠面⁠接 to + V 或 for + 名⁠詞⁠。"
     },
     {
       "id": "word:intermediate:colleague",
       "word": "colleague",
       "phonetic": "/ˈkɑːliːɡ/",
-      "meaning": "同事",
+      "meaning": "同⁠事",
+      "definition": "a person you work with",
       "example": {
         "en": "One of my colleagues recommended this noodle shop.",
-        "zh": "這間麵店是我一個同事推薦的。"
+        "zh": "這⁠間麵⁠店是我一⁠個同⁠事推⁠薦的⁠。"
       },
-      "note": "比 coworker 稍正式；重音在第一音節 COL-league。"
+      "lockExample": {
+        "en": "A colleague recommended this shop.",
+        "zh": "這⁠家店是同⁠事推⁠薦的⁠。"
+      },
+      "note": "比 coworker 稍⁠正⁠式⁠；重音在第⁠一音⁠節 COL‑league⁠。"
     },
     {
       "id": "word:intermediate:affect",
       "word": "affect",
       "phonetic": "/əˈfɛkt/",
-      "meaning": "影響",
+      "meaning": "影⁠響",
+      "definition": "to cause a change in something",
       "example": {
         "en": "The heavy rain affected flights all over the island.",
-        "zh": "豪雨影響了全台各地的班機。"
+        "zh": "豪⁠雨影⁠響了全⁠台各⁠地的班⁠機⁠。"
       },
-      "note": "affect 是動詞，後面直接接受詞，不加 on：affect sales，不說 affect on sales。"
+      "lockExample": {
+        "en": "The rain affected many flights.",
+        "zh": "大⁠雨影⁠響了很⁠多班⁠機⁠。"
+      },
+      "note": "affect 是⁠動⁠詞⁠，後⁠面直⁠接接⁠受詞⁠，不⁠加 on⁠：affect sales⁠，不⁠說 affect on sales⁠。"
     },
     {
       "id": "word:intermediate:suggest",
       "word": "suggest",
       "phonetic": "/səɡˈdʒɛst/",
-      "meaning": "建議",
+      "meaning": "建⁠議",
+      "definition": "to offer an idea or a plan",
       "example": {
         "en": "I suggest taking the earlier train, just in case.",
-        "zh": "我建議搭早一點的火車，以防萬一。"
+        "zh": "我建⁠議搭早一⁠點的火⁠車⁠，以⁠防⁠萬⁠一⁠。"
       },
-      "note": "不說 suggest someone to do：✗ I suggest you to go → ✓ I suggest (that) you go / I suggest going。"
+      "lockExample": {
+        "en": "I suggest taking the earlier train.",
+        "zh": "我建⁠議搭早一⁠點的火⁠車⁠。"
+      },
+      "note": "不⁠說 suggest someone to do⁠：✗ I suggest you to go → ✓ I suggest (that) you go / I suggest going⁠。"
     },
     {
       "id": "word:intermediate:discuss",
       "word": "discuss",
       "phonetic": "/dɪˈskʌs/",
-      "meaning": "討論",
+      "meaning": "討⁠論",
+      "definition": "to talk about something with others",
       "example": {
         "en": "We discussed the new schedule for almost two hours.",
-        "zh": "我們討論新的排班表討論了快兩小時。"
+        "zh": "我⁠們討⁠論新⁠的排⁠班表討⁠論了快兩⁠小⁠時⁠。"
       },
-      "note": "discuss 後面直接接受詞，不加 about；名詞 discussion 才接 about。"
+      "lockExample": {
+        "en": "We discussed the new schedule.",
+        "zh": "我⁠們討⁠論了新⁠的排⁠班表⁠。"
+      },
+      "note": "discuss 後⁠面直⁠接接⁠受詞⁠，不⁠加 about⁠；名⁠詞 discussion 才⁠接 about⁠。"
     },
     {
       "id": "word:intermediate:mention",
       "word": "mention",
       "phonetic": "/ˈmɛnʃən/",
-      "meaning": "提到",
+      "meaning": "提⁠到",
+      "definition": "to say something briefly",
       "example": {
         "en": "She mentioned that she's moving to Tainan next month.",
-        "zh": "她提到她下個月要搬去台南。"
+        "zh": "她提⁠到她下⁠個⁠月要搬去台⁠南⁠。"
       },
-      "note": "後面直接接受詞或 that 子句，不說 mention about。"
+      "lockExample": {
+        "en": "She mentioned that she's moving.",
+        "zh": "她提⁠到她要搬⁠家了⁠。"
+      },
+      "note": "後⁠面直⁠接接⁠受詞或 that 子⁠句⁠，不⁠說 mention about⁠。"
     },
     {
       "id": "word:intermediate:remind",
       "word": "remind",
       "phonetic": "/rɪˈmaɪnd/",
-      "meaning": "提醒",
+      "meaning": "提⁠醒",
+      "definition": "to help someone remember something",
       "example": {
         "en": "Can you remind me to call the landlord tonight?",
-        "zh": "你可以提醒我今晚打給房東嗎？"
+        "zh": "你可⁠以提⁠醒我今⁠晚打給房⁠東嗎⁠？"
       },
-      "note": "「提醒我」是 remind me，不是 remember me（remember = 記得）。"
+      "lockExample": {
+        "en": "Can you remind me to call him?",
+        "zh": "你可⁠以提⁠醒我打給他嗎⁠？"
+      },
+      "note": "「提⁠醒⁠我⁠」是 remind me⁠，不⁠是 remember me（remember = 記⁠得⁠）⁠。"
     },
     {
       "id": "word:intermediate:recommend",
       "word": "recommend",
       "phonetic": "/ˌrɛkəˈmɛnd/",
-      "meaning": "推薦、建議",
+      "meaning": "推⁠薦⁠、建⁠議",
+      "definition": "to say that something is good to try",
       "example": {
         "en": "Can you recommend a good dentist near the office?",
-        "zh": "你可以推薦公司附近一間好的牙醫嗎？"
+        "zh": "你可⁠以推⁠薦公⁠司附⁠近一⁠間好⁠的牙⁠醫嗎⁠？"
       },
-      "note": "跟 suggest 一樣不說 recommend someone to do；說 I recommend (that) you ... 或 I recommend + V-ing。"
+      "lockExample": {
+        "en": "Can you recommend a good dentist?",
+        "zh": "你可⁠以推⁠薦一⁠位好牙⁠醫嗎⁠？"
+      },
+      "note": "跟 suggest 一⁠樣⁠不⁠說 recommend someone to do⁠；說 I recommend (that) you ... 或 I recommend + V‑ing⁠。"
     },
     {
       "id": "word:intermediate:attend",
       "word": "attend",
       "phonetic": "/əˈtɛnd/",
-      "meaning": "參加、出席",
+      "meaning": "參⁠加⁠、出⁠席",
+      "definition": "to go to an event or a class",
       "example": {
         "en": "About fifty people attended the workshop on Saturday.",
-        "zh": "大約五十人參加了週六的工作坊。"
+        "zh": "大⁠約五⁠十⁠人參⁠加了週⁠六的工⁠作坊⁠。"
       },
-      "note": "attend 直接接受詞，不加 to；口語也常說 go to 或 join。"
+      "lockExample": {
+        "en": "About fifty people attended.",
+        "zh": "大⁠約⁠有五⁠十⁠人參⁠加⁠。"
+      },
+      "note": "attend 直⁠接⁠接⁠受⁠詞⁠，不⁠加 to⁠；口⁠語⁠也⁠常⁠說 go to 或 join⁠。"
     },
     {
       "id": "word:intermediate:arrange",
       "word": "arrange",
       "phonetic": "/əˈreɪndʒ/",
-      "meaning": "安排",
+      "meaning": "安⁠排",
+      "definition": "to plan and prepare something",
       "example": {
         "en": "I've arranged a taxi to pick you up at the airport.",
-        "zh": "我已經安排計程車去機場接你了。"
+        "zh": "我已⁠經安⁠排計⁠程⁠車去機⁠場接你了⁠。"
+      },
+      "lockExample": {
+        "en": "I've arranged a taxi for you.",
+        "zh": "我幫你安⁠排了計⁠程⁠車⁠。"
       },
       "collocations": [
         "arrange a meeting",
@@ -1151,134 +1437,186 @@
       "id": "word:intermediate:apologize",
       "word": "apologize",
       "phonetic": "/əˈpɑːlədʒaɪz/",
-      "meaning": "道歉",
+      "meaning": "道⁠歉",
+      "definition": "to say sorry for a mistake",
       "example": {
         "en": "I apologize for the late reply. It's been a hectic week.",
-        "zh": "抱歉這麼晚回覆，這週實在太忙了。"
+        "zh": "抱⁠歉這⁠麼晚回⁠覆⁠，這週實⁠在太⁠忙了⁠。"
       },
-      "note": "apologize to + 人 + for + 事：I apologized to her for being late；不說 apologize her。"
+      "lockExample": {
+        "en": "I apologize for the late reply.",
+        "zh": "抱⁠歉這⁠麼晚回⁠覆⁠。"
+      },
+      "note": "apologize to + 人 + for + 事⁠：I apologized to her for being late⁠；不⁠說 apologize her⁠。"
     },
     {
       "id": "word:intermediate:explain",
       "word": "explain",
       "phonetic": "/ɪkˈspleɪn/",
-      "meaning": "解釋、說明",
+      "meaning": "解⁠釋⁠、說⁠明",
+      "definition": "to make something clear to someone",
       "example": {
         "en": "Could you explain the new process to me one more time?",
-        "zh": "你可以再跟我解釋一次新流程嗎？"
+        "zh": "你可⁠以再⁠跟我解⁠釋一⁠次新流⁠程嗎⁠？"
       },
-      "note": "不說 explain me；要說 explain it to me。"
+      "lockExample": {
+        "en": "Could you explain that again?",
+        "zh": "你可⁠以再解⁠釋一⁠次嗎⁠？"
+      },
+      "note": "不⁠說 explain me⁠；要⁠說 explain it to me⁠。"
     },
     {
       "id": "word:intermediate:consider",
       "word": "consider",
       "phonetic": "/kənˈsɪdər/",
-      "meaning": "考慮",
+      "meaning": "考⁠慮",
+      "definition": "to think about something carefully",
       "example": {
         "en": "We're considering moving the office closer to the MRT.",
-        "zh": "我們正在考慮把辦公室搬到離捷運近一點的地方。"
+        "zh": "我⁠們正⁠在考⁠慮把辦⁠公⁠室搬⁠到離捷⁠運近一⁠點的地⁠方⁠。"
       },
-      "note": "後面接 V-ing，不接 to + V：considering moving，不是 considering to move。"
+      "lockExample": {
+        "en": "We're considering moving the office.",
+        "zh": "我⁠們在考⁠慮搬辦⁠公⁠室⁠。"
+      },
+      "note": "後⁠面⁠接 V‑ing⁠，不⁠接 to + V⁠：considering moving⁠，不⁠是 considering to move⁠。"
     },
     {
       "id": "word:intermediate:prefer",
       "word": "prefer",
       "phonetic": "/prɪˈfɝː/",
-      "meaning": "比較喜歡、偏好",
+      "meaning": "比⁠較⁠喜⁠歡⁠、偏⁠好",
+      "definition": "to like one thing more than another",
       "example": {
         "en": "I prefer working early in the morning to staying up late.",
-        "zh": "比起熬夜，我比較喜歡一大早工作。"
+        "zh": "比⁠起⁠熬⁠夜⁠，我比⁠較喜⁠歡一⁠大⁠早工⁠作⁠。"
       },
-      "note": "比較兩者說 prefer A to B，不說 prefer A than B。"
+      "lockExample": {
+        "en": "I prefer tea to coffee.",
+        "zh": "比⁠起⁠咖⁠啡⁠，我⁠比⁠較⁠喜⁠歡⁠茶⁠。"
+      },
+      "note": "比⁠較⁠兩⁠者⁠說 prefer A to B⁠，不⁠說 prefer A than B⁠。"
     },
     {
       "id": "word:intermediate:flexible",
       "word": "flexible",
       "phonetic": "/ˈflɛksəbəl/",
-      "meaning": "有彈性的、可以配合的",
+      "meaning": "有⁠彈⁠性⁠的⁠、可⁠以⁠配⁠合⁠的",
+      "definition": "able to change or adjust easily",
       "example": {
         "en": "My schedule is pretty flexible next week, so any day works.",
-        "zh": "我下週時間蠻有彈性的，哪天都可以。"
+        "zh": "我下週時⁠間蠻有彈⁠性的⁠，哪⁠天⁠都⁠可⁠以⁠。"
       },
-      "note": "I'm flexible. 就是「我都可以配合」，比 I'm OK with anything 自然。"
+      "lockExample": {
+        "en": "My schedule is flexible next week.",
+        "zh": "我下週的時⁠間很⁠有彈⁠性⁠。"
+      },
+      "note": "I'm flexible. 就⁠是「我⁠都⁠可⁠以⁠配⁠合⁠」⁠，比 I'm OK with anything 自⁠然⁠。"
     },
     {
       "id": "word:intermediate:efficient",
       "word": "efficient",
       "phonetic": "/ɪˈfɪʃənt/",
-      "meaning": "有效率的",
+      "meaning": "有⁠效⁠率⁠的",
+      "definition": "doing work well without wasting time",
       "example": {
         "en": "The new system is much more efficient than our old spreadsheet.",
-        "zh": "新系統比我們舊的試算表有效率多了。"
+        "zh": "新系⁠統比我⁠們舊⁠的試⁠算⁠表有⁠效⁠率多了⁠。"
       },
-      "note": "efficient 是不浪費時間和資源；effective 是「有效、達到效果」，兩者不同。"
+      "lockExample": {
+        "en": "The new system is more efficient.",
+        "zh": "新系⁠統比⁠較有⁠效⁠率⁠。"
+      },
+      "note": "efficient 是⁠不浪⁠費時⁠間和資⁠源⁠；effective 是「有⁠效⁠、達⁠到⁠效⁠果⁠」⁠，兩⁠者⁠不⁠同⁠。"
     },
     {
       "id": "word:intermediate:reasonable",
       "word": "reasonable",
       "phonetic": "/ˈriːzənəbəl/",
-      "meaning": "合理的；（價格）公道的",
+      "meaning": "合⁠理⁠的⁠；（價⁠格⁠）公⁠道⁠的",
+      "definition": "fair and okay; not too high",
       "example": {
         "en": "The rent is reasonable for such a central location.",
-        "zh": "在這麼市中心的地段，這個房租算公道。"
+        "zh": "在這⁠麼市中⁠心的地⁠段⁠，這⁠個房⁠租算公⁠道⁠。"
+      },
+      "lockExample": {
+        "en": "The rent is reasonable.",
+        "zh": "這⁠個房⁠租很公⁠道⁠。"
       },
       "collocations": [
         "a reasonable price",
         "a reasonable request"
-      ]
+      ],
+      "lockMeaning": "合⁠理⁠的"
     },
     {
       "id": "word:intermediate:convenient",
       "word": "convenient",
       "phonetic": "/kənˈviːniənt/",
-      "meaning": "（時間、地點）方便的",
+      "meaning": "（時⁠間⁠、地⁠點⁠）方⁠便⁠的",
+      "definition": "easy to use or fit your plans",
       "example": {
         "en": "Is Thursday afternoon convenient for you?",
-        "zh": "週四下午你方便嗎？"
+        "zh": "週⁠四下⁠午你方⁠便嗎⁠？"
       },
-      "note": "形容時間或地點，不形容人：✗ Are you convenient? → ✓ Is it convenient for you? / Are you free?"
+      "note": "形⁠容時⁠間或地⁠點⁠，不⁠形⁠容⁠人⁠：✗ Are you convenient? → ✓ Is it convenient for you? / Are you free?",
+      "lockMeaning": "方⁠便⁠的"
     },
     {
       "id": "word:intermediate:available",
       "word": "available",
       "phonetic": "/əˈveɪləbəl/",
-      "meaning": "有空的；可取得的",
+      "meaning": "有⁠空⁠的⁠；可⁠取⁠得⁠的",
+      "definition": "free to meet, or ready to use",
       "example": {
         "en": "Are you available for a quick call this afternoon?",
-        "zh": "你今天下午有空簡短通個電話嗎？"
+        "zh": "你今⁠天下⁠午有⁠空簡⁠短通個電⁠話嗎⁠？"
       },
-      "note": "問人有沒有空用 available 或 free，不用 convenient。"
+      "lockExample": {
+        "en": "Are you available this afternoon?",
+        "zh": "你今⁠天下⁠午有⁠空嗎⁠？"
+      },
+      "note": "問人有⁠沒⁠有空用 available 或 free⁠，不⁠用 convenient⁠。",
+      "lockMeaning": "有⁠空⁠的"
     },
     {
       "id": "word:intermediate:responsible",
       "word": "responsible",
       "phonetic": "/rɪˈspɑːnsəbəl/",
-      "meaning": "負責的；有責任感的",
+      "meaning": "負⁠責⁠的⁠；有⁠責⁠任⁠感⁠的",
+      "definition": "having the duty to do something",
       "example": {
         "en": "Who is responsible for ordering office supplies?",
-        "zh": "誰負責訂辦公用品？"
+        "zh": "誰負⁠責訂辦⁠公用⁠品⁠？"
       },
-      "note": "介系詞用 for：responsible for + 事 / V-ing。"
+      "note": "介⁠系⁠詞⁠用 for⁠：responsible for + 事 / V‑ing⁠。",
+      "lockMeaning": "負⁠責⁠的"
     },
     {
       "id": "word:intermediate:familiar",
       "word": "familiar",
       "phonetic": "/fəˈmɪljər/",
-      "meaning": "熟悉的",
+      "meaning": "熟⁠悉⁠的",
+      "definition": "knowing something well",
       "example": {
         "en": "Are you familiar with this part of the city?",
-        "zh": "你熟悉城市的這一區嗎？"
+        "zh": "你熟⁠悉城⁠市的這⁠一區嗎⁠？"
       },
-      "note": "人熟悉某事：be familiar with；某事讓人覺得熟悉：be familiar to someone。"
+      "note": "人⁠熟⁠悉⁠某⁠事⁠：be familiar with⁠；某⁠事讓⁠人覺⁠得熟⁠悉⁠：be familiar to someone⁠。"
     },
     {
       "id": "word:intermediate:complicated",
       "word": "complicated",
       "phonetic": "/ˈkɑːmplɪkeɪtɪd/",
-      "meaning": "複雜的",
+      "meaning": "複⁠雜⁠的",
+      "definition": "not simple; hard to understand",
       "example": {
         "en": "The refund process is more complicated than it needs to be.",
-        "zh": "退款流程比實際需要的還複雜。"
+        "zh": "退⁠款流⁠程比實⁠際需⁠要的還複⁠雜⁠。"
+      },
+      "lockExample": {
+        "en": "The refund process is complicated.",
+        "zh": "退⁠款流⁠程很複⁠雜⁠。"
       },
       "collocations": [
         "a complicated situation",
@@ -1289,281 +1627,325 @@
       "id": "word:intermediate:confident",
       "word": "confident",
       "phonetic": "/ˈkɑːnfɪdənt/",
-      "meaning": "有自信的；有把握的",
+      "meaning": "有⁠自⁠信⁠的⁠；有⁠把⁠握⁠的",
+      "definition": "sure about yourself or something",
       "example": {
         "en": "I'm confident we can finish everything before the holiday.",
-        "zh": "我有把握我們能在連假前把事情做完。"
+        "zh": "我⁠有把⁠握我⁠們能在連假前把事⁠情做⁠完⁠。"
       },
-      "note": "confident 是形容詞，名詞是 confidence：improve my confidence，不是 improve my confident。"
+      "lockExample": {
+        "en": "I'm confident we can finish on time.",
+        "zh": "我⁠有把⁠握我⁠們能準⁠時完⁠成⁠。"
+      },
+      "note": "confident 是⁠形⁠容⁠詞⁠，名⁠詞⁠是 confidence⁠：improve my confidence⁠，不⁠是 improve my confident⁠。",
+      "lockMeaning": "有⁠自⁠信⁠的"
     },
     {
       "id": "word:intermediate:worth",
       "word": "worth",
       "phonetic": "/wɝːθ/",
-      "meaning": "值得（……的）",
+      "meaning": "值⁠得（⁠…⁠…的⁠）",
+      "definition": "good enough for the time or money",
       "example": {
         "en": "The night market is definitely worth visiting.",
-        "zh": "那個夜市絕對值得去逛逛。"
+        "zh": "那⁠個夜⁠市絕⁠對值⁠得去逛⁠逛⁠。"
       },
-      "note": "後面接 V-ing 或名詞：worth visiting，不說 worth to visit。"
+      "note": "後⁠面⁠接 V‑ing 或⁠名⁠詞⁠：worth visiting⁠，不⁠說 worth to visit⁠。",
+      "lockMeaning": "值⁠得"
     },
     {
       "id": "word:intermediate:actually",
       "word": "actually",
       "phonetic": "/ˈæktʃuəli/",
-      "meaning": "其實、事實上",
+      "meaning": "其⁠實⁠、事⁠實⁠上",
+      "definition": "in fact; what is really true",
       "example": {
         "en": "I thought the exam would be hard, but it was actually pretty easy.",
-        "zh": "我以為考試會很難，結果其實蠻簡單的。"
+        "zh": "我以⁠為考⁠試會很⁠難⁠，結⁠果其⁠實蠻簡⁠單的⁠。"
       },
-      "note": "actually 帶有「跟你以為的不一樣」的意味，常用來更正或轉折，不要每句都加。"
+      "lockExample": {
+        "en": "The exam was actually pretty easy.",
+        "zh": "考⁠試其⁠實蠻簡⁠單的⁠。"
+      },
+      "note": "actually 帶⁠有「跟你以⁠為的不一⁠樣⁠」的⁠意⁠味⁠，常⁠用來更⁠正或轉⁠折⁠，不⁠要⁠每⁠句⁠都⁠加⁠。"
     },
     {
       "id": "word:intermediate:especially",
       "word": "especially",
       "phonetic": "/ɪˈspɛʃəli/",
-      "meaning": "尤其、特別是",
+      "meaning": "尤⁠其⁠、特⁠別⁠是",
+      "definition": "more than others; most of all",
       "example": {
         "en": "I love Tainan, especially the street food.",
-        "zh": "我很愛台南，尤其是那裡的小吃。"
+        "zh": "我⁠很⁠愛⁠台⁠南⁠，尤⁠其⁠是那⁠裡的小⁠吃⁠。"
       },
-      "note": "一般不放句首當開頭（✗ Especially, I like ...）；specially 是「特地」。"
+      "lockExample": {
+        "en": "I love Tainan, especially the food.",
+        "zh": "我⁠很⁠愛⁠台⁠南⁠，尤⁠其⁠是⁠小⁠吃⁠。"
+      },
+      "note": "一⁠般不⁠放句首⁠當開⁠頭（✗ Especially, I like ...⁠）⁠；specially 是「特⁠地⁠」⁠。"
     },
     {
       "id": "word:intermediate:eventually",
       "word": "eventually",
       "phonetic": "/ɪˈvɛntʃuəli/",
-      "meaning": "最後、終究",
+      "meaning": "最⁠後⁠、終⁠究",
+      "definition": "after a long time, at last",
       "example": {
         "en": "It took twenty minutes, but we eventually found a parking spot.",
-        "zh": "花了二十分鐘，但我們最後終於找到車位了。"
+        "zh": "花⁠了⁠二⁠十⁠分⁠鐘⁠，但我⁠們最⁠後終⁠於找⁠到車⁠位了⁠。"
       },
-      "note": "強調「經過一段時間後終於」；不要和 occasionally（偶爾）搞混。"
+      "lockExample": {
+        "en": "We eventually found a parking spot.",
+        "zh": "我⁠們最⁠後終⁠於找⁠到車⁠位了⁠。"
+      },
+      "note": "強⁠調「經⁠過一⁠段時⁠間後終⁠於⁠」⁠；不⁠要⁠和 occasionally（偶⁠爾⁠）搞⁠混⁠。"
     },
     {
       "id": "word:intermediate:basically",
       "word": "basically",
       "phonetic": "/ˈbeɪsɪkli/",
-      "meaning": "基本上、簡單說",
+      "meaning": "基⁠本⁠上⁠、簡⁠單⁠說",
+      "definition": "in simple words; mainly",
       "example": {
         "en": "Basically, we need either more people or more time.",
-        "zh": "簡單說，我們不是需要更多人，就是需要更多時間。"
+        "zh": "簡⁠單⁠說⁠，我⁠們不⁠是需⁠要更⁠多人⁠，就⁠是需⁠要更⁠多時⁠間⁠。"
       },
-      "note": "用來把複雜的事講成重點；口語常用，但寫信時別用太多。"
+      "lockExample": {
+        "en": "Basically, we need more time.",
+        "zh": "簡⁠單⁠說⁠，我⁠們需⁠要更⁠多時⁠間⁠。"
+      },
+      "note": "用⁠來把複⁠雜的事講成重⁠點⁠；口⁠語⁠常⁠用⁠，但寫⁠信時別用太⁠多⁠。"
     },
     {
       "id": "word:intermediate:otherwise",
       "word": "otherwise",
       "phonetic": "/ˈʌðərwaɪz/",
-      "meaning": "否則、不然",
+      "meaning": "否⁠則⁠、不⁠然",
+      "definition": "if that is not the case",
       "example": {
         "en": "Bring an umbrella; otherwise, you'll get soaked.",
-        "zh": "帶把傘，不然你會淋濕。"
+        "zh": "帶⁠把⁠傘⁠，不⁠然⁠你⁠會⁠淋⁠濕⁠。"
       },
-      "note": "otherwise 是副詞，連接兩個句子時前面要用句號或分號，不能只用逗號。"
+      "note": "otherwise 是⁠副⁠詞⁠，連⁠接兩⁠個句⁠子時前⁠面要⁠用句⁠號或分號⁠，不⁠能⁠只⁠用⁠逗⁠號⁠。"
     },
     {
       "id": "word:intermediate:approximately",
       "word": "approximately",
       "phonetic": "/əˈprɑːksɪmətli/",
-      "meaning": "大約",
+      "meaning": "大⁠約",
+      "definition": "close to, but not exactly",
       "example": {
         "en": "The flight to Tokyo takes approximately three hours.",
-        "zh": "飛東京大約三個小時。"
+        "zh": "飛東⁠京大⁠約三⁠個小⁠時⁠。"
       },
-      "note": "比 about 正式，常用在報告和信件裡。"
+      "note": "比 about 正⁠式⁠，常⁠用在報⁠告和信⁠件裡⁠。"
     },
     {
       "id": "word:intermediate:despite",
       "word": "despite",
       "phonetic": "/dɪˈspaɪt/",
-      "meaning": "儘管",
+      "meaning": "儘⁠管",
+      "definition": "even with a problem or difficulty",
       "example": {
         "en": "Despite the rain, the night market was packed.",
-        "zh": "儘管下雨，夜市還是擠滿了人。"
+        "zh": "儘⁠管⁠下⁠雨⁠，夜⁠市還⁠是擠⁠滿了人⁠。"
       },
-      "note": "介系詞，後面接名詞或 V-ing，不加 of、也不直接接句子：✗ despite of / ✗ despite it rained。"
+      "lockExample": {
+        "en": "Despite the rain, the market was busy.",
+        "zh": "儘⁠管⁠下⁠雨⁠，市⁠場還⁠是很熱⁠鬧⁠。"
+      },
+      "note": "介⁠系⁠詞⁠，後⁠面⁠接⁠名⁠詞⁠或 V‑ing⁠，不⁠加 of⁠、也⁠不直⁠接接句⁠子⁠：✗ despite of / ✗ despite it rained⁠。"
     },
     {
       "id": "word:intermediate:instead-of",
       "word": "instead of",
       "phonetic": "/ɪnˈstɛd əv/",
-      "meaning": "而不是、代替",
+      "meaning": "而⁠不⁠是⁠、代⁠替",
+      "definition": "in the place of something else",
       "example": {
         "en": "Let's take the MRT instead of driving. Parking downtown is a nightmare.",
-        "zh": "我們搭捷運，不要開車了，市區停車太痛苦。"
+        "zh": "我⁠們⁠搭⁠捷⁠運⁠，不⁠要⁠開⁠車⁠了⁠，市⁠區停⁠車太痛⁠苦⁠。"
       },
-      "note": "instead of 後面接名詞或 V-ing：instead of driving，不說 instead of drive。"
+      "lockExample": {
+        "en": "Let's take the MRT instead of driving.",
+        "zh": "我⁠們⁠搭⁠捷⁠運⁠，不⁠要⁠開⁠車⁠。"
+      },
+      "note": "instead of 後⁠面⁠接⁠名⁠詞⁠或 V‑ing⁠：instead of driving⁠，不⁠說 instead of drive⁠。"
     }
   ],
   "patterns": [
     {
       "id": "pattern:beginner:like-to",
       "pattern": "I'd like ...",
-      "meaning": "我想要……（比 I want 禮貌）",
-      "when": "點餐、請求、表達想做的事時用，聽起來比 I want 客氣。後面可接名詞，或 to + 動詞。",
+      "meaning": "我⁠想⁠要⁠…⁠…（比 I want 禮⁠貌⁠）",
+      "definition": "to politely say what you want",
+      "when": "點⁠餐⁠、請⁠求⁠、表⁠達想⁠做的事時用⁠，聽⁠起⁠來⁠比 I want 客⁠氣⁠。後⁠面⁠可⁠接⁠名⁠詞⁠，或 to + 動⁠詞⁠。",
       "example": {
         "en": "I'd like a bowl of beef noodles, please.",
-        "zh": "請給我一碗牛肉麵。"
+        "zh": "請給我一⁠碗牛⁠肉⁠麵⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "點餐、請求、表達想做的事時用，聽起來比 I want 客氣。後面可接名詞，或 to + 動詞。",
       "mistake": {
         "wrong": "I want to a coffee.",
         "right": "I'd like a coffee."
-      }
+      },
+      "lockMeaning": "我⁠想⁠要⁠…⁠…"
     },
     {
       "id": "pattern:beginner:want-to",
       "pattern": "I want to ...",
-      "meaning": "我想（做某事）",
-      "when": "跟朋友、家人說自己想做什麼時用；對陌生人或店員說 I'd like 比較客氣。",
+      "meaning": "我⁠想（做⁠某⁠事⁠）",
+      "definition": "to say what you wish to do",
+      "when": "跟⁠朋⁠友⁠、家⁠人說自⁠己想做⁠什⁠麼時用⁠；對陌⁠生⁠人或店⁠員說 I'd like 比⁠較⁠客⁠氣⁠。",
       "example": {
         "en": "I want to sleep in this Saturday.",
-        "zh": "這個星期六我想睡晚一點。"
+        "zh": "這⁠個星⁠期⁠六我⁠想睡晚一⁠點⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "跟朋友、家人說自己想做什麼時用；對陌生人或店員說 I'd like 比較客氣。",
       "mistake": {
         "wrong": "I want go home.",
         "right": "I want to go home."
-      }
+      },
+      "lockMeaning": "我⁠想"
     },
     {
       "id": "pattern:beginner:need-to",
       "pattern": "I need to ...",
-      "meaning": "我得……／我必須……",
-      "when": "說自己有必要做的事時用，比 I must 口語、自然。",
+      "meaning": "我⁠得⁠…⁠…／我⁠必⁠須⁠…⁠…",
+      "definition": "to say what you must do",
+      "when": "說自⁠己有必⁠要做⁠的事時用⁠，比 I must 口⁠語⁠、自⁠然⁠。",
       "example": {
         "en": "I need to finish this report by Friday.",
-        "zh": "我得在星期五前完成這份報告。"
+        "zh": "我得在星⁠期⁠五前完⁠成這份報⁠告⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "說自己有必要做的事時用，比 I must 口語、自然。",
       "mistake": {
         "wrong": "I need go to the bank.",
         "right": "I need to go to the bank."
-      }
+      },
+      "lockMeaning": "我⁠得⁠…⁠…"
     },
     {
       "id": "pattern:beginner:can-i",
       "pattern": "Can I ...?",
-      "meaning": "我可以……嗎？",
-      "when": "請求許可時用，例如借東西、坐位子、用設備。",
+      "meaning": "我⁠可⁠以⁠…⁠…嗎⁠？",
+      "definition": "to ask if you are allowed",
+      "when": "請⁠求⁠許⁠可⁠時⁠用⁠，例⁠如⁠借⁠東⁠西⁠、坐⁠位⁠子⁠、用⁠設⁠備⁠。",
       "example": {
         "en": "Can I sit here?",
-        "zh": "我可以坐這裡嗎？"
+        "zh": "我可⁠以坐這⁠裡嗎⁠？"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "請求許可時用，例如借東西、坐位子、用設備。",
       "mistake": {
         "wrong": "I can sit here?",
         "right": "Can I sit here?"
-      }
+      },
+      "inlineTitle": "Can I ..."
     },
     {
       "id": "pattern:beginner:could-you",
       "pattern": "Could you ...?",
-      "meaning": "可以請你……嗎？（客氣的請求）",
-      "when": "請別人幫忙時用，比 Can you 更有禮貌，對同事、店員、陌生人都適合。",
+      "meaning": "可⁠以⁠請⁠你⁠…⁠…嗎⁠？（客⁠氣⁠的⁠請⁠求⁠）",
+      "definition": "to politely ask for help",
+      "when": "請別⁠人幫⁠忙時用⁠，比 Can you 更⁠有⁠禮⁠貌⁠，對⁠同⁠事⁠、店⁠員⁠、陌⁠生⁠人⁠都⁠適⁠合⁠。",
       "example": {
         "en": "Could you pass me the salt?",
-        "zh": "可以請你把鹽遞給我嗎？"
+        "zh": "可⁠以請你把鹽遞⁠給我⁠嗎⁠？"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "請別人幫忙時用，比 Can you 更有禮貌，對同事、店員、陌生人都適合。",
       "mistake": {
         "wrong": "Could you repeat again?",
         "right": "Could you say that again?"
-      }
+      },
+      "inlineTitle": "Could you ...",
+      "lockMeaning": "可⁠以⁠請⁠你⁠…⁠…嗎⁠？"
     },
     {
       "id": "pattern:beginner:do-you",
       "pattern": "Do you ...?",
-      "meaning": "你（平常）……嗎？",
-      "when": "問對方的習慣、喜好時用，是聊天最常用的開頭。",
+      "meaning": "你（平⁠常⁠）⁠…⁠…嗎⁠？",
+      "definition": "to ask about habits and likes",
+      "when": "問⁠對⁠方⁠的⁠習⁠慣⁠、喜⁠好⁠時⁠用⁠，是聊⁠天最常⁠用的開⁠頭⁠。",
       "example": {
         "en": "Do you cook at home?",
-        "zh": "你會在家煮飯嗎？"
+        "zh": "你⁠會在⁠家煮⁠飯嗎⁠？"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "問對方的習慣、喜好時用，是聊天最常用的開頭。",
       "mistake": {
         "wrong": "Are you like spicy food?",
         "right": "Do you like spicy food?"
-      }
+      },
+      "inlineTitle": "Do you ...",
+      "lockMeaning": "你⁠…⁠…嗎⁠？"
     },
     {
       "id": "pattern:beginner:what-do-you-think-of",
       "pattern": "What do you think of ...?",
-      "meaning": "你覺得……怎麼樣？",
-      "when": "問別人對某個東西、地方、想法的看法時用。",
+      "meaning": "你⁠覺⁠得⁠…⁠…怎⁠麼⁠樣⁠？",
+      "definition": "to ask for someone's opinion",
+      "when": "問別⁠人對某⁠個東⁠西⁠、地⁠方⁠、想⁠法的看⁠法時用⁠。",
       "example": {
         "en": "What do you think of this jacket?",
-        "zh": "你覺得這件外套怎麼樣？"
+        "zh": "你覺⁠得這⁠件外⁠套怎⁠麼⁠樣⁠？"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "問別人對某個東西、地方、想法的看法時用。",
       "mistake": {
         "wrong": "How do you think about it?",
         "right": "What do you think about it?"
-      }
+      },
+      "inlineTitle": "What do you think of ..."
     },
     {
       "id": "pattern:beginner:think-because",
       "pattern": "I think ... because ...",
-      "meaning": "我覺得……，因為……",
-      "when": "說出自己的看法並加上理由，讓對話不會只停在一句。",
+      "meaning": "我⁠覺⁠得⁠…⁠…⁠，因⁠為⁠…⁠…",
+      "definition": "to give your view and a reason",
+      "when": "說⁠出自⁠己的看⁠法並加⁠上理⁠由⁠，讓對⁠話不⁠會只停⁠在一⁠句⁠。",
       "example": {
         "en": "I think we need more time because the task is big.",
-        "zh": "我覺得我們需要更多時間，因為這個工作量很大。"
+        "zh": "我覺⁠得我⁠們需⁠要更⁠多時⁠間⁠，因⁠為這⁠個工⁠作量很⁠大⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "說出自己的看法並加上理由，讓對話不會只停在一句。",
+      "lockExample": {
+        "en": "I think it's good because it's cheap.",
+        "zh": "我⁠覺⁠得⁠不⁠錯⁠，因⁠為⁠很⁠便⁠宜⁠。"
+      },
       "mistake": {
         "wrong": "Because it's raining, so I stay home.",
         "right": "Because it's raining, I'm staying home."
-      }
+      },
+      "inlineTitle": "I think ..."
     },
     {
       "id": "pattern:beginner:going-to",
       "pattern": "I'm going to ...",
-      "meaning": "我要／我打算……（已經決定的事）",
-      "when": "說已經決定好的計畫時用。",
+      "meaning": "我⁠要／我⁠打⁠算⁠…⁠…（已⁠經⁠決⁠定⁠的⁠事⁠）",
+      "definition": "to say what you decided to do",
+      "when": "說已⁠經決⁠定好⁠的計⁠畫時用⁠。",
       "example": {
         "en": "I'm going to visit my grandma this weekend.",
-        "zh": "這個週末我要去看奶奶。"
+        "zh": "這⁠個週⁠末我⁠要去看奶⁠奶⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "說已經決定好的計畫時用。",
       "mistake": {
         "wrong": "I going to call her later.",
         "right": "I'm going to call her later."
-      }
+      },
+      "lockMeaning": "我⁠要／我⁠打⁠算⁠…⁠…"
     },
     {
       "id": "pattern:beginner:planning-to",
       "pattern": "I'm planning to ...",
-      "meaning": "我正在計畫／打算……",
-      "when": "說還在安排中、還沒完全確定的計畫時用。",
+      "meaning": "我⁠正⁠在⁠計⁠畫／打⁠算⁠…⁠…",
+      "definition": "to share a plan not yet final",
+      "when": "說⁠還⁠在⁠安⁠排⁠中⁠、還⁠沒完⁠全確⁠定的計⁠畫時用⁠。",
       "example": {
         "en": "I'm planning to visit Japan next spring.",
-        "zh": "我打算明年春天去日本玩。"
-      },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "說還在安排中、還沒完全確定的計畫時用。"
+        "zh": "我打⁠算明⁠年春⁠天去日⁠本玩⁠。"
+      }
     },
     {
       "id": "pattern:beginner:never-done",
       "pattern": "I've never ...",
-      "meaning": "我從來沒有……過",
-      "when": "說自己到現在為止沒有過的經驗。",
+      "meaning": "我⁠從⁠來沒⁠有⁠…⁠…過",
+      "definition": "to say you have not tried it",
+      "when": "說自⁠己到現⁠在為⁠止沒⁠有過的經⁠驗⁠。",
       "example": {
         "en": "I've never tried durian.",
-        "zh": "我從來沒吃過榴槤。"
+        "zh": "我從⁠來⁠沒吃過榴⁠槤⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "說自己到現在為止沒有過的經驗。",
       "mistake": {
         "wrong": "I never go to Japan before.",
         "right": "I've never been to Japan."
@@ -1572,30 +1954,29 @@
     {
       "id": "pattern:beginner:have-you-ever",
       "pattern": "Have you ever ...?",
-      "meaning": "你有沒有……過？",
-      "when": "問對方的經驗，很適合用來開啟話題。",
+      "meaning": "你⁠有⁠沒⁠有⁠…⁠…過⁠？",
+      "definition": "to ask about past experience",
+      "when": "問⁠對⁠方⁠的⁠經⁠驗⁠，很適⁠合用⁠來開⁠啟話⁠題⁠。",
       "example": {
         "en": "Have you ever been to Hualien?",
-        "zh": "你去過花蓮嗎？"
+        "zh": "你⁠去⁠過⁠花⁠蓮⁠嗎⁠？"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "問對方的經驗，很適合用來開啟話題。",
       "mistake": {
         "wrong": "Have you ever went to Tainan?",
         "right": "Have you ever been to Tainan?"
-      }
+      },
+      "inlineTitle": "Have you ever ..."
     },
     {
       "id": "pattern:beginner:usually",
       "pattern": "I usually ...",
-      "meaning": "我通常……",
-      "when": "說自己的習慣或日常安排。",
+      "meaning": "我⁠通⁠常⁠…⁠…",
+      "definition": "to talk about your habits",
+      "when": "說自⁠己的習⁠慣或日⁠常安⁠排⁠。",
       "example": {
         "en": "I usually have toast for breakfast.",
-        "zh": "我早餐通常吃吐司。"
+        "zh": "我早⁠餐通⁠常吃吐⁠司⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "說自己的習慣或日常安排。",
       "mistake": {
         "wrong": "I usually am go to bed at 12.",
         "right": "I usually go to bed at 12."
@@ -1604,14 +1985,13 @@
     {
       "id": "pattern:beginner:lets",
       "pattern": "Let's ...",
-      "meaning": "我們來……吧",
-      "when": "提議大家一起做某件事。",
+      "meaning": "我⁠們⁠來⁠…⁠…吧",
+      "definition": "to suggest a shared plan",
+      "when": "提⁠議大⁠家一⁠起做某件事⁠。",
       "example": {
         "en": "Let's take a short break.",
-        "zh": "我們休息一下吧。"
+        "zh": "我⁠們休⁠息一⁠下吧⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "提議大家一起做某件事。",
       "mistake": {
         "wrong": "Let's to go!",
         "right": "Let's go!"
@@ -1620,62 +2000,63 @@
     {
       "id": "pattern:beginner:how-about",
       "pattern": "How about ...?",
-      "meaning": "……怎麼樣？（提出建議）",
-      "when": "提出一個選項讓對方考慮。後面接名詞或 V-ing。",
+      "meaning": "…⁠…怎⁠麼⁠樣⁠？（提⁠出⁠建⁠議⁠）",
+      "definition": "to offer an idea or choice",
+      "when": "提⁠出一⁠個選⁠項讓對⁠方考⁠慮⁠。後⁠面⁠接⁠名⁠詞⁠或 V‑ing⁠。",
       "example": {
         "en": "How about pizza for dinner?",
-        "zh": "晚餐吃披薩怎麼樣？"
+        "zh": "晚⁠餐吃披⁠薩怎⁠麼⁠樣⁠？"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "提出一個選項讓對方考慮。後面接名詞或 V-ing。",
       "mistake": {
         "wrong": "How about go to the beach?",
         "right": "How about going to the beach?"
-      }
+      },
+      "inlineTitle": "How about ...",
+      "lockMeaning": "…⁠…怎⁠麼⁠樣⁠？"
     },
     {
       "id": "pattern:beginner:me-neither",
       "pattern": "Me neither. / I don't either.",
-      "meaning": "我也不……（附和否定的說法）",
-      "when": "對方說了否定句（I don't…、I can't…），你也一樣時用。對方說肯定句才用 Me too。",
+      "meaning": "我⁠也⁠不⁠…⁠…（附⁠和否⁠定的說⁠法⁠）",
+      "definition": "to agree with a \"not\" sentence",
+      "when": "對⁠方說⁠了否⁠定⁠句（I don't⁠…⁠、I can't⁠…⁠）⁠，你⁠也⁠一⁠樣⁠時⁠用⁠。對⁠方說肯⁠定句才用 Me too⁠。",
       "example": {
         "en": "A: I don't like durian. B: Me neither.",
-        "zh": "A：我不喜歡榴槤。B：我也不喜歡。"
+        "zh": "A⁠：我⁠不⁠喜⁠歡⁠榴⁠槤⁠。B⁠：我⁠也⁠不⁠喜⁠歡⁠。"
       },
-      "exampleRepeatsPattern": false,
-      "rectangularLine": "A: I don't like durian. B: Me neither.",
       "mistake": {
         "wrong": "A: I can't swim. B: Me too.",
         "right": "Me neither."
-      }
+      },
+      "lockTitle": "Me neither.",
+      "lockMeaning": "我⁠也⁠不⁠…⁠…"
     },
     {
       "id": "pattern:beginner:dont-think",
       "pattern": "I don't think ...",
-      "meaning": "我不覺得……／我認為不……",
-      "when": "委婉表達不同意或否定的看法。英文習慣把 not 放在 think 這邊。",
+      "meaning": "我⁠不⁠覺⁠得⁠…⁠…／我⁠認⁠為⁠不⁠…⁠…",
+      "definition": "to softly say a negative view",
+      "when": "委⁠婉表⁠達不同⁠意或否⁠定的看⁠法⁠。英⁠文⁠習⁠慣⁠把 not 放⁠在 think 這⁠邊⁠。",
       "example": {
         "en": "I don't think it will rain today.",
-        "zh": "我覺得今天不會下雨。"
+        "zh": "我覺⁠得今⁠天不⁠會下⁠雨⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "委婉表達不同意或否定的看法。英文習慣把 not 放在 think 這邊。",
       "mistake": {
         "wrong": "I think it's not a good idea.",
         "right": "I don't think it's a good idea."
-      }
+      },
+      "lockMeaning": "我⁠不⁠覺⁠得⁠…⁠…"
     },
     {
       "id": "pattern:beginner:sorry-i",
       "pattern": "Sorry, I ...",
-      "meaning": "抱歉，我……",
-      "when": "為自己做的事或狀況道歉，後面直接說明原因。",
+      "meaning": "抱⁠歉⁠，我⁠…⁠…",
+      "definition": "to apologize and say why",
+      "when": "為自⁠己做⁠的事或狀⁠況道⁠歉⁠，後⁠面直⁠接說⁠明原⁠因⁠。",
       "example": {
         "en": "Sorry, I forgot to call you back.",
-        "zh": "抱歉，我忘了回你電話。"
+        "zh": "抱⁠歉⁠，我忘⁠了回你電⁠話⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "為自己做的事或狀況道歉，後面直接說明原因。",
       "mistake": {
         "wrong": "Sorry for late.",
         "right": "Sorry I'm late."
@@ -1684,134 +2065,160 @@
     {
       "id": "pattern:beginner:thanks-for",
       "pattern": "Thanks for ...",
-      "meaning": "謝謝你（做了）……",
-      "when": "具體說出要謝什麼，比只說 Thank you 更有誠意。後面接名詞或 V-ing。",
+      "meaning": "謝⁠謝⁠你（做⁠了⁠）⁠…⁠…",
+      "definition": "to say what you thank them for",
+      "when": "具⁠體說⁠出要謝什⁠麼⁠，比⁠只⁠說 Thank you 更⁠有⁠誠⁠意⁠。後⁠面⁠接⁠名⁠詞⁠或 V‑ing⁠。",
       "example": {
         "en": "Thanks for the birthday cake!",
-        "zh": "謝謝你的生日蛋糕！"
+        "zh": "謝⁠謝⁠你的生⁠日⁠蛋⁠糕⁠！"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "具體說出要謝什麼，比只說 Thank you 更有誠意。後面接名詞或 V-ing。",
       "mistake": {
         "wrong": "Thank you for invite me.",
         "right": "Thank you for inviting me."
-      }
+      },
+      "lockMeaning": "謝⁠謝⁠你⁠…⁠…"
     },
     {
       "id": "pattern:beginner:how-was-your",
       "pattern": "How was your ...?",
-      "meaning": "你的……過得怎麼樣？",
-      "when": "問對方已經結束的事情：週末、假期、旅行、考試。",
+      "meaning": "你⁠的⁠…⁠…過⁠得⁠怎⁠麼⁠樣⁠？",
+      "definition": "to ask about a past event",
+      "when": "問對⁠方已⁠經結⁠束的事⁠情⁠：週⁠末⁠、假⁠期⁠、旅⁠行⁠、考⁠試⁠。",
       "example": {
         "en": "How was your job interview?",
-        "zh": "你的面試順利嗎？"
+        "zh": "你⁠的面⁠試順⁠利嗎⁠？"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "問對方已經結束的事情：週末、假期、旅行、考試。",
       "mistake": {
-        "wrong": "How is your trip? (旅行已經結束)",
+        "wrong": "How is your trip? (旅⁠行⁠已⁠經⁠結⁠束)",
         "right": "How was your trip?"
-      }
+      },
+      "inlineTitle": "How was your ..."
     },
     {
       "id": "pattern:intermediate:if-you-ask-me",
       "pattern": "If you ask me, ...",
-      "meaning": "要我說的話，……",
-      "when": "別人問你意見時用來帶出自己的看法，口氣輕鬆，也表示這只是個人觀點。",
+      "meaning": "要⁠我⁠說的⁠話⁠，⁠…⁠…",
+      "definition": "to give your own opinion",
+      "when": "別⁠人問你意⁠見時用⁠來帶⁠出自⁠己的看⁠法⁠，口⁠氣⁠輕⁠鬆⁠，也表⁠示這只⁠是個⁠人觀⁠點⁠。",
       "example": {
         "en": "If you ask me, the new café is nice but way overpriced.",
-        "zh": "要我說的話，那間新咖啡廳不錯，但真的太貴了。"
+        "zh": "要⁠我⁠說⁠的⁠話⁠，那⁠間新咖⁠啡⁠廳不⁠錯⁠，但⁠真⁠的⁠太⁠貴⁠了⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "別人問你意見時用來帶出自己的看法，口氣輕鬆，也表示這只是個人觀點。",
+      "lockExample": {
+        "en": "If you ask me, it's too expensive.",
+        "zh": "要⁠我⁠說⁠的⁠話⁠，太⁠貴⁠了⁠。"
+      },
       "mistake": {
         "wrong": "According to me, ...",
         "right": "If you ask me, ..."
-      }
+      },
+      "inlineTitle": "If you ask me ..."
     },
     {
       "id": "pattern:intermediate:id-say-because",
       "pattern": "I'd say ..., because ...",
-      "meaning": "我會說……，因為……",
-      "when": "回答「你覺得哪個比較好」這類問題時，先給答案再補理由，是最常用的「看法＋理由」骨架。",
+      "meaning": "我⁠會⁠說⁠…⁠…⁠，因⁠為⁠…⁠…",
+      "definition": "to answer and give a reason",
+      "when": "回⁠答「你覺⁠得哪⁠個比⁠較好⁠」這⁠類⁠問⁠題⁠時⁠，先給答⁠案再⁠補理⁠由⁠，是⁠最⁠常⁠用⁠的「看⁠法＋理⁠由⁠」骨⁠架⁠。",
       "example": {
         "en": "I'd say we're about 80% done, because only the payment page is left.",
-        "zh": "我會說我們大概完成八成了，因為只剩付款頁面。"
+        "zh": "我會⁠說我⁠們大⁠概完⁠成八⁠成了⁠，因⁠為只⁠剩付⁠款頁面⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "回答「你覺得哪個比較好」這類問題時，先給答案再補理由，是最常用的「看法＋理由」骨架。",
+      "lockExample": {
+        "en": "I'd say Friday, because I'm free then.",
+        "zh": "我覺⁠得週⁠五好⁠了⁠，因⁠為我那⁠天有⁠空⁠。"
+      },
       "mistake": {
         "wrong": "Because it's cheaper, so I'd say ...",
         "right": "I'd say ..., because it's cheaper."
-      }
+      },
+      "inlineTitle": "I'd say ..."
     },
     {
       "id": "pattern:intermediate:could-be-wrong",
       "pattern": "I could be wrong, but ...",
-      "meaning": "我可能說錯，但……",
-      "when": "不太確定、或怕說得太武斷時，先替自己留餘地再說看法，聽起來謙虛又不失立場。",
+      "meaning": "我⁠可⁠能⁠說⁠錯⁠，但⁠…⁠…",
+      "definition": "to give an opinion carefully",
+      "when": "不⁠太⁠確⁠定⁠、或怕說⁠得太武⁠斷時⁠，先替自⁠己留⁠餘⁠地再⁠說看⁠法⁠，聽⁠起⁠來謙⁠虛又不⁠失立⁠場⁠。",
       "example": {
         "en": "I could be wrong, but I think the museum is closed on Mondays.",
-        "zh": "我可能記錯，但我記得博物館週一休館。"
+        "zh": "我⁠可⁠能⁠記⁠錯⁠，但我記⁠得博⁠物⁠館週⁠一休⁠館⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "不太確定、或怕說得太武斷時，先替自己留餘地再說看法，聽起來謙虛又不失立場。"
+      "lockExample": {
+        "en": "I could be wrong, but it's closed today.",
+        "zh": "我⁠可⁠能⁠記⁠錯⁠，但⁠今⁠天⁠沒⁠開⁠。"
+      }
     },
     {
       "id": "pattern:intermediate:to-be-honest",
       "pattern": "To be honest, ...",
-      "meaning": "老實說，……",
-      "when": "要說出真實但可能不太中聽的想法時，先用這句提醒對方，接下來是真心話。",
+      "meaning": "老⁠實⁠說⁠，⁠…⁠…",
+      "definition": "to say what you truly think",
+      "when": "要說⁠出真⁠實但可⁠能不⁠太中聽的想⁠法時⁠，先⁠用這⁠句提⁠醒對⁠方⁠，接⁠下⁠來是真⁠心話⁠。",
       "example": {
         "en": "To be honest, I'm not confident we can finish the redesign by March.",
-        "zh": "老實說，我沒什麼把握我們能在三月前完成改版。"
+        "zh": "老⁠實⁠說⁠，我沒⁠什⁠麼把⁠握我⁠們能在三⁠月前完⁠成改⁠版⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "要說出真實但可能不太中聽的想法時，先用這句提醒對方，接下來是真心話。",
+      "lockExample": {
+        "en": "To be honest, I didn't like it.",
+        "zh": "老⁠實⁠說⁠，我⁠不⁠太⁠喜⁠歡⁠。"
+      },
       "mistake": {
         "wrong": "Honest speaking, ...",
         "right": "To be honest, ..."
-      }
+      },
+      "inlineTitle": "To be honest ..."
     },
     {
       "id": "pattern:intermediate:one-downside",
       "pattern": "One downside of ... is that ...",
-      "meaning": "……的一個缺點是……",
-      "when": "評估一個選項時具體點出缺點，比只說「不好」更有說服力；講好處就換成 One advantage of ... is that ...。",
+      "meaning": "…⁠…的⁠一⁠個⁠缺⁠點是⁠…⁠…",
+      "definition": "to point out a bad side",
+      "when": "評⁠估一⁠個選⁠項時具⁠體點出缺⁠點⁠，比⁠只⁠說「不⁠好⁠」更⁠有⁠說⁠服⁠力⁠；講⁠好⁠處⁠就⁠換⁠成 One advantage of ... is that ...⁠。",
       "example": {
         "en": "One downside of this tool is that it doesn't work offline.",
-        "zh": "這個工具的一個缺點是不能離線使用。"
+        "zh": "這⁠個工⁠具的一⁠個缺⁠點是不⁠能離⁠線使⁠用⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "評估一個選項時具體點出缺點，比只說「不好」更有說服力；講好處就換成 One advantage of ... is that ...。"
+      "lockExample": {
+        "en": "One downside of the job is that the commute is long.",
+        "zh": "這份工⁠作缺⁠點是通⁠勤很⁠久⁠。"
+      },
+      "inlineTitle": "One downside of ..."
     },
     {
       "id": "pattern:intermediate:based-on-experience",
       "pattern": "Based on my experience, ...",
-      "meaning": "根據我的經驗，……",
-      "when": "用自己的經歷支持看法，讓意見有根據，又不會像在下定論。",
+      "meaning": "根⁠據⁠我⁠的經⁠驗⁠，⁠…⁠…",
+      "definition": "to speak from your own life",
+      "when": "用自⁠己的經⁠歷支⁠持看⁠法⁠，讓⁠意⁠見⁠有⁠根⁠據⁠，又不⁠會像在下定⁠論⁠。",
       "example": {
         "en": "Based on my experience, booking flights on a Tuesday is usually cheaper.",
-        "zh": "根據我的經驗，週二訂機票通常比較便宜。"
+        "zh": "根⁠據⁠我⁠的⁠經⁠驗⁠，週⁠二訂機⁠票通⁠常比⁠較便⁠宜⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "用自己的經歷支持看法，讓意見有根據，又不會像在下定論。",
+      "lockExample": {
+        "en": "Based on my experience, it takes a week.",
+        "zh": "根⁠據⁠我⁠的⁠經⁠驗⁠，要⁠花⁠一⁠週⁠。"
+      },
       "mistake": {
         "wrong": "According to my experience, ...",
         "right": "Based on my experience, ..."
-      }
+      },
+      "inlineTitle": "Based on my experience ..."
     },
     {
       "id": "pattern:intermediate:acknowledge-but",
       "pattern": "I see what you're saying, but ...",
-      "meaning": "我懂你的意思，但是……",
-      "when": "想不同意時先承認對方的觀點，語氣比直接說 No 柔和很多。",
+      "meaning": "我⁠懂⁠你⁠的⁠意⁠思⁠，但⁠是⁠…⁠…",
+      "definition": "to disagree politely",
+      "when": "想不同⁠意時先承⁠認對⁠方的觀⁠點⁠，語⁠氣⁠比⁠直⁠接⁠說 No 柔⁠和⁠很⁠多⁠。",
       "example": {
         "en": "I see what you're saying, but moving the launch would affect three other teams.",
-        "zh": "我懂你的意思，但延後上線會影響另外三個團隊。"
+        "zh": "我⁠懂⁠你⁠的⁠意⁠思⁠，但延⁠後上⁠線會影⁠響另⁠外三⁠個團⁠隊⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "想不同意時先承認對方的觀點，語氣比直接說 No 柔和很多。",
+      "lockExample": {
+        "en": "I see what you're saying, but it's too far.",
+        "zh": "我⁠懂⁠你⁠的⁠意⁠思⁠，但⁠太⁠遠⁠了⁠。"
+      },
       "mistake": {
         "wrong": "Although I agree, but ...",
         "right": "Although I agree, ..."
@@ -1820,30 +2227,33 @@
     {
       "id": "pattern:intermediate:where-youre-coming-from",
       "pattern": "I understand where you're coming from, but ...",
-      "meaning": "我理解你為什麼這樣想，但……",
-      "when": "對方的想法有他的道理時，先表示你懂他的出發點，再說不同的意見；比 I see what you're saying 更強調同理。",
+      "meaning": "我理⁠解你為⁠什⁠麼這⁠樣想⁠，但⁠…⁠…",
+      "definition": "see why, disagree",
+      "when": "對⁠方的想⁠法有他⁠的道⁠理時⁠，先表⁠示你懂他⁠的出⁠發⁠點⁠，再⁠說不⁠同的意⁠見⁠；比 I see what you're saying 更⁠強⁠調⁠同⁠理⁠。",
       "example": {
         "en": "I understand where you're coming from, but I'd rather not lend money to friends.",
-        "zh": "我理解你為什麼這樣想，但我不太想借錢給朋友。"
+        "zh": "我理⁠解你為⁠什⁠麼這⁠樣想⁠，但我不⁠太想借⁠錢給朋⁠友⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "對方的想法有他的道理時，先表示你懂他的出發點，再說不同的意見；比 I see what you're saying 更強調同理。",
       "mistake": {
         "wrong": "I'm not agree.",
         "right": "I don't agree."
-      }
+      },
+      "lockScreen": false
     },
     {
       "id": "pattern:intermediate:not-sure-best-option",
       "pattern": "I'm not sure that's the best option.",
-      "meaning": "我不確定那是最好的選擇。",
-      "when": "想否決一個提議，又不想說 No 或 That's a bad idea 時，用「不確定」把否定變軟。",
+      "meaning": "我⁠不確⁠定那⁠是最⁠好⁠的選⁠擇⁠。",
+      "definition": "to say no gently",
+      "when": "想否⁠決一⁠個提⁠議⁠，又⁠不⁠想⁠說 No 或 That's a bad idea 時⁠，用「不⁠確⁠定⁠」把⁠否⁠定⁠變⁠軟⁠。",
       "example": {
         "en": "I'm not sure that's the best option for a small team like ours.",
-        "zh": "我不確定對我們這種小團隊來說，那是最好的選擇。"
+        "zh": "我⁠不確⁠定對我⁠們這⁠種小團⁠隊來⁠說⁠，那⁠是最⁠好⁠的選⁠擇⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "想否決一個提議，又不想說 No 或 That's a bad idea 時，用「不確定」把否定變軟。",
+      "lockExample": {
+        "en": "I'm not sure that's the best option here.",
+        "zh": "我⁠不確⁠定那⁠是最⁠好⁠的選⁠擇⁠。"
+      },
       "mistake": {
         "wrong": "I'm not sure is it the best option.",
         "right": "I'm not sure (that) it's the best option."
@@ -1852,26 +2262,32 @@
     {
       "id": "pattern:intermediate:afraid-dont-agree",
       "pattern": "I'm afraid I don't quite agree.",
-      "meaning": "恐怕我不太同意。",
-      "when": "正式場合需要明確表達反對時使用；I'm afraid 帶有遺憾的口氣，quite 讓語氣稍微緩和。",
+      "meaning": "恐⁠怕我不⁠太同⁠意⁠。",
+      "definition": "a very polite way to disagree",
+      "when": "正⁠式場⁠合需⁠要明⁠確表⁠達反⁠對時使⁠用⁠；I'm afraid 帶⁠有遺⁠憾的口⁠氣⁠，quite 讓語⁠氣稍⁠微緩⁠和⁠。",
       "example": {
         "en": "I'm afraid I don't quite agree. I think the book was better than the movie.",
-        "zh": "恐怕我不太同意，我覺得書比電影好看。"
+        "zh": "恐⁠怕我不⁠太同⁠意⁠，我覺⁠得書比電⁠影好⁠看⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "正式場合需要明確表達反對時使用；I'm afraid 帶有遺憾的口氣，quite 讓語氣稍微緩和。"
+      "lockExample": {
+        "en": "I'm afraid I don't quite agree with that.",
+        "zh": "恐⁠怕我不⁠太同⁠意那一⁠點⁠。"
+      }
     },
     {
       "id": "pattern:intermediate:main-concern",
       "pattern": "My main concern is ...",
-      "meaning": "我主要的顧慮是……",
-      "when": "不直接反對，而是說出具體的擔心，讓對方針對問題回應，討論會比較有建設性。",
+      "meaning": "我主⁠要的顧⁠慮是⁠…⁠…",
+      "definition": "to say your biggest worry",
+      "when": "不⁠直⁠接⁠反⁠對⁠，而⁠是說⁠出具⁠體的擔⁠心⁠，讓對⁠方針⁠對問⁠題回⁠應⁠，討⁠論⁠會比⁠較有建⁠設性⁠。",
       "example": {
         "en": "My main concern is that we don't have enough people to support the launch.",
-        "zh": "我主要的顧慮是我們沒有足夠的人力支援上線。"
+        "zh": "我主⁠要的顧⁠慮是我⁠們沒⁠有足⁠夠的人⁠力支⁠援上⁠線⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "不直接反對，而是說出具體的擔心，讓對方針對問題回應，討論會比較有建設性。",
+      "lockExample": {
+        "en": "My main concern is the price.",
+        "zh": "我主⁠要的顧⁠慮是價⁠錢⁠。"
+      },
       "mistake": {
         "wrong": "My concern is about users haven't trained.",
         "right": "My concern is that users haven't been trained."
@@ -1880,14 +2296,17 @@
     {
       "id": "pattern:intermediate:have-reservations",
       "pattern": "I have some reservations about ...",
-      "meaning": "我對……有些保留。",
-      "when": "比 concern 更正式，常用在會議或書面，表示「還沒被說服」，不等於完全反對。",
+      "meaning": "我⁠對⁠…⁠…有⁠些⁠保⁠留⁠。",
+      "definition": "to say you are not fully sure",
+      "when": "比 concern 更⁠正⁠式⁠，常⁠用在會⁠議或書⁠面⁠，表⁠示「還⁠沒⁠被⁠說⁠服⁠」⁠，不等⁠於完⁠全反⁠對⁠。",
       "example": {
         "en": "I have some reservations about outsourcing customer support.",
-        "zh": "我對把客服外包有些保留。"
+        "zh": "我對把客服外包有⁠些保⁠留⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "比 concern 更正式，常用在會議或書面，表示「還沒被說服」，不等於完全反對。",
+      "lockExample": {
+        "en": "I have some reservations about the plan.",
+        "zh": "我對這⁠個計⁠畫有⁠些保⁠留⁠。"
+      },
       "mistake": {
         "wrong": "I keep my opinion.",
         "right": "I have some reservations about ..."
@@ -1896,94 +2315,119 @@
     {
       "id": "pattern:intermediate:not-saying",
       "pattern": "I'm not saying ...; what I'm saying is ...",
-      "meaning": "我不是說……，我是說……",
-      "when": "對方誤會你的意思、以為你在反對或批評時，用來澄清真正的重點。",
+      "meaning": "我⁠不⁠是⁠說⁠…⁠…⁠，我⁠是⁠說⁠…⁠…",
+      "definition": "to say what you really mean",
+      "when": "對⁠方誤⁠會你⁠的意⁠思⁠、以⁠為你⁠在反⁠對或批⁠評時⁠，用⁠來澄⁠清真⁠正的重⁠點⁠。",
       "example": {
         "en": "I'm not saying we shouldn't travel; what I'm saying is we should go in the off-season.",
-        "zh": "我不是說我們不該去旅行，我是說我們應該淡季去。"
+        "zh": "我⁠不⁠是說我⁠們不⁠該去旅⁠行⁠，我⁠是說我⁠們應⁠該淡⁠季去⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "對方誤會你的意思、以為你在反對或批評時，用來澄清真正的重點。"
+      "lockExample": {
+        "en": "I'm not saying no; what I'm saying is, let's wait.",
+        "zh": "不⁠是⁠不⁠要⁠，是⁠再⁠等⁠等⁠。"
+      },
+      "inlineTitle": "I'm not saying ..."
     },
     {
       "id": "pattern:intermediate:what-if-we",
       "pattern": "What if we ...?",
-      "meaning": "如果我們……呢？",
-      "when": "提出建議或替代方案時，用問句邀對方一起想，比 We have to ... 柔和很多。",
+      "meaning": "如⁠果⁠我⁠們⁠…⁠…呢⁠？",
+      "definition": "to suggest a new idea",
+      "when": "提⁠出建⁠議或替⁠代方⁠案時⁠，用問句邀對⁠方一⁠起想⁠，比 We have to ... 柔⁠和⁠很⁠多⁠。",
       "example": {
         "en": "What if we left a bit earlier to avoid the traffic?",
-        "zh": "我們早一點出發避開車潮如何？"
+        "zh": "我⁠們早一⁠點出⁠發避⁠開車潮如⁠何⁠？"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "提出建議或替代方案時，用問句邀對方一起想，比 We have to ... 柔和很多。",
+      "lockExample": {
+        "en": "What if we left a bit earlier?",
+        "zh": "我⁠們早一⁠點出⁠發如⁠何⁠？"
+      },
       "mistake": {
-        "wrong": "We have to change the plan.（其實只是建議）",
+        "wrong": "We have to change the plan.（其⁠實⁠只⁠是⁠建⁠議⁠）",
         "right": "What if we changed the plan?"
-      }
+      },
+      "inlineTitle": "What if we ..."
     },
     {
       "id": "pattern:intermediate:how-about-ing",
-      "pattern": "How about + V-ing ...?",
-      "meaning": "……怎麼樣？",
-      "when": "輕鬆地提出建議，生活和工作都常用；後面接動名詞（V-ing）或名詞。",
+      "pattern": "How about + V‑ing ...?",
+      "meaning": "…⁠…怎⁠麼⁠樣⁠？",
+      "definition": "to suggest doing something",
+      "when": "輕⁠鬆地提⁠出建⁠議⁠，生⁠活和工⁠作都常⁠用⁠；後⁠面⁠接⁠動⁠名⁠詞（V‑ing⁠）或⁠名⁠詞⁠。",
       "example": {
         "en": "How about grabbing dinner after the movie?",
-        "zh": "看完電影一起吃個晚餐怎麼樣？"
+        "zh": "看⁠完電⁠影一⁠起吃個晚⁠餐怎⁠麼⁠樣⁠？"
       },
-      "exampleRepeatsPattern": false,
-      "rectangularLine": "How about grabbing dinner after the movie?",
+      "lockExample": {
+        "en": "How about grabbing dinner later?",
+        "zh": "等一⁠下一⁠起吃晚⁠餐怎⁠麼⁠樣⁠？"
+      },
       "mistake": {
         "wrong": "How about to go ...?",
         "right": "How about going ...?"
-      }
+      },
+      "inlineTitle": "How about ..."
     },
     {
       "id": "pattern:intermediate:one-option",
       "pattern": "One option would be to ...",
-      "meaning": "其中一個做法是……",
-      "when": "提出幾個可能方案中的一個，語氣中立、不強迫，適合正式討論。",
+      "meaning": "其⁠中一⁠個做⁠法是⁠…⁠…",
+      "definition": "to suggest one choice",
+      "when": "提⁠出幾⁠個可⁠能方⁠案中⁠的一⁠個⁠，語⁠氣⁠中⁠立⁠、不⁠強⁠迫⁠，適⁠合⁠正⁠式⁠討⁠論⁠。",
       "example": {
         "en": "One option would be to hire a freelancer for the busy season.",
-        "zh": "其中一個做法是旺季時找接案的人幫忙。"
+        "zh": "其⁠中一⁠個做⁠法是旺⁠季時找接案的人幫⁠忙⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "提出幾個可能方案中的一個，語氣中立、不強迫，適合正式討論。"
+      "lockExample": {
+        "en": "One option would be to take the bus.",
+        "zh": "其⁠中一⁠個做⁠法是搭⁠公⁠車⁠。"
+      }
     },
     {
       "id": "pattern:intermediate:been-thinking",
       "pattern": "Here's what I've been thinking: ...",
-      "meaning": "我一直在想的是……",
-      "when": "要提出一個想了一陣子的點子時，先預告，讓大家注意聽；開會或家庭討論都適用。",
+      "meaning": "我一⁠直⁠在想的⁠是⁠…⁠…",
+      "definition": "to share an idea you've had",
+      "when": "要提⁠出一⁠個想⁠了一⁠陣⁠子的點⁠子時⁠，先⁠預⁠告⁠，讓⁠大⁠家⁠注⁠意⁠聽⁠；開⁠會或家⁠庭討⁠論都適⁠用⁠。",
       "example": {
         "en": "Here's what I've been thinking: we could move the weekly report to a shared dashboard.",
-        "zh": "我一直在想的是，我們可以把週報改成共用的儀表板。"
+        "zh": "我一⁠直⁠在想的⁠是⁠，我⁠們可⁠以把週⁠報改⁠成共⁠用的儀⁠表板⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "要提出一個想了一陣子的點子時，先預告，讓大家注意聽；開會或家庭討論都適用。"
+      "lockExample": {
+        "en": "Here's what I've been thinking: let's rent a car.",
+        "zh": "我⁠一⁠直⁠在⁠想⁠：我⁠們⁠租⁠車⁠吧⁠。"
+      },
+      "inlineTitle": "Here's what I've been thinking ..."
     },
     {
       "id": "pattern:intermediate:fair-point",
       "pattern": "That's a fair point.",
-      "meaning": "你說得有道理。",
-      "when": "承認對方說得對，即使不完全同意也可以用；後面常接 and 補充，或接 but 再提自己的看法。",
+      "meaning": "你⁠說⁠得⁠有⁠道⁠理⁠。",
+      "definition": "to say their idea makes sense",
+      "when": "承⁠認對⁠方說⁠得對⁠，即⁠使不⁠完⁠全同⁠意也⁠可⁠以用⁠；後⁠面⁠常⁠接 and 補⁠充⁠，或⁠接 but 再提自⁠己的看⁠法⁠。",
       "example": {
         "en": "That's a fair point. A smaller apartment would be easier to clean.",
-        "zh": "你說得有道理，小一點的公寓比較好打掃。"
+        "zh": "你⁠說⁠得⁠有⁠道⁠理⁠，小一⁠點的公⁠寓比⁠較好打⁠掃⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "承認對方說得對，即使不完全同意也可以用；後面常接 and 補充，或接 but 再提自己的看法。"
+      "lockExample": {
+        "en": "That's a fair point. Let's wait.",
+        "zh": "你⁠說⁠得⁠有⁠道⁠理⁠，我⁠們⁠等⁠等⁠吧⁠。"
+      }
     },
     {
       "id": "pattern:intermediate:that-could-work",
       "pattern": "That could work, as long as ...",
-      "meaning": "那應該可行，只要……",
-      "when": "同意一個提議時順便加上條件，表示你有認真考慮，而不是隨便附和。",
+      "meaning": "那⁠應⁠該⁠可⁠行⁠，只⁠要⁠…⁠…",
+      "definition": "to say yes with one condition",
+      "when": "同⁠意一⁠個提⁠議時順⁠便加⁠上條⁠件⁠，表⁠示你⁠有認⁠真考⁠慮⁠，而⁠不⁠是隨⁠便附⁠和⁠。",
       "example": {
         "en": "That could work, as long as we book the tickets this week.",
-        "zh": "那應該可行，只要我們這週把票訂好。"
+        "zh": "那⁠應⁠該⁠可⁠行⁠，只⁠要我⁠們這週把票訂⁠好⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "同意一個提議時順便加上條件，表示你有認真考慮，而不是隨便附和。",
+      "lockExample": {
+        "en": "That could work, as long as it's cheap.",
+        "zh": "那⁠應⁠該⁠可⁠行⁠，只⁠要⁠不⁠貴⁠。"
+      },
       "mistake": {
         "wrong": "If the fee will be covered, ...",
         "right": "If the fee is covered, ..."
@@ -1992,30 +2436,34 @@
     {
       "id": "pattern:intermediate:building-on",
       "pattern": "I liked ...'s point about ..., because ...",
-      "meaning": "我很認同某某提到的……，因為……",
-      "when": "開會時接別人的話：先點名肯定對方的觀點再延伸，讓討論連貫，也讓同事覺得被聽見。",
+      "meaning": "我很認⁠同某⁠某提⁠到的⁠…⁠…⁠，因⁠為⁠…⁠…",
+      "definition": "to agree with an idea, say why",
+      "when": "開⁠會時接別⁠人的話⁠：先點⁠名肯⁠定對⁠方的觀⁠點再延⁠伸⁠，讓⁠討⁠論⁠連⁠貫⁠，也讓同⁠事覺⁠得被聽⁠見⁠。",
       "example": {
         "en": "I liked Amy's point about eating out less, because we'd also eat healthier.",
-        "zh": "我很認同 Amy 說要少外食，因為這樣我們也會吃得比較健康。"
+        "zh": "我⁠很⁠認⁠同 Amy 說⁠要⁠少⁠外⁠食⁠，因⁠為這⁠樣我⁠們也⁠會吃⁠得比⁠較健⁠康⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "開會時接別人的話：先點名肯定對方的觀點再延伸，讓討論連貫，也讓同事覺得被聽見。",
       "mistake": {
         "wrong": "I agree Lisa's point.",
         "right": "I agree with Lisa's point."
-      }
+      },
+      "inlineTitle": "I liked ...",
+      "lockScreen": false
     },
     {
       "id": "pattern:intermediate:what-i-mean-is",
       "pattern": "What I mean is ...",
-      "meaning": "我的意思是……",
-      "when": "發現對方沒聽懂、或自己說得不夠清楚時，用來重新說明重點。",
+      "meaning": "我⁠的⁠意⁠思是⁠…⁠…",
+      "definition": "to explain your point again",
+      "when": "發⁠現對⁠方沒聽⁠懂⁠、或自⁠己說⁠得不⁠夠清⁠楚時⁠，用⁠來重⁠新說⁠明重⁠點⁠。",
       "example": {
         "en": "What I mean is, the feature works, but it's too slow for daily use.",
-        "zh": "我的意思是，功能可以用，但太慢了，沒辦法每天用。"
+        "zh": "我⁠的⁠意⁠思⁠是⁠，功⁠能⁠可⁠以⁠用⁠，但⁠太⁠慢⁠了⁠，沒⁠辦⁠法⁠每⁠天⁠用⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "發現對方沒聽懂、或自己說得不夠清楚時，用來重新說明重點。",
+      "lockExample": {
+        "en": "What I mean is, it's too slow.",
+        "zh": "我⁠的⁠意⁠思⁠是⁠，它⁠太⁠慢⁠了⁠。"
+      },
       "mistake": {
         "wrong": "My meaning is ...",
         "right": "What I mean is ..."
@@ -2024,62 +2472,80 @@
     {
       "id": "pattern:intermediate:in-other-words",
       "pattern": "In other words, ...",
-      "meaning": "換句話說，……",
-      "when": "把剛剛說的內容換個更簡單或更直接的方式講，常用來下結論或幫對方抓重點。",
+      "meaning": "換⁠句⁠話⁠說⁠，⁠…⁠…",
+      "definition": "to say it again more simply",
+      "when": "把剛⁠剛說⁠的內⁠容換⁠個更簡⁠單或更直⁠接的方⁠式講⁠，常⁠用來下結⁠論或幫對⁠方抓重⁠點⁠。",
       "example": {
         "en": "The store opens at ten and the drive takes an hour. In other words, we can sleep in.",
-        "zh": "店十點才開，開車一小時。換句話說，我們可以睡晚一點。"
+        "zh": "店⁠十⁠點⁠才⁠開⁠，開⁠車⁠一⁠小⁠時⁠。換⁠句⁠話⁠說⁠，我⁠們可⁠以睡晚一⁠點⁠。"
       },
-      "exampleRepeatsPattern": false,
-      "rectangularLine": "The store opens at ten and the drive takes an hour. In other words, we can sleep in."
+      "lockExample": {
+        "en": "In other words, we can sleep in.",
+        "zh": "換⁠句⁠話⁠說⁠，我⁠們可⁠以睡晚一⁠點⁠。"
+      },
+      "inlineTitle": "In other words ..."
     },
     {
       "id": "pattern:intermediate:put-it-this-way",
       "pattern": "Let me put it this way: ...",
-      "meaning": "我換個方式說：……",
-      "when": "直接解釋說不清楚時，改用比喻、例子或更直白的說法；也常用來委婉帶出真話。",
+      "meaning": "我⁠換⁠個⁠方⁠式說⁠：⁠…⁠…",
+      "definition": "to say it in a different way",
+      "when": "直⁠接解⁠釋說⁠不⁠清⁠楚時⁠，改⁠用⁠比⁠喻⁠、例⁠子或更直白的說⁠法⁠；也常⁠用來委⁠婉帶⁠出真話⁠。",
       "example": {
         "en": "Let me put it this way: if this bug reaches users, we'll get a lot of angry emails.",
-        "zh": "我換個方式說：要是這個 bug 被使用者遇到，我們會收到一堆生氣的信。"
+        "zh": "我⁠換⁠個⁠方⁠式⁠說⁠：要⁠是⁠這⁠個 bug 被⁠使⁠用⁠者⁠遇⁠到⁠，我⁠們會收⁠到一⁠堆生⁠氣的信⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "直接解釋說不清楚時，改用比喻、例子或更直白的說法；也常用來委婉帶出真話。"
+      "lockExample": {
+        "en": "Let me put it this way: it's tiny.",
+        "zh": "我⁠換⁠個⁠方⁠式⁠說⁠：它⁠超⁠小⁠的⁠。"
+      },
+      "inlineTitle": "Let me put it this way ..."
     },
     {
       "id": "pattern:intermediate:so-youre-saying",
       "pattern": "So what you're saying is ..., right?",
-      "meaning": "所以你的意思是……，對嗎？",
-      "when": "用自己的話重述對方的意思來確認理解，避免誤會，開會時特別好用。",
+      "meaning": "所⁠以你⁠的意⁠思是⁠…⁠…⁠，對⁠嗎⁠？",
+      "definition": "to check what someone meant",
+      "when": "用自⁠己的話重⁠述對⁠方的意⁠思來確⁠認理⁠解⁠，避⁠免⁠誤⁠會⁠，開⁠會時特⁠別好⁠用⁠。",
       "example": {
         "en": "So what you're saying is we need the final files by Wednesday, right?",
-        "zh": "所以你的意思是我們週三前要交最終檔案，對嗎？"
+        "zh": "所⁠以你⁠的意⁠思是我⁠們週⁠三前要交最⁠終檔⁠案⁠，對⁠嗎⁠？"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "用自己的話重述對方的意思來確認理解，避免誤會，開會時特別好用。"
+      "lockExample": {
+        "en": "So what you're saying is no, right?",
+        "zh": "所⁠以你⁠的意⁠思是不⁠行⁠，對⁠嗎⁠？"
+      },
+      "inlineTitle": "So what you're saying is ..."
     },
     {
       "id": "pattern:intermediate:sorry-to-interrupt",
       "pattern": "Sorry to interrupt, but ...",
-      "meaning": "不好意思打斷一下，……",
-      "when": "別人正在說話，但你有急事或重要資訊必須插進來時使用：先道歉，再說重點。",
+      "meaning": "不⁠好⁠意⁠思打⁠斷一⁠下⁠，⁠…⁠…",
+      "definition": "to politely break into a talk",
+      "when": "別⁠人⁠正⁠在⁠說⁠話⁠，但你⁠有急⁠事或重⁠要資⁠訊必⁠須插⁠進⁠來時使⁠用⁠：先⁠道⁠歉⁠，再⁠說⁠重⁠點⁠。",
       "example": {
         "en": "Sorry to interrupt, but the client just joined the call.",
-        "zh": "不好意思打斷一下，客戶剛剛加入通話了。"
+        "zh": "不⁠好⁠意⁠思打⁠斷一⁠下⁠，客⁠戶剛⁠剛加⁠入通⁠話了⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "別人正在說話，但你有急事或重要資訊必須插進來時使用：先道歉，再說重點。"
+      "lockExample": {
+        "en": "Sorry to interrupt, but the client is here.",
+        "zh": "不⁠好⁠意⁠思打⁠斷一⁠下⁠，客⁠戶⁠到⁠了⁠。"
+      }
     },
     {
       "id": "pattern:intermediate:jump-in",
       "pattern": "Can I jump in here?",
-      "meaning": "我可以插個話嗎？",
-      "when": "討論熱烈時想加入發言，用這句徵求同意；比直接插話有禮貌，又比 Sorry to interrupt 輕鬆。",
+      "meaning": "我可⁠以插個話嗎⁠？",
+      "definition": "to ask to join a conversation",
+      "when": "討⁠論熱⁠烈時想加⁠入發⁠言⁠，用這⁠句徵⁠求同⁠意⁠；比直⁠接插話有禮⁠貌⁠，又⁠比 Sorry to interrupt 輕⁠鬆⁠。",
       "example": {
         "en": "Can I jump in here? I actually went to that beach last summer.",
-        "zh": "我可以插個話嗎？我去年夏天剛好去過那個海灘。"
+        "zh": "我可⁠以插個話嗎⁠？我去⁠年夏⁠天剛⁠好去過那⁠個海⁠灘⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "討論熱烈時想加入發言，用這句徵求同意；比直接插話有禮貌，又比 Sorry to interrupt 輕鬆。",
+      "lockExample": {
+        "en": "Can I jump in here for a second?",
+        "zh": "我可⁠以插個話嗎⁠？"
+      },
       "mistake": {
         "wrong": "I have worked with them last year.",
         "right": "I worked with them last year."
@@ -2088,58 +2554,63 @@
     {
       "id": "pattern:intermediate:status-update",
       "pattern": "So far we've ... The next step is ...",
-      "meaning": "目前我們已經……，下一步是……",
-      "when": "報告進度時先說已完成的、再說接下來要做的，聽的人很快就能掌握狀況；有落後的話，開頭先講結論（We're on track / We're a week behind because ...）。",
+      "meaning": "目⁠前⁠我⁠們已⁠經⁠…⁠…⁠，下⁠一⁠步⁠是⁠…⁠…",
+      "definition": "to give a progress report",
+      "when": "報⁠告進⁠度時先說已完⁠成的⁠、再⁠說接⁠下⁠來要做⁠的⁠，聽的人很⁠快就能掌⁠握狀⁠況⁠；有⁠落⁠後⁠的⁠話⁠，開⁠頭⁠先⁠講⁠結⁠論（We're on track / We're a week behind because ...⁠）⁠。",
       "example": {
         "en": "So far we've finished the design and half of the coding. The next step is internal testing.",
-        "zh": "目前設計已經完成，程式也寫了一半，下一步是內部測試。"
+        "zh": "目⁠前設⁠計已⁠經完⁠成⁠，程⁠式也寫⁠了一⁠半⁠，下⁠一⁠步是內⁠部測⁠試⁠。"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "報告進度時先說已完成的、再說接下來要做的，聽的人很快就能掌握狀況；有落後的話，開頭先講結論（We're on track / We're a week behind because ...）。",
       "mistake": {
         "wrong": "We're behind due to the vendor was late.",
         "right": "We're behind because the vendor was late."
-      }
+      },
+      "inlineTitle": "So far we've ...",
+      "lockScreen": false
     },
     {
       "id": "pattern:intermediate:been-up-to",
       "pattern": "What have you been up to lately?",
-      "meaning": "你最近在忙什麼？",
-      "when": "跟一陣子沒見的朋友或同事開啟閒聊；開放式問題讓對方好接話，比 How are you? 更容易聊下去。",
+      "meaning": "你最⁠近在忙什⁠麼⁠？",
+      "definition": "to ask what's new",
+      "when": "跟一⁠陣⁠子沒見的朋⁠友或同⁠事開⁠啟閒⁠聊⁠；開⁠放⁠式問⁠題讓對⁠方好接話⁠，比 How are you? 更⁠容⁠易⁠聊⁠下⁠去⁠。",
       "example": {
         "en": "Hey, it's been ages! What have you been up to lately?",
-        "zh": "嘿，好久不見！你最近在忙什麼？"
+        "zh": "嘿⁠，好⁠久⁠不⁠見⁠！你最⁠近在忙什⁠麼⁠？"
       },
-      "exampleRepeatsPattern": false,
-      "rectangularLine": "Hey, it's been ages! What have you been up to lately?"
+      "lockExample": {
+        "en": "Hi! What have you been up to lately?",
+        "zh": "嗨⁠！你最⁠近在忙什⁠麼⁠？"
+      }
     },
     {
       "id": "pattern:intermediate:got-you-into",
       "pattern": "What got you into ...?",
-      "meaning": "你是怎麼開始接觸……的？",
-      "when": "對方提到興趣或工作時，用這句追問來龍去脈，讓對方多說一點，閒聊就會自然延伸。",
+      "meaning": "你⁠是怎⁠麼開⁠始接⁠觸⁠…⁠…的⁠？",
+      "definition": "to ask what made someone start",
+      "when": "對⁠方提⁠到興⁠趣或工⁠作時⁠，用這⁠句追⁠問來⁠龍⁠去⁠脈⁠，讓對⁠方多⁠說一⁠點⁠，閒⁠聊就⁠會自⁠然延⁠伸⁠。",
       "example": {
         "en": "What got you into rock climbing?",
-        "zh": "你是怎麼開始玩攀岩的？"
+        "zh": "你⁠是怎⁠麼開⁠始玩攀岩的⁠？"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "對方提到興趣或工作時，用這句追問來龍去脈，讓對方多說一點，閒聊就會自然延伸。"
+      "inlineTitle": "What got you into ..."
     },
     {
       "id": "pattern:intermediate:last-time-you-mentioned",
       "pattern": "Last time you mentioned ... How did it go?",
-      "meaning": "上次你提到……，後來怎麼樣了？",
-      "when": "記得對方之前說過的事並主動追問，會讓人覺得你有在聽，是拉近關係最有效的閒聊句型。",
+      "meaning": "上⁠次⁠你提⁠到⁠…⁠…⁠，後⁠來⁠怎⁠麼⁠樣⁠了⁠？",
+      "definition": "to ask how their event went",
+      "when": "記⁠得對⁠方之⁠前說⁠過的事並主⁠動追⁠問⁠，會讓⁠人覺⁠得你⁠有在聽⁠，是拉⁠近關⁠係最有⁠效的閒⁠聊句⁠型⁠。",
       "example": {
         "en": "Last time you mentioned the job interview. How did it go?",
-        "zh": "上次你提到那個面試，結果怎麼樣？"
+        "zh": "上⁠次你提⁠到那⁠個面⁠試⁠，結⁠果⁠怎⁠麼⁠樣⁠？"
       },
-      "exampleRepeatsPattern": true,
-      "rectangularLine": "記得對方之前說過的事並主動追問，會讓人覺得你有在聽，是拉近關係最有效的閒聊句型。",
       "mistake": {
         "wrong": "Last time you said you will go ...",
         "right": "Last time you said you would go ..."
-      }
+      },
+      "inlineTitle": "Last time you mentioned ...",
+      "lockScreen": false
     }
   ]
 }

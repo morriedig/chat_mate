@@ -8,6 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "widget:data": "node scripts/build-widget-data.mjs",
+    "check:daily": "node scripts/check-daily.mjs",
+    "check:build-size": "node scripts/check-build-size.mjs",
     "test": "vitest",
     "test:unit": "vitest run --testPathPattern=unit",
     "test:component": "vitest run --testPathPattern=component",

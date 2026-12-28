@@ -15,6 +15,7 @@ meta:
   icon: "help"
   order: 11
   level: intermediate
+  topics: [clarify]
 
 words:
   # Structure

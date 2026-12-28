@@ -12,6 +12,7 @@ meta:
   icon: "🍽️"
   order: 2
   level: beginner
+  topics: [food]
 
 words:
   # Day 1: Core Nouns (Food & Places)

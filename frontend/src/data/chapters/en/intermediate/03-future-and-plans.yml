@@ -12,6 +12,7 @@ meta:
   icon: "🔮"
   order: 3
   level: intermediate
+  topics: [time-plans]
 
 words:
   # Core Vocabulary (Day 1 - Technology Predictions)

@@ -12,6 +12,7 @@ meta:
   icon: "📖"
   order: 2
   level: intermediate
+  topics: [story]
 
 words:
   # Story Starters

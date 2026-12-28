@@ -12,6 +12,7 @@ meta:
   icon: "🚌"
   order: 7
   level: beginner
+  topics: [transport]
 
 words:
   # Day 1: Core Nouns (City Objects)

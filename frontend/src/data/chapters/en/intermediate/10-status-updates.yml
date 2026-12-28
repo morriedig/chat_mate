@@ -15,6 +15,7 @@ meta:
   icon: "update"
   order: 10
   level: intermediate
+  topics: [status, work-report]
 
 words:
   # Structure

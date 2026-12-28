@@ -54,6 +54,9 @@ const extended = ref(false)
 const rescueRef = ref(null)
 // While the rescue sheet is open, nothing heard is sent; the user answers with the mic afterwards
 let pausedForRescue = false
+// The app went to the background (the page turned hidden): the loop is over until the user taps again. Coming back does not resume it, and a
+// reply that arrives meanwhile is not spoken
+let interrupted = false
 
 // "I'm still thinking": hold the turn open a little longer
 function stillThinking() {
@@ -90,7 +93,7 @@ async function listen() {
   try {
     const text = await listenOnce({ language: props.language, onInterim: s => { heard.value = s } })
     if (stopped) return
-    if (pausedForRescue) {
+    if (interrupted || pausedForRescue) {
       heard.value = ''
       status.value = 'idle'
       return
@@ -105,6 +108,11 @@ async function listen() {
     }
   } catch (e) {
     status.value = 'idle'
+    // The app went to the background (stt.js stopped the listen): not a mic failure, and the half sentence is not an answer
+    if (e.message === 'interrupted') {
+      heard.value = ''
+      return
+    }
     notice.value = e.message === 'not-allowed' ? t('voiceChat.micBlocked') : t('voiceChat.tapToTalk')
   }
 }
@@ -112,12 +120,13 @@ async function listen() {
 // One turn: the friend speaks, then it's the user's turn to answer
 async function friendTurn() {
   await speak(props.lastReply)
-  if (!stopped && !pausedForRescue) await listen()
+  if (!stopped && !pausedForRescue && !interrupted) await listen()
 }
 
 // First tap also unlocks audio playback on iOS
 function start() {
   stopped = false
+  interrupted = false
   friendTurn()
 }
 
@@ -127,6 +136,7 @@ function handleMic() {
   } else if (status.value === 'speaking') {
     stopTTS()
   } else if (status.value !== 'thinking') {
+    interrupted = false
     listen()
   }
 }
@@ -146,6 +156,7 @@ function onRescueClose() {
 }
 
 function replay() {
+  interrupted = false
   stopListening()
   friendTurn()
 }
@@ -157,15 +168,30 @@ function exit() {
   emit('exit')
 }
 
+// To the background: stop talking now and start no turn there
+function onVisibilityChange() {
+  if (document.visibilityState !== 'hidden') return
+  // stt.js stops the listening itself; this only settles the bar's own state
+  interrupted = true
+  stopTTS()
+  // Still waiting for the reply: stay thinking, so the mic stays off until it arrives (then it is not read out)
+  if (status.value !== 'ready' && status.value !== 'thinking') status.value = 'idle'
+  notice.value = ''
+}
+document.addEventListener('visibilitychange', onVisibilityChange)
+
 watch(() => props.lastReply, (reply, previous) => {
-  if (reply && reply !== previous && status.value !== 'ready' && !stopped) friendTurn()
+  if (reply && reply !== previous && status.value !== 'ready' && !stopped && !interrupted) friendTurn()
 })
 
 watch(() => props.isLoading, (loading) => {
   if (loading && status.value !== 'ready') status.value = 'thinking'
+  // The reply came while the app was in the background: it is not read out, the bar waits for a tap
+  if (!loading && interrupted && status.value === 'thinking') status.value = 'idle'
 })
 
 onBeforeUnmount(() => {
+  document.removeEventListener('visibilitychange', onVisibilityChange)
   stopped = true
   stopTTS()
   stopListening()

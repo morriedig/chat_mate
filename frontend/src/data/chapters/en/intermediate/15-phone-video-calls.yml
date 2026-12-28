@@ -15,6 +15,7 @@ meta:
   icon: "video_call"
   order: 15
   level: intermediate
+  topics: [meeting, work-meeting]
 
 words:
   - id: call-flow

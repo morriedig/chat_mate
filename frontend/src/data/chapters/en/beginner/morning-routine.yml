@@ -12,6 +12,7 @@ meta:
   icon: "☀️"
   order: 1
   level: beginner
+  topics: [weather-daily]
 
 words:
   # Day 1: Core Nouns (Things)

@@ -12,6 +12,7 @@ meta:
   icon: "💬"
   order: 6
   level: intermediate
+  topics: [opinion, disagree]
 
 words:
   # Core Opinion Phrases (Day 1)

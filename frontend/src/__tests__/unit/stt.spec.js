@@ -1,4 +1,5 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
+import { setVisibility, resetVisibility } from '../helpers/visibility'
 
 const mocks = vi.hoisted(() => ({ native: false, plugin: {} }))
 vi.mock('@capacitor/core', () => ({ Capacitor: { isNativePlatform: () => mocks.native } }))
@@ -21,10 +22,27 @@ class FakeRecognition {
   }
 }
 
-async function loadStt() {
+// Each load of the module adds its own visibilitychange listener: take the earlier ones off, so a listen an earlier test left running is not stopped by this test's event
+let loadedHandlers = []
+async function importStt() {
+  loadedHandlers.forEach(handler => document.removeEventListener('visibilitychange', handler))
+  loadedHandlers = []
   vi.resetModules()
+  const original = document.addEventListener
+  const spy = vi.spyOn(document, 'addEventListener').mockImplementation(function (type, handler, options) {
+    if (type === 'visibilitychange') loadedHandlers.push(handler)
+    return original.call(this, type, handler, options)
+  })
+  try {
+    return await import('../../utils/stt')
+  } finally {
+    spy.mockRestore()
+  }
+}
+
+async function loadStt() {
   window.webkitSpeechRecognition = FakeRecognition
-  return import('../../utils/stt')
+  return importStt()
 }
 
 describe('stt (web)', () => {
@@ -89,6 +107,36 @@ describe('stt (web)', () => {
     expect(FakeRecognition.last.stopped).toBe(true)
     await result
   })
+
+  it('stops listening when the page goes to the background, and not while it stays visible', async () => {
+    const { listenOnce } = await loadStt()
+    const result = listenOnce({ pauseMs: 2500 })
+    const outcome = result.then(() => 'resolved', error => error)
+    FakeRecognition.last.say('Half a sentence')
+
+    setVisibility('visible')
+    expect(FakeRecognition.last.stopped).toBe(false)
+    setVisibility('hidden')
+    expect(FakeRecognition.last.stopped).toBe(true)
+    // The caller can tell an interrupted listen from a finished one, and still gets the words so far
+    const error = await outcome
+    expect(error.message).toBe('interrupted')
+    expect(error.heard).toBe('Half a sentence')
+  })
+
+  it('does not start listening while the page is in the background', async () => {
+    const { listenOnce } = await loadStt()
+    FakeRecognition.last = null
+    setVisibility('hidden')
+    await expect(listenOnce()).rejects.toThrow('interrupted')
+    expect(FakeRecognition.last).toBe(null)
+
+    setVisibility('visible')
+    const result = listenOnce({ pauseMs: 100 })
+    FakeRecognition.last.say('Back')
+    vi.advanceTimersByTime(200)
+    expect(await result).toBe('Back')
+  })
 })
 
 // Stand-in for the native plugin, like the iOS one: start() is refused while a session is
@@ -139,6 +187,9 @@ function createNativePlugin() {
 
 const settle = () => new Promise(resolve => setTimeout(resolve, 0))
 
+// The page going to the background (the iOS app does not keep the mic open there) and coming back
+afterEach(resetVisibility)
+
 describe('stt (native)', () => {
   let plugin
   beforeEach(() => {
@@ -152,8 +203,7 @@ describe('stt (native)', () => {
   })
 
   async function loadNativeStt() {
-    vi.resetModules()
-    return import('../../utils/stt')
+    return importStt()
   }
 
   it('finishes the running listen before starting a new one', async () => {
@@ -257,4 +307,60 @@ describe('stt (native)', () => {
     expect(await first).toBe('first words')
     await vi.waitFor(() => expect(plugin.start).toHaveBeenCalledTimes(2), { timeout: NATIVE_STOP_TIMEOUT_MS + 1000 })
   }, 10000)
+
+  it('stops the plugin when the page goes to the background and does not start again on return', async () => {
+    const { listenOnce } = await loadNativeStt()
+    const result = listenOnce()
+    await vi.waitFor(() => expect(plugin.start).toHaveBeenCalledTimes(1))
+    plugin.say('half a sentence')
+
+    setVisibility('visible')
+    expect(plugin.stop).not.toHaveBeenCalled()
+    setVisibility('hidden')
+    const error = await result.catch(e => e)
+    expect(error.message).toBe('interrupted')
+    expect(error.heard).toBe('half a sentence')
+    expect(plugin.stop).toHaveBeenCalledTimes(1)
+    expect(plugin.running).toBe(false)
+
+    setVisibility('visible')
+    await settle()
+    expect(plugin.start).toHaveBeenCalledTimes(1)
+  })
+
+  it('does not start the plugin while the page is in the background', async () => {
+    const { listenOnce } = await loadNativeStt()
+    setVisibility('hidden')
+    await expect(listenOnce()).rejects.toThrow('interrupted')
+    expect(plugin.start).not.toHaveBeenCalled()
+    expect(plugin.checkPermissions).not.toHaveBeenCalled()
+  })
+
+  it('an interrupt during the permission check ends the listen as interrupted without starting', async () => {
+    let allow
+    plugin.permissionGate = new Promise(resolve => { allow = resolve })
+    const { listenOnce } = await loadNativeStt()
+    const outcome = listenOnce().then(() => 'resolved', e => e)
+    await vi.waitFor(() => expect(plugin.checkPermissions).toHaveBeenCalled())
+    setVisibility('hidden')
+    allow()
+    expect((await outcome).message).toBe('interrupted')
+    expect(plugin.start).not.toHaveBeenCalled()
+  })
+
+  it('going to the background while the previous listen is closing asks for no permission', async () => {
+    const { listenOnce } = await loadNativeStt()
+    const first = listenOnce()
+    await settle()
+    expect(plugin.checkPermissions).toHaveBeenCalledTimes(1)
+
+    // The second listen waits for the first one's session to close; the app goes to the background meanwhile
+    const second = listenOnce().then(() => 'resolved', e => e)
+    setVisibility('hidden')
+    expect(await first).toBe('')
+    expect((await second).message).toBe('interrupted')
+    expect(plugin.checkPermissions).toHaveBeenCalledTimes(1)
+    expect(plugin.requestPermissions).not.toHaveBeenCalled()
+    expect(plugin.start).toHaveBeenCalledTimes(1)
+  })
 })

@@ -11,12 +11,16 @@ patterns:
     pack: opinion
     pattern: "If you ask me, ..."
     meaning: "要我說的話，……"
+    definition: "to give your own opinion"
     when: "別人問你意見時用來帶出自己的看法，口氣輕鬆，也表示這只是個人觀點。"
     examples:
       - en: "If you ask me, the new café is nice but way overpriced."
         zh: "要我說的話，那間新咖啡廳不錯，但真的太貴了。"
       - en: "If you ask me, we should hire one senior engineer instead of two juniors."
         zh: "要我說的話，我們應該請一個資深工程師，而不是兩個新手。"
+    lockExample:
+      en: "If you ask me, it's too expensive."
+      zh: "要我說的話，太貴了。"
     choice:
       situation: "同事問你：新的開放式座位安排怎麼樣？你想輕鬆地說出自己的看法。"
       options:
@@ -36,12 +40,16 @@ patterns:
     pack: opinion
     pattern: "I'd say ..., because ..."
     meaning: "我會說……，因為……"
+    definition: "to answer and give a reason"
     when: "回答「你覺得哪個比較好」這類問題時，先給答案再補理由，是最常用的「看法＋理由」骨架。"
     examples:
       - en: "I'd say the train is better than driving, because you don't have to worry about parking."
         zh: "我會說搭火車比開車好，因為不用煩惱停車。"
       - en: "I'd say we're about 80% done, because only the payment page is left."
         zh: "我會說我們大概完成八成了，因為只剩付款頁面。"
+    lockExample:
+      en: "I'd say Friday, because I'm free then."
+      zh: "我覺得週五好了，因為我那天有空。"
     choice:
       situation: "朋友問你：台北和台中哪裡比較適合住？你想給答案並說明理由。"
       options:
@@ -61,12 +69,16 @@ patterns:
     pack: opinion
     pattern: "I could be wrong, but ..."
     meaning: "我可能說錯，但……"
+    definition: "to give an opinion carefully"
     when: "不太確定、或怕說得太武斷時，先替自己留餘地再說看法，聽起來謙虛又不失立場。"
     examples:
       - en: "I could be wrong, but I think the museum is closed on Mondays."
         zh: "我可能記錯，但我記得博物館週一休館。"
       - en: "I could be wrong, but I don't think the client has signed the contract yet."
         zh: "我可能說錯，但我不認為客戶已經簽約了。"
+    lockExample:
+      en: "I could be wrong, but it's closed today."
+      zh: "我可能記錯，但今天沒開。"
     choice:
       situation: "開會時大家以為報告週五交，但你印象中是週四，想提醒又不想太武斷。"
       options:
@@ -82,12 +94,16 @@ patterns:
     pack: opinion
     pattern: "To be honest, ..."
     meaning: "老實說，……"
+    definition: "to say what you truly think"
     when: "要說出真實但可能不太中聽的想法時，先用這句提醒對方，接下來是真心話。"
     examples:
       - en: "To be honest, I didn't enjoy the movie as much as everyone said I would."
         zh: "老實說，那部電影我沒有像大家說的那麼喜歡。"
       - en: "To be honest, I'm not confident we can finish the redesign by March."
         zh: "老實說，我沒什麼把握我們能在三月前完成改版。"
+    lockExample:
+      en: "To be honest, I didn't like it."
+      zh: "老實說，我不太喜歡。"
     choice:
       situation: "朋友問你他新剪的髮型好不好看，你覺得普通，想誠實但委婉地說。"
       options:
@@ -107,12 +123,16 @@ patterns:
     pack: opinion
     pattern: "One downside of ... is that ..."
     meaning: "……的一個缺點是……"
+    definition: "to point out a bad side"
     when: "評估一個選項時具體點出缺點，比只說「不好」更有說服力；講好處就換成 One advantage of ... is that ...。"
     examples:
       - en: "One downside of living downtown is that the noise never really stops."
         zh: "住在市中心的一個缺點是噪音從來沒真正停過。"
       - en: "One downside of this tool is that it doesn't work offline."
         zh: "這個工具的一個缺點是不能離線使用。"
+    lockExample:
+      en: "One downside of the job is that the commute is long."
+      zh: "這份工作缺點是通勤很久。"
     choice:
       situation: "團隊在討論要不要改用新的專案管理軟體，你想具體指出一個缺點。"
       options:
@@ -128,12 +148,16 @@ patterns:
     pack: opinion
     pattern: "Based on my experience, ..."
     meaning: "根據我的經驗，……"
+    definition: "to speak from your own life"
     when: "用自己的經歷支持看法，讓意見有根據，又不會像在下定論。"
     examples:
       - en: "Based on my experience, booking flights on a Tuesday is usually cheaper."
         zh: "根據我的經驗，週二訂機票通常比較便宜。"
       - en: "Based on my experience, clients reply faster when an email ends with a clear question."
         zh: "根據我的經驗，信的結尾有明確的問題時，客戶回得比較快。"
+    lockExample:
+      en: "Based on my experience, it takes a week."
+      zh: "根據我的經驗，要花一週。"
     choice:
       situation: "新同事問你：跟這個客戶開會要準備什麼？你想用自己的經驗回答。"
       options:
@@ -156,12 +180,16 @@ patterns:
     pack: disagree
     pattern: "I see what you're saying, but ..."
     meaning: "我懂你的意思，但是……"
+    definition: "to disagree politely"
     when: "想不同意時先承認對方的觀點，語氣比直接說 No 柔和很多。"
     examples:
       - en: "I see what you're saying, but I think the cheaper hotel is too far from everything."
         zh: "我懂你的意思，但我覺得便宜的那間飯店離什麼都太遠了。"
       - en: "I see what you're saying, but moving the launch would affect three other teams."
         zh: "我懂你的意思，但延後上線會影響另外三個團隊。"
+    lockExample:
+      en: "I see what you're saying, but it's too far."
+      zh: "我懂你的意思，但太遠了。"
     choice:
       situation: "主管提議把會議改到週五晚上，你不太同意，想委婉地說。"
       options:
@@ -181,6 +209,7 @@ patterns:
     pack: disagree
     pattern: "I understand where you're coming from, but ..."
     meaning: "我理解你為什麼這樣想，但……"
+    definition: "see why, disagree"
     when: "對方的想法有他的道理時，先表示你懂他的出發點，再說不同的意見；比 I see what you're saying 更強調同理。"
     examples:
       - en: "I understand where you're coming from, but I'd rather not lend money to friends."
@@ -206,12 +235,16 @@ patterns:
     pack: disagree
     pattern: "I'm not sure that's the best option."
     meaning: "我不確定那是最好的選擇。"
+    definition: "to say no gently"
     when: "想否決一個提議，又不想說 No 或 That's a bad idea 時，用「不確定」把否定變軟。"
     examples:
       - en: "I'm not sure that's the best option, since the restaurant is usually packed on Fridays."
         zh: "我不確定那是最好的選擇，因為那間餐廳週五通常爆滿。"
       - en: "I'm not sure that's the best option for a small team like ours."
         zh: "我不確定對我們這種小團隊來說，那是最好的選擇。"
+    lockExample:
+      en: "I'm not sure that's the best option here."
+      zh: "我不確定那是最好的選擇。"
     choice:
       situation: "同事建議所有文件都改回紙本簽核，你覺得不太好，想委婉表達。"
       options:
@@ -231,12 +264,16 @@ patterns:
     pack: disagree
     pattern: "I'm afraid I don't quite agree."
     meaning: "恐怕我不太同意。"
+    definition: "a very polite way to disagree"
     when: "正式場合需要明確表達反對時使用；I'm afraid 帶有遺憾的口氣，quite 讓語氣稍微緩和。"
     examples:
       - en: "I'm afraid I don't quite agree. I think the book was better than the movie."
         zh: "恐怕我不太同意，我覺得書比電影好看。"
       - en: "I'm afraid I don't quite agree with the new pricing. It may push away our regular customers."
         zh: "恐怕我不太同意新的定價，這可能會讓老客戶流失。"
+    lockExample:
+      en: "I'm afraid I don't quite agree with that."
+      zh: "恐怕我不太同意那一點。"
     choice:
       situation: "客戶會議上，對方主張把交期縮短一半，你必須明確但有禮貌地反對。"
       options:
@@ -252,12 +289,16 @@ patterns:
     pack: disagree
     pattern: "My main concern is ..."
     meaning: "我主要的顧慮是……"
+    definition: "to say your biggest worry"
     when: "不直接反對，而是說出具體的擔心，讓對方針對問題回應，討論會比較有建設性。"
     examples:
       - en: "My main concern is the price. Everything else about the apartment is great."
         zh: "我主要的顧慮是價錢，公寓其他部分都很好。"
       - en: "My main concern is that we don't have enough people to support the launch."
         zh: "我主要的顧慮是我們沒有足夠的人力支援上線。"
+    lockExample:
+      en: "My main concern is the price."
+      zh: "我主要的顧慮是價錢。"
     choice:
       situation: "主管想下週就讓新系統上線，你擔心使用者還沒受過訓練。"
       options:
@@ -277,12 +318,16 @@ patterns:
     pack: disagree
     pattern: "I have some reservations about ..."
     meaning: "我對……有些保留。"
+    definition: "to say you are not fully sure"
     when: "比 concern 更正式，常用在會議或書面，表示「還沒被說服」，不等於完全反對。"
     examples:
       - en: "I have some reservations about moving in with a roommate I've never met."
         zh: "要跟一個從沒見過的室友同住，我有些保留。"
       - en: "I have some reservations about outsourcing customer support."
         zh: "我對把客服外包有些保留。"
+    lockExample:
+      en: "I have some reservations about the plan."
+      zh: "我對這個計畫有些保留。"
     choice:
       situation: "會議上討論要不要跟一家新的供應商合作，你還沒被說服，想正式地表達。"
       options:
@@ -302,12 +347,16 @@ patterns:
     pack: disagree
     pattern: "I'm not saying ...; what I'm saying is ..."
     meaning: "我不是說……，我是說……"
+    definition: "to say what you really mean"
     when: "對方誤會你的意思、以為你在反對或批評時，用來澄清真正的重點。"
     examples:
       - en: "I'm not saying we shouldn't travel; what I'm saying is we should go in the off-season."
         zh: "我不是說我們不該去旅行，我是說我們應該淡季去。"
       - en: "I'm not saying the design is bad; what I'm saying is it needs one more round of user testing."
         zh: "我不是說設計不好，我是說它還需要再一輪使用者測試。"
+    lockExample:
+      en: "I'm not saying no; what I'm saying is, let's wait."
+      zh: "不是不要，是再等等。"
     choice:
       situation: "你說報告的數字可能有誤，同事以為你在怪他。你想澄清你的重點。"
       options:
@@ -326,12 +375,16 @@ patterns:
     pack: suggest
     pattern: "What if we ...?"
     meaning: "如果我們……呢？"
+    definition: "to suggest a new idea"
     when: "提出建議或替代方案時，用問句邀對方一起想，比 We have to ... 柔和很多。"
     examples:
       - en: "What if we left a bit earlier to avoid the traffic?"
         zh: "我們早一點出發避開車潮如何？"
       - en: "What if we split the project into two smaller releases?"
         zh: "如果我們把專案拆成兩次比較小的上線呢？"
+    lockExample:
+      en: "What if we left a bit earlier?"
+      zh: "我們早一點出發如何？"
     choice:
       situation: "團隊一直趕不上進度，你想提議每天早上開個十分鐘的站立會議。"
       options:
@@ -351,12 +404,16 @@ patterns:
     pack: suggest
     pattern: "How about + V-ing ...?"
     meaning: "……怎麼樣？"
+    definition: "to suggest doing something"
     when: "輕鬆地提出建議，生活和工作都常用；後面接動名詞（V-ing）或名詞。"
     examples:
       - en: "How about grabbing dinner after the movie?"
         zh: "看完電影一起吃個晚餐怎麼樣？"
       - en: "How about sending the client a short demo video first?"
         zh: "先寄一支簡短的展示影片給客戶怎麼樣？"
+    lockExample:
+      en: "How about grabbing dinner later?"
+      zh: "等一下一起吃晚餐怎麼樣？"
     choice:
       situation: "朋友說週末不知道要做什麼，你想提議去爬山。"
       options:
@@ -376,12 +433,16 @@ patterns:
     pack: suggest
     pattern: "One option would be to ..."
     meaning: "其中一個做法是……"
+    definition: "to suggest one choice"
     when: "提出幾個可能方案中的一個，語氣中立、不強迫，適合正式討論。"
     examples:
       - en: "One option would be to take the night bus and save on a hotel."
         zh: "其中一個做法是搭夜車，省下一晚住宿。"
       - en: "One option would be to hire a freelancer for the busy season."
         zh: "其中一個做法是旺季時找接案的人幫忙。"
+    lockExample:
+      en: "One option would be to take the bus."
+      zh: "其中一個做法是搭公車。"
     choice:
       situation: "會議上大家在想怎麼處理客服信件爆量，你想提出一個可能的方案。"
       options:
@@ -397,12 +458,16 @@ patterns:
     pack: suggest
     pattern: "Here's what I've been thinking: ..."
     meaning: "我一直在想的是……"
+    definition: "to share an idea you've had"
     when: "要提出一個想了一陣子的點子時，先預告，讓大家注意聽；開會或家庭討論都適用。"
     examples:
       - en: "Here's what I've been thinking: we could rent a bigger place together and share the costs."
         zh: "我一直在想：我們可以一起租大一點的地方，分攤費用。"
       - en: "Here's what I've been thinking: we could move the weekly report to a shared dashboard."
         zh: "我一直在想的是，我們可以把週報改成共用的儀表板。"
+    lockExample:
+      en: "Here's what I've been thinking: let's rent a car."
+      zh: "我一直在想：我們租車吧。"
     choice:
       situation: "會議快結束時，你想提出一個醞釀很久的流程改善點子。"
       options:
@@ -421,12 +486,16 @@ patterns:
     pack: agree
     pattern: "That's a fair point."
     meaning: "你說得有道理。"
+    definition: "to say their idea makes sense"
     when: "承認對方說得對，即使不完全同意也可以用；後面常接 and 補充，或接 but 再提自己的看法。"
     examples:
       - en: "That's a fair point. A smaller apartment would be easier to clean."
         zh: "你說得有道理，小一點的公寓比較好打掃。"
       - en: "That's a fair point, but we still need the client's approval first."
         zh: "你說得有道理，但我們還是要先拿到客戶的同意。"
+    lockExample:
+      en: "That's a fair point. Let's wait."
+      zh: "你說得有道理，我們等等吧。"
     choice:
       situation: "同事指出你的報價沒算到運費，你覺得他說得對。"
       options:
@@ -442,12 +511,16 @@ patterns:
     pack: agree
     pattern: "That could work, as long as ..."
     meaning: "那應該可行，只要……"
+    definition: "to say yes with one condition"
     when: "同意一個提議時順便加上條件，表示你有認真考慮，而不是隨便附和。"
     examples:
       - en: "That could work, as long as we book the tickets this week."
         zh: "那應該可行，只要我們這週把票訂好。"
       - en: "That could work, as long as legal reviews the contract first."
         zh: "那應該行得通，只要法務先看過合約。"
+    lockExample:
+      en: "That could work, as long as it's cheap."
+      zh: "那應該可行，只要不貴。"
     choice:
       situation: "主管提議你下個月開始每週遠端工作兩天，你同意，但希望網路費能報帳。"
       options:
@@ -467,6 +540,7 @@ patterns:
     pack: agree
     pattern: "I liked ...'s point about ..., because ..."
     meaning: "我很認同某某提到的……，因為……"
+    definition: "to agree with an idea, say why"
     when: "開會時接別人的話：先點名肯定對方的觀點再延伸，讓討論連貫，也讓同事覺得被聽見。"
     examples:
       - en: "I liked Amy's point about eating out less, because we'd also eat healthier."
@@ -495,12 +569,16 @@ patterns:
     pack: clarify
     pattern: "What I mean is ..."
     meaning: "我的意思是……"
+    definition: "to explain your point again"
     when: "發現對方沒聽懂、或自己說得不夠清楚時，用來重新說明重點。"
     examples:
       - en: "What I mean is, I'm happy to cook, but I need someone else to do the dishes."
         zh: "我的意思是，我很樂意煮飯，但需要別人來洗碗。"
       - en: "What I mean is, the feature works, but it's too slow for daily use."
         zh: "我的意思是，功能可以用，但太慢了，沒辦法每天用。"
+    lockExample:
+      en: "What I mean is, it's too slow."
+      zh: "我的意思是，它太慢了。"
     choice:
       situation: "你說「這個方案有點問題」，同事以為你要整個推翻。你想說清楚只是要改一小部分。"
       options:
@@ -520,12 +598,16 @@ patterns:
     pack: clarify
     pattern: "In other words, ..."
     meaning: "換句話說，……"
+    definition: "to say it again more simply"
     when: "把剛剛說的內容換個更簡單或更直接的方式講，常用來下結論或幫對方抓重點。"
     examples:
       - en: "The store opens at ten and the drive takes an hour. In other words, we can sleep in."
         zh: "店十點才開，開車一小時。換句話說，我們可以睡晚一點。"
       - en: "Sales went up, but costs went up even more. In other words, we lost money this quarter."
         zh: "業績有成長，但成本漲得更多。換句話說，我們這一季虧錢了。"
+    lockExample:
+      en: "In other words, we can sleep in."
+      zh: "換句話說，我們可以睡晚一點。"
     choice:
       situation: "你剛解釋了一長串新的請假規定，想用一句話幫大家總結。"
       options:
@@ -541,12 +623,16 @@ patterns:
     pack: clarify
     pattern: "Let me put it this way: ..."
     meaning: "我換個方式說：……"
+    definition: "to say it in a different way"
     when: "直接解釋說不清楚時，改用比喻、例子或更直白的說法；也常用來委婉帶出真話。"
     examples:
       - en: "Let me put it this way: if the hotel room were any smaller, we'd be sleeping in the hallway."
         zh: "我換個方式說：那間飯店房間要是再小一點，我們就要睡走廊了。"
       - en: "Let me put it this way: if this bug reaches users, we'll get a lot of angry emails."
         zh: "我換個方式說：要是這個 bug 被使用者遇到，我們會收到一堆生氣的信。"
+    lockExample:
+      en: "Let me put it this way: it's tiny."
+      zh: "我換個方式說：它超小的。"
     choice:
       situation: "你解釋為什麼要先備份資料，主管似乎覺得不重要。你想換個更直白的說法。"
       options:
@@ -562,12 +648,16 @@ patterns:
     pack: clarify
     pattern: "So what you're saying is ..., right?"
     meaning: "所以你的意思是……，對嗎？"
+    definition: "to check what someone meant"
     when: "用自己的話重述對方的意思來確認理解，避免誤會，開會時特別好用。"
     examples:
       - en: "So what you're saying is the party is at your place, not the restaurant, right?"
         zh: "所以你的意思是派對在你家，不是在餐廳，對嗎？"
       - en: "So what you're saying is we need the final files by Wednesday, right?"
         zh: "所以你的意思是我們週三前要交最終檔案，對嗎？"
+    lockExample:
+      en: "So what you're saying is no, right?"
+      zh: "所以你的意思是不行，對嗎？"
     choice:
       situation: "客戶講了很久，你理解的重點是他想延後兩週付款，你想確認。"
       options:
@@ -586,12 +676,16 @@ patterns:
     pack: meeting
     pattern: "Sorry to interrupt, but ..."
     meaning: "不好意思打斷一下，……"
+    definition: "to politely break into a talk"
     when: "別人正在說話，但你有急事或重要資訊必須插進來時使用：先道歉，再說重點。"
     examples:
       - en: "Sorry to interrupt, but your phone has been ringing for a while."
         zh: "不好意思打斷一下，你的手機響一陣子了。"
       - en: "Sorry to interrupt, but the client just joined the call."
         zh: "不好意思打斷一下，客戶剛剛加入通話了。"
+    lockExample:
+      en: "Sorry to interrupt, but the client is here."
+      zh: "不好意思打斷一下，客戶到了。"
     choice:
       situation: "同事正在報告，你發現他投影的是舊版數字，必須馬上提醒。"
       options:
@@ -607,12 +701,16 @@ patterns:
     pack: meeting
     pattern: "Can I jump in here?"
     meaning: "我可以插個話嗎？"
+    definition: "to ask to join a conversation"
     when: "討論熱烈時想加入發言，用這句徵求同意；比直接插話有禮貌，又比 Sorry to interrupt 輕鬆。"
     examples:
       - en: "Can I jump in here? I actually went to that beach last summer."
         zh: "我可以插個話嗎？我去年夏天剛好去過那個海灘。"
       - en: "Can I jump in here? We tried a similar campaign last year, and the results were mixed."
         zh: "我可以插個話嗎？我們去年試過類似的活動，結果好壞參半。"
+    lockExample:
+      en: "Can I jump in here for a second?"
+      zh: "我可以插個話嗎？"
     choice:
       situation: "大家在討論要不要換廠商，你剛好跟其中一家合作過，想加入討論。"
       options:
@@ -632,6 +730,7 @@ patterns:
     pack: meeting
     pattern: "So far we've ... The next step is ..."
     meaning: "目前我們已經……，下一步是……"
+    definition: "to give a progress report"
     when: "報告進度時先說已完成的、再說接下來要做的，聽的人很快就能掌握狀況；有落後的話，開頭先講結論（We're on track / We're a week behind because ...）。"
     examples:
       - en: "So far we've booked the flights and the hotel. The next step is planning what to do each day."
@@ -660,12 +759,16 @@ patterns:
     pack: smalltalk
     pattern: "What have you been up to lately?"
     meaning: "你最近在忙什麼？"
+    definition: "to ask what's new"
     when: "跟一陣子沒見的朋友或同事開啟閒聊；開放式問題讓對方好接話，比 How are you? 更容易聊下去。"
     examples:
       - en: "Hey, it's been ages! What have you been up to lately?"
         zh: "嘿，好久不見！你最近在忙什麼？"
       - en: "What have you been up to since you moved to the marketing team?"
         zh: "你調到行銷部之後都在忙些什麼？"
+    lockExample:
+      en: "Hi! What have you been up to lately?"
+      zh: "嗨！你最近在忙什麼？"
     choice:
       situation: "在電梯遇到很久沒聊的前同事，你想自然地開啟話題。"
       options:
@@ -681,6 +784,7 @@ patterns:
     pack: smalltalk
     pattern: "What got you into ...?"
     meaning: "你是怎麼開始接觸……的？"
+    definition: "to ask what made someone start"
     when: "對方提到興趣或工作時，用這句追問來龍去脈，讓對方多說一點，閒聊就會自然延伸。"
     examples:
       - en: "What got you into rock climbing?"
@@ -702,6 +806,7 @@ patterns:
     pack: smalltalk
     pattern: "Last time you mentioned ... How did it go?"
     meaning: "上次你提到……，後來怎麼樣了？"
+    definition: "to ask how their event went"
     when: "記得對方之前說過的事並主動追問，會讓人覺得你有在聽，是拉近關係最有效的閒聊句型。"
     examples:
       - en: "Last time you mentioned your sister's wedding. How did it go?"

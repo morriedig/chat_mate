@@ -3,8 +3,10 @@ words:
   - id: borrow
     word: "borrow"
     pos: "v."
+    topics: [general]
     phonetic: "/ˈbɑːroʊ/"
     meaning: "（向別人）借入"
+    definition: "to take something and give it back later"
     example:
       en: "Can I borrow your umbrella?"
       zh: "我可以借你的傘嗎？"
@@ -14,8 +16,10 @@ words:
   - id: lend
     word: "lend"
     pos: "v."
+    topics: [money-tech]
     phonetic: "/lɛnd/"
     meaning: "借出（給別人）"
+    definition: "to let someone use something for a while"
     example:
       en: "Could you lend me 100 dollars?"
       zh: "你可以借我一百元嗎？"
@@ -25,8 +29,10 @@ words:
   - id: bring
     word: "bring"
     pos: "v."
+    topics: [general]
     phonetic: "/brɪŋ/"
     meaning: "帶來（往說話者這邊）"
+    definition: "to carry something to this place"
     example:
       en: "Please bring your laptop to the meeting."
       zh: "開會請帶你的筆電來。"
@@ -36,8 +42,10 @@ words:
   - id: take
     word: "take"
     pos: "v."
+    topics: [weather-daily]
     phonetic: "/teɪk/"
     meaning: "帶走；拿去（往別處）；搭乘"
+    definition: "to carry something to another place"
     example:
       en: "Don't forget to take a jacket."
       zh: "別忘了帶件外套。"
@@ -47,8 +55,10 @@ words:
   - id: tired
     word: "tired"
     pos: "adj."
+    topics: [health, weather-daily]
     phonetic: "/ˈtaɪərd/"
     meaning: "（人）累的"
+    definition: "needing rest or sleep"
     example:
       en: "I'm so tired after work today."
       zh: "我今天下班後好累。"
@@ -58,8 +68,10 @@ words:
   - id: tiring
     word: "tiring"
     pos: "adj."
+    topics: [health]
     phonetic: "/ˈtaɪərɪŋ/"
     meaning: "令人疲累的"
+    definition: "making you want to rest"
     example:
       en: "Moving to a new apartment is really tiring."
       zh: "搬新家真的很累人。"
@@ -69,8 +81,10 @@ words:
   - id: bored
     word: "bored"
     pos: "adj."
+    topics: [leisure]
     phonetic: "/bɔːrd/"
     meaning: "（人）感到無聊的"
+    definition: "feeling that nothing is interesting"
     example:
       en: "I was bored, so I called my friend."
       zh: "我很無聊，所以打給朋友。"
@@ -80,8 +94,10 @@ words:
   - id: boring
     word: "boring"
     pos: "adj."
+    topics: [leisure]
     phonetic: "/ˈbɔːrɪŋ/"
     meaning: "令人無聊的、無趣的"
+    definition: "not interesting at all"
     example:
       en: "The movie was long and boring."
       zh: "那部電影又長又無聊。"
@@ -90,8 +106,10 @@ words:
   - id: fun
     word: "fun"
     pos: "adj."
+    topics: [leisure, travel]
     phonetic: "/fʌn/"
     meaning: "好玩的、有趣的（令人開心）"
+    definition: "giving you a good time"
     example:
       en: "The beach trip was so much fun."
       zh: "這趟海邊之旅超好玩。"
@@ -101,8 +119,10 @@ words:
   - id: funny
     word: "funny"
     pos: "adj."
+    topics: [people]
     phonetic: "/ˈfʌni/"
     meaning: "好笑的；奇怪的"
+    definition: "making you laugh, or a bit strange"
     example:
       en: "My brother tells really funny stories."
       zh: "我哥哥講的故事真的很好笑。"
@@ -111,8 +131,10 @@ words:
   - id: see
     word: "see"
     pos: "v."
+    topics: [people]
     phonetic: "/siː/"
     meaning: "看見；見面"
+    definition: "to notice with your eyes, or meet"
     example:
       en: "I saw my teacher at the night market."
       zh: "我在夜市看到我的老師。"
@@ -122,8 +144,10 @@ words:
   - id: look
     word: "look"
     pos: "v."
+    topics: [general]
     phonetic: "/lʊk/"
     meaning: "（刻意）看；看起來"
+    definition: "to turn your eyes toward something"
     example:
       en: "Look at this photo of my cat."
       zh: "你看這張我家貓的照片。"
@@ -133,8 +157,10 @@ words:
   - id: watch
     word: "watch"
     pos: "v."
+    topics: [leisure]
     phonetic: "/wɑːtʃ/"
     meaning: "觀看（一段時間、會動的東西）"
+    definition: "to look at something for a while"
     example:
       en: "We watched a baseball game last night."
       zh: "我們昨晚看了一場棒球賽。"
@@ -143,8 +169,10 @@ words:
   - id: say
     word: "say"
     pos: "v."
+    topics: [general]
     phonetic: "/seɪ/"
     meaning: "說（說出某些話）"
+    definition: "to speak words out loud"
     example:
       en: "She said she was busy today."
       zh: "她說她今天很忙。"
@@ -154,8 +182,10 @@ words:
   - id: tell
     word: "tell"
     pos: "v."
+    topics: [general]
     phonetic: "/tɛl/"
     meaning: "告訴（某人）"
+    definition: "to give information to someone"
     example:
       en: "Can you tell me the way to the station?"
       zh: "你可以告訴我去車站怎麼走嗎？"
@@ -165,8 +195,10 @@ words:
   - id: speak
     word: "speak"
     pos: "v."
+    topics: [general]
     phonetic: "/spiːk/"
     meaning: "說（某種語言）；發言"
+    definition: "to use a language or talk to people"
     example:
       en: "I speak a little Japanese."
       zh: "我會說一點日文。"
@@ -176,8 +208,10 @@ words:
   - id: talk
     word: "talk"
     pos: "v."
+    topics: [people]
     phonetic: "/tɔːk/"
     meaning: "聊天、談話"
+    definition: "to speak with someone"
     example:
       en: "We talked for hours at the cafe."
       zh: "我們在咖啡店聊了好幾個小時。"
@@ -187,8 +221,10 @@ words:
   - id: wear
     word: "wear"
     pos: "v."
+    topics: [shopping]
     phonetic: "/wɛr/"
     meaning: "穿著、戴著（狀態）"
+    definition: "to have clothes or glasses on"
     example:
       en: "She always wears glasses at work."
       zh: "她上班時總是戴眼鏡。"
@@ -198,8 +234,10 @@ words:
   - id: put-on
     word: "put on"
     pos: "phr."
+    topics: [weather-daily]
     phonetic: "/pʊt ˈɑːn/"
     meaning: "穿上、戴上（動作）"
+    definition: "to start wearing something"
     example:
       en: "Put on your coat. It's cold outside."
       zh: "穿上外套，外面很冷。"
@@ -208,8 +246,10 @@ words:
   - id: ago
     word: "ago"
     pos: "adv."
+    topics: [general]
     phonetic: "/əˈɡoʊ/"
     meaning: "（從現在算起）……以前"
+    definition: "in the past, counting from now"
     example:
       en: "I moved to Taipei three years ago."
       zh: "我三年前搬到台北。"
@@ -219,8 +259,10 @@ words:
   - id: before
     word: "before"
     pos: "adv."
+    topics: [general]
     phonetic: "/bɪˈfɔːr/"
     meaning: "以前、之前"
+    definition: "at an earlier time"
     example:
       en: "Have we met before?"
       zh: "我們以前見過嗎？"
@@ -230,8 +272,10 @@ words:
   - id: already
     word: "already"
     pos: "adv."
+    topics: [general]
     phonetic: "/ɔːlˈrɛdi/"
     meaning: "已經"
+    definition: "before now, or sooner than expected"
     example:
       en: "I've already eaten, thanks."
       zh: "我已經吃過了，謝謝。"
@@ -241,8 +285,10 @@ words:
   - id: yet
     word: "yet"
     pos: "adv."
+    topics: [general]
     phonetic: "/jɛt/"
     meaning: "（否定句）還沒；（問句）已經……了嗎"
+    definition: "until now, in questions or with 'not'"
     example:
       en: "I haven't finished my homework yet."
       zh: "我還沒寫完作業。"
@@ -252,8 +298,10 @@ words:
   - id: a-few
     word: "a few"
     pos: "phr."
+    topics: [general]
     phonetic: "/ə ˈfjuː/"
     meaning: "幾個、一些（可數）"
+    definition: "a small number of"
     example:
       en: "I have a few questions about the plan."
       zh: "我對這個計畫有幾個問題。"
@@ -263,8 +311,10 @@ words:
   - id: a-little
     word: "a little"
     pos: "phr."
+    topics: [general]
     phonetic: "/ə ˈlɪtəl/"
     meaning: "一點點（不可數）；有點"
+    definition: "a small amount of"
     example:
       en: "Can I have a little more rice?"
       zh: "我可以再多一點飯嗎？"
@@ -273,8 +323,10 @@ words:
   - id: hear
     word: "hear"
     pos: "v."
+    topics: [general]
     phonetic: "/hɪr/"
     meaning: "聽到"
+    definition: "to notice sounds with your ears"
     example:
       en: "Did you hear the news?"
       zh: "你聽說那個消息了嗎？"
@@ -284,8 +336,10 @@ words:
   - id: listen
     word: "listen"
     pos: "v."
+    topics: [leisure]
     phonetic: "/ˈlɪsən/"
     meaning: "（專心）聽"
+    definition: "to pay attention to a sound"
     example:
       en: "I listen to podcasts on the bus."
       zh: "我在公車上聽 podcast。"
@@ -295,8 +349,10 @@ words:
   - id: excited
     word: "excited"
     pos: "adj."
+    topics: [leisure, travel]
     phonetic: "/ɪkˈsaɪtɪd/"
     meaning: "（人）興奮的、期待的"
+    definition: "happy and looking forward to something"
     example:
       en: "I'm excited about my trip next week."
       zh: "我很期待下週的旅行。"
@@ -306,8 +362,10 @@ words:
   - id: interested
     word: "interested"
     pos: "adj."
+    topics: [leisure]
     phonetic: "/ˈɪntrəstɪd/"
     meaning: "（人）感興趣的"
+    definition: "wanting to know more about something"
     example:
       en: "I'm interested in cooking."
       zh: "我對做菜有興趣。"
@@ -317,8 +375,10 @@ words:
   - id: expensive
     word: "expensive"
     pos: "adj."
+    topics: [shopping, money-tech]
     phonetic: "/ɪkˈspɛnsɪv/"
     meaning: "昂貴的"
+    definition: "costing a lot of money"
     example:
       en: "Rent in Taipei is really expensive."
       zh: "台北的房租真的很貴。"
@@ -328,8 +388,10 @@ words:
   - id: cheap
     word: "cheap"
     pos: "adj."
+    topics: [shopping, food]
     phonetic: "/tʃiːp/"
     meaning: "便宜的；（形容東西）廉價的"
+    definition: "costing little money"
     example:
       en: "This lunch box is cheap and tasty."
       zh: "這個便當便宜又好吃。"
@@ -338,8 +400,10 @@ words:
   - id: busy
     word: "busy"
     pos: "adj."
+    topics: [time-plans, work-report]
     phonetic: "/ˈbɪzi/"
     meaning: "忙碌的"
+    definition: "having a lot to do"
     example:
       en: "I'm busy with a report today."
       zh: "我今天忙著寫報告。"
@@ -349,8 +413,10 @@ words:
   - id: free
     word: "free"
     pos: "adj."
+    topics: [time-plans]
     phonetic: "/friː/"
     meaning: "有空的；免費的"
+    definition: "having nothing planned; costing nothing"
     example:
       en: "Are you free on Saturday afternoon?"
       zh: "你星期六下午有空嗎？"
@@ -360,8 +426,10 @@ words:
   - id: spend
     word: "spend"
     pos: "v."
+    topics: [money-tech, shopping]
     phonetic: "/spɛnd/"
     meaning: "花（錢、時間）"
+    definition: "to use money or time on something"
     example:
       en: "I spend too much money on snacks."
       zh: "我花太多錢在零食上。"
@@ -371,8 +439,10 @@ words:
   - id: cost
     word: "cost"
     pos: "v."
+    topics: [shopping]
     phonetic: "/kɔːst/"
     meaning: "（東西）花費、價值多少錢"
+    definition: "to have a certain price"
     example:
       en: "How much does this shirt cost?"
       zh: "這件襯衫多少錢？"
@@ -381,8 +451,10 @@ words:
   - id: forget
     word: "forget"
     pos: "v."
+    topics: [weather-daily]
     phonetic: "/fərˈɡɛt/"
     meaning: "忘記"
+    definition: "to not remember something"
     example:
       en: "I forgot my keys at home again."
       zh: "我又把鑰匙忘在家裡了。"
@@ -392,8 +464,10 @@ words:
   - id: remember
     word: "remember"
     pos: "v."
+    topics: [health]
     phonetic: "/rɪˈmɛmbər/"
     meaning: "記得"
+    definition: "to keep in mind; to not forget"
     example:
       en: "Remember to drink more water."
       zh: "記得多喝水。"
@@ -402,8 +476,10 @@ words:
   - id: lose
     word: "lose"
     pos: "v."
+    topics: [general]
     phonetic: "/luːz/"
     meaning: "遺失；輸掉"
+    definition: "to no longer have something"
     example:
       en: "I lost my phone on the train."
       zh: "我的手機在火車上掉了。"
@@ -413,8 +489,10 @@ words:
   - id: miss
     word: "miss"
     pos: "v."
+    topics: [transport]
     phonetic: "/mɪs/"
     meaning: "想念；錯過"
+    definition: "to be too late for something"
     example:
       en: "Hurry up, or we'll miss the bus."
       zh: "快點，不然我們會錯過公車。"
@@ -423,8 +501,10 @@ words:
   - id: arrive
     word: "arrive"
     pos: "v."
+    topics: [travel, transport]
     phonetic: "/əˈraɪv/"
     meaning: "抵達"
+    definition: "to get to a place"
     example:
       en: "We arrived at the hotel around nine."
       zh: "我們大約九點到飯店。"
@@ -434,8 +514,10 @@ words:
   - id: join
     word: "join"
     pos: "v."
+    topics: [people]
     phonetic: "/dʒɔɪn/"
     meaning: "加入；跟（某人）一起"
+    definition: "to be with others in an activity"
     example:
       en: "Do you want to join us for dinner?"
       zh: "你要跟我們一起吃晚餐嗎？"
@@ -444,8 +526,10 @@ words:
   - id: wait
     word: "wait"
     pos: "v."
+    topics: [time-plans]
     phonetic: "/weɪt/"
     meaning: "等待"
+    definition: "to stay until something happens"
     example:
       en: "Can you wait for me at the door?"
       zh: "你可以在門口等我嗎？"
@@ -455,8 +539,10 @@ words:
   - id: invite
     word: "invite"
     pos: "v."
+    topics: [people]
     phonetic: "/ɪnˈvaɪt/"
     meaning: "邀請"
+    definition: "to ask someone to come to an event"
     example:
       en: "She invited me to her wedding."
       zh: "她邀請我參加她的婚禮。"
@@ -465,8 +551,10 @@ words:
   - id: enjoy
     word: "enjoy"
     pos: "v."
+    topics: [leisure]
     phonetic: "/ɪnˈdʒɔɪ/"
     meaning: "享受、喜歡（做某事）"
+    definition: "to like doing something"
     example:
       en: "I really enjoy walking by the river."
       zh: "我很喜歡在河邊散步。"
@@ -476,8 +564,10 @@ words:
   - id: decide
     word: "decide"
     pos: "v."
+    topics: [time-plans]
     phonetic: "/dɪˈsaɪd/"
     meaning: "決定"
+    definition: "to choose what to do"
     example:
       en: "We decided to eat at home tonight."
       zh: "我們決定今晚在家吃。"
@@ -486,8 +576,10 @@ words:
   - id: maybe
     word: "maybe"
     pos: "adv."
+    topics: [general]
     phonetic: "/ˈmeɪbi/"
     meaning: "也許、可能"
+    definition: "possibly, but not for sure"
     example:
       en: "Maybe we can go hiking next week."
       zh: "也許我們下週可以去爬山。"
@@ -497,8 +589,10 @@ words:
   - id: still
     word: "still"
     pos: "adv."
+    topics: [general]
     phonetic: "/stɪl/"
     meaning: "還、仍然"
+    definition: "continuing until now"
     example:
       en: "Are you still at the office?"
       zh: "你還在辦公室嗎？"
@@ -507,8 +601,10 @@ words:
   - id: almost
     word: "almost"
     pos: "adv."
+    topics: [general]
     phonetic: "/ˈɔːlmoʊst/"
     meaning: "幾乎、差不多"
+    definition: "very nearly, but not quite"
     example:
       en: "Dinner is almost ready."
       zh: "晚餐快好了。"
@@ -518,8 +614,10 @@ words:
   - id: during
     word: "during"
     pos: "prep."
+    topics: [general]
     phonetic: "/ˈdʊrɪŋ/"
     meaning: "在……期間"
+    definition: "while something is happening"
     example:
       en: "I fell asleep during the movie."
       zh: "我看電影時睡著了。"
@@ -529,8 +627,10 @@ words:
   - id: until
     word: "until"
     pos: "prep."
+    topics: [time-plans]
     phonetic: "/ənˈtɪl/"
     meaning: "直到……為止"
+    definition: "up to a certain time"
     example:
       en: "The store is open until ten."
       zh: "這家店開到十點。"
@@ -539,8 +639,10 @@ words:
   - id: weekend
     word: "weekend"
     pos: "n."
+    topics: [time-plans, leisure]
     phonetic: "/ˈwiːkɛnd/"
     meaning: "週末"
+    definition: "the two days at the end of the week"
     example:
       en: "What did you do last weekend?"
       zh: "你上週末做了什麼？"
@@ -549,8 +651,10 @@ words:
   - id: homework
     word: "homework"
     pos: "n."
+    topics: [weather-daily]
     phonetic: "/ˈhoʊmwɜːrk/"
     meaning: "回家作業"
+    definition: "school work you do at home"
     example:
       en: "I have a lot of homework tonight."
       zh: "我今晚有很多作業。"
@@ -560,8 +664,10 @@ words:
   - id: advice
     word: "advice"
     pos: "n."
+    topics: [people]
     phonetic: "/ədˈvaɪs/"
     meaning: "建議、忠告"
+    definition: "ideas about what someone should do"
     example:
       en: "Can you give me some advice?"
       zh: "你可以給我一些建議嗎？"
@@ -571,19 +677,26 @@ words:
   - id: information
     word: "information"
     pos: "n."
+    topics: [general]
     phonetic: "/ˌɪnfərˈmeɪʃən/"
     meaning: "資訊、資料"
+    definition: "facts about something"
     example:
       en: "I need more information about the class."
       zh: "我需要更多關於這門課的資訊。"
+    lockExample:
+      en: "Where can I get more information?"
+      zh: "哪裡可以拿到更多資訊？"
     collocations: ["more information", "personal information"]
     note: "information 不可數，不加 s。"
 
   - id: trip
     word: "trip"
     pos: "n."
+    topics: [travel]
     phonetic: "/trɪp/"
     meaning: "（一趟）旅行、行程"
+    definition: "going somewhere and coming back"
     example:
       en: "We took a short trip to Tainan."
       zh: "我們去台南玩了一趟。"
@@ -592,8 +705,10 @@ words:
   - id: travel
     word: "travel"
     pos: "v."
+    topics: [travel]
     phonetic: "/ˈtrævəl/"
     meaning: "旅行、移動"
+    definition: "to go to places far from home"
     example:
       en: "I love to travel with my family."
       zh: "我喜歡和家人一起旅行。"
@@ -603,8 +718,10 @@ words:
   - id: appointment
     word: "appointment"
     pos: "n."
+    topics: [health, time-plans]
     phonetic: "/əˈpɔɪntmənt/"
     meaning: "（看醫生、洽公等）預約、約診"
+    definition: "a planned time to see someone"
     example:
       en: "I have a dentist appointment at four."
       zh: "我四點要去看牙醫。"
@@ -614,8 +731,10 @@ words:
   - id: schedule
     word: "schedule"
     pos: "n."
+    topics: [time-plans]
     phonetic: "/ˈskɛdʒuːl/"
     meaning: "行程表、時間表"
+    definition: "a list of when things will happen"
     example:
       en: "My schedule is full this week."
       zh: "我這週的行程排滿了。"
@@ -624,8 +743,10 @@ words:
   - id: meeting
     word: "meeting"
     pos: "n."
+    topics: [work-meeting]
     phonetic: "/ˈmiːtɪŋ/"
     meaning: "會議"
+    definition: "a planned time for people to talk"
     example:
       en: "The meeting starts at ten."
       zh: "會議十點開始。"
@@ -634,8 +755,10 @@ words:
   - id: convenient
     word: "convenient"
     pos: "adj."
+    topics: [time-plans]
     phonetic: "/kənˈviːniənt/"
     meaning: "方便的"
+    definition: "easy to use or fit your plans"
     example:
       en: "Is Friday convenient for you?"
       zh: "星期五你方便嗎？"

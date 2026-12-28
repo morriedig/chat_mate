@@ -1,0 +1,8 @@
+{
+  "note": "Example widget home screen at the default text size: id + device + size combinations the owner agreed may stay cut (size is example-small; Chinese shown and hidden both count). Only add one with the owner's agreement. render.swift fails when an id is not in the data or an entry is not cut in the run.",
+  "exceptions": [
+    {"id": "pattern:intermediate:where-youre-coming-from", "device": "se", "size": "example-small", "reason": "SE small 放不下，無標籤版也放不下；使用者 2026-12-28 同意"},
+    {"id": "pattern:intermediate:building-on", "device": "se", "size": "example-small", "reason": "SE small 放不下，無標籤版也放不下；使用者 2026-12-28 同意"},
+    {"id": "pattern:intermediate:status-update", "device": "se", "size": "example-small", "reason": "SE small 放不下，無標籤版也放不下；使用者 2026-12-28 同意"}
+  ]
+}

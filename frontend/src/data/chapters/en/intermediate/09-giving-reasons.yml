@@ -14,6 +14,7 @@ meta:
   icon: "💡"
   order: 9
   level: intermediate
+  topics: [opinion]
 
 words:
   # Structure

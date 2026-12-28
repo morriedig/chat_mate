@@ -15,6 +15,7 @@ meta:
   icon: "forum"
   order: 12
   level: intermediate
+  topics: [smalltalk, work-people]
 
 words:
   # Structure

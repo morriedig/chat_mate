@@ -12,6 +12,7 @@ meta:
   icon: "🏠"
   order: 3
   level: beginner
+  topics: [home]
 
 words:
   # Day 1: Core Nouns (Objects/Rooms)

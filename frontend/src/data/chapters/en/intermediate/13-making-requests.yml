@@ -15,6 +15,7 @@ meta:
   icon: "support_agent"
   order: 13
   level: intermediate
+  topics: [request, work-people]
 
 words:
   - id: request-ladder

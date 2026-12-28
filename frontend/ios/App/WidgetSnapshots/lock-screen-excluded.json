@@ -1,0 +1,15 @@
+{
+  "left" : [
+    "pattern:intermediate:building-on",
+    "pattern:intermediate:last-time-you-mentioned",
+    "pattern:intermediate:status-update",
+    "pattern:intermediate:where-youre-coming-from"
+  ],
+  "note" : "Written by WidgetSnapshots/render.swift at the default text size. left: cut in the word / pattern lock screen widget (17 Pro or SE) even in the short versions. right: the example widget fits none of its layouts (SE). Both lock screen widgets leave out every id here. Run npm run widget:data after changing it.",
+  "right" : [
+    "pattern:intermediate:building-on",
+    "pattern:intermediate:last-time-you-mentioned",
+    "pattern:intermediate:status-update",
+    "pattern:intermediate:where-youre-coming-from"
+  ]
+}

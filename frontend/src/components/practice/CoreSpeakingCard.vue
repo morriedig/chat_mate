@@ -51,6 +51,8 @@ async function speakNow() {
       micMessage.value = t('dailyPractice.speak.noSpeech')
     }
   } catch (e) {
+    // The app went to the background: the half sentence is not an answer, and the mic did not fail
+    if (e.message === 'interrupted') return
     micMessage.value = e.message === 'not-allowed' ? t('voiceChat.micBlocked') : t('dailyPractice.speak.micFailed')
     inputMode.value = 'text'
   } finally {

@@ -107,7 +107,8 @@ async function startSpeech() {
     })
     if (isCurrent()) write(heard)
   } catch (error) {
-    if (isCurrent()) console.error('Speech recognition error:', error?.message)
+    // 'interrupted' (the app went to the background): the words heard stay in the field, nothing to report
+    if (isCurrent() && error?.message !== 'interrupted') console.error('Speech recognition error:', error?.message)
   } finally {
     if (isCurrent()) isListening.value = false
   }

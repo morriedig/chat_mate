@@ -4,6 +4,7 @@ patterns:
     pack: daily
     pattern: "I'd like ..."
     meaning: "我想要……（比 I want 禮貌）"
+    definition: "to politely say what you want"
     when: "點餐、請求、表達想做的事時用，聽起來比 I want 客氣。後面可接名詞，或 to + 動詞。"
     examples:
       - en: "I'd like a bowl of beef noodles, please."
@@ -29,6 +30,7 @@ patterns:
     pack: daily
     pattern: "I want to ..."
     meaning: "我想（做某事）"
+    definition: "to say what you wish to do"
     when: "跟朋友、家人說自己想做什麼時用；對陌生人或店員說 I'd like 比較客氣。"
     examples:
       - en: "I want to sleep in this Saturday."
@@ -54,6 +56,7 @@ patterns:
     pack: daily
     pattern: "I need to ..."
     meaning: "我得……／我必須……"
+    definition: "to say what you must do"
     when: "說自己有必要做的事時用，比 I must 口語、自然。"
     examples:
       - en: "I need to buy some milk on the way home."
@@ -79,6 +82,7 @@ patterns:
     pack: daily
     pattern: "Can I ...?"
     meaning: "我可以……嗎？"
+    definition: "to ask if you are allowed"
     when: "請求許可時用，例如借東西、坐位子、用設備。"
     examples:
       - en: "Can I sit here?"
@@ -104,6 +108,7 @@ patterns:
     pack: daily
     pattern: "Could you ...?"
     meaning: "可以請你……嗎？（客氣的請求）"
+    definition: "to politely ask for help"
     when: "請別人幫忙時用，比 Can you 更有禮貌，對同事、店員、陌生人都適合。"
     examples:
       - en: "Could you pass me the salt?"
@@ -129,6 +134,7 @@ patterns:
     pack: smalltalk
     pattern: "Do you ...?"
     meaning: "你（平常）……嗎？"
+    definition: "to ask about habits and likes"
     when: "問對方的習慣、喜好時用，是聊天最常用的開頭。"
     examples:
       - en: "Do you cook at home?"
@@ -154,6 +160,7 @@ patterns:
     pack: opinion
     pattern: "What do you think of ...?"
     meaning: "你覺得……怎麼樣？"
+    definition: "to ask for someone's opinion"
     when: "問別人對某個東西、地方、想法的看法時用。"
     examples:
       - en: "What do you think of this jacket?"
@@ -179,12 +186,16 @@ patterns:
     pack: opinion
     pattern: "I think ... because ..."
     meaning: "我覺得……，因為……"
+    definition: "to give your view and a reason"
     when: "說出自己的看法並加上理由，讓對話不會只停在一句。"
     examples:
       - en: "I think summer is the best because I love the beach."
         zh: "我覺得夏天最棒，因為我喜歡海邊。"
       - en: "I think we need more time because the task is big."
         zh: "我覺得我們需要更多時間，因為這個工作量很大。"
+    lockExample:
+      en: "I think it's good because it's cheap."
+      zh: "我覺得不錯，因為很便宜。"
     choice:
       situation: "朋友問你喜歡夏天還是冬天，你喜歡冬天，因為可以吃火鍋。"
       options:
@@ -204,6 +215,7 @@ patterns:
     pack: daily
     pattern: "I'm going to ..."
     meaning: "我要／我打算……（已經決定的事）"
+    definition: "to say what you decided to do"
     when: "說已經決定好的計畫時用。"
     examples:
       - en: "I'm going to visit my grandma this weekend."
@@ -229,6 +241,7 @@ patterns:
     pack: daily
     pattern: "I'm planning to ..."
     meaning: "我正在計畫／打算……"
+    definition: "to share a plan not yet final"
     when: "說還在安排中、還沒完全確定的計畫時用。"
     examples:
       - en: "I'm planning to visit Japan next spring."
@@ -250,6 +263,7 @@ patterns:
     pack: smalltalk
     pattern: "I've never ..."
     meaning: "我從來沒有……過"
+    definition: "to say you have not tried it"
     when: "說自己到現在為止沒有過的經驗。"
     examples:
       - en: "I've never tried durian."
@@ -275,6 +289,7 @@ patterns:
     pack: smalltalk
     pattern: "Have you ever ...?"
     meaning: "你有沒有……過？"
+    definition: "to ask about past experience"
     when: "問對方的經驗，很適合用來開啟話題。"
     examples:
       - en: "Have you ever been to Hualien?"
@@ -300,6 +315,7 @@ patterns:
     pack: daily
     pattern: "I usually ..."
     meaning: "我通常……"
+    definition: "to talk about your habits"
     when: "說自己的習慣或日常安排。"
     examples:
       - en: "I usually have toast for breakfast."
@@ -325,6 +341,7 @@ patterns:
     pack: suggest
     pattern: "Let's ..."
     meaning: "我們來……吧"
+    definition: "to suggest a shared plan"
     when: "提議大家一起做某件事。"
     examples:
       - en: "Let's grab some bubble tea."
@@ -350,6 +367,7 @@ patterns:
     pack: suggest
     pattern: "How about ...?"
     meaning: "……怎麼樣？（提出建議）"
+    definition: "to offer an idea or choice"
     when: "提出一個選項讓對方考慮。後面接名詞或 V-ing。"
     examples:
       - en: "How about pizza for dinner?"
@@ -375,6 +393,7 @@ patterns:
     pack: agree
     pattern: "Me neither. / I don't either."
     meaning: "我也不……（附和否定的說法）"
+    definition: "to agree with a \"not\" sentence"
     when: "對方說了否定句（I don't…、I can't…），你也一樣時用。對方說肯定句才用 Me too。"
     examples:
       - en: "A: I don't like durian. B: Me neither."
@@ -400,6 +419,7 @@ patterns:
     pack: disagree
     pattern: "I don't think ..."
     meaning: "我不覺得……／我認為不……"
+    definition: "to softly say a negative view"
     when: "委婉表達不同意或否定的看法。英文習慣把 not 放在 think 這邊。"
     examples:
       - en: "I don't think it will rain today."
@@ -425,6 +445,7 @@ patterns:
     pack: daily
     pattern: "Sorry, I ..."
     meaning: "抱歉，我……"
+    definition: "to apologize and say why"
     when: "為自己做的事或狀況道歉，後面直接說明原因。"
     examples:
       - en: "Sorry, I forgot to call you back."
@@ -450,6 +471,7 @@ patterns:
     pack: daily
     pattern: "Thanks for ..."
     meaning: "謝謝你（做了）……"
+    definition: "to say what you thank them for"
     when: "具體說出要謝什麼，比只說 Thank you 更有誠意。後面接名詞或 V-ing。"
     examples:
       - en: "Thanks for the birthday cake!"
@@ -475,6 +497,7 @@ patterns:
     pack: smalltalk
     pattern: "How was your ...?"
     meaning: "你的……過得怎麼樣？"
+    definition: "to ask about a past event"
     when: "問對方已經結束的事情：週末、假期、旅行、考試。"
     examples:
       - en: "How was your trip to Kenting?"

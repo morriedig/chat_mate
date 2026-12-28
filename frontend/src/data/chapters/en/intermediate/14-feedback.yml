@@ -15,6 +15,7 @@ meta:
   icon: "rate_review"
   order: 14
   level: intermediate
+  topics: [feedback, work-people]
 
 words:
   - id: feedback-sandwich

@@ -12,6 +12,7 @@ meta:
   icon: "👕"
   order: 5
   level: beginner
+  topics: [shopping]
 
 words:
   # Day 1: Core Nouns (Clothing & Money)

@@ -12,6 +12,7 @@ meta:
   icon: "🏥"
   order: 10
   level: beginner
+  topics: [health]
 
 words:
   # Day 1: Core Nouns (Body Parts)

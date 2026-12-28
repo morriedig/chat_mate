@@ -59,10 +59,13 @@ chat_mate/
 │   ├── scripts/
 │   │   ├── check-chapter.mjs     # YAML chapter checks
 │   │   ├── check-zh.mjs          # zh content checks (Traditional only, pinyin per character)
-│   │   └── build-widget-data.mjs # npm run widget:data: daily en yml → ios/App/ChatMateWidget/widget-data.json
+│   │   ├── check-daily.mjs       # npm run check:daily: en daily checks (+ zh via check-zh); --new-since <ref> for new items
+│   │   ├── check-build-size.mjs  # npm run check:build-size: precached files in dist/ and dist-zh/ under 1.6 MiB
+│   │   ├── build-widget-data.mjs # npm run widget:data: daily en yml → ios/App/ChatMateWidget/widget-data.json
+│   │   └── widget-segments.json  # Saved word segmentation of long Chinese runs in the widget data (written by widget:data)
 │   ├── ios/App/
-│   │   ├── ChatMateWidget/       # iOS lock screen widget extension (WidgetKit, iOS 16+): random word/pattern
-│   │   └── WidgetSnapshots/      # Mac-only swiftc scripts (timeline test, PNG render); not in any target
+│   │   ├── ChatMateWidget/       # iOS widget extension (WidgetKit, iOS 16+): word/pattern widget, example widget (lock screen + home screen), quiz widget (home screen)
+│   │   └── WidgetSnapshots/      # not in any target: Mac swiftc scripts (timeline test, PNG render + lock screen exclusion list) and simrender/ (iOS simulator renders)
 │   ├── index.html                # viewport-fit=cover, apple-mobile-web-app-capable
 │   ├── src/
 │   │   ├── main.js               # App init: Vue 3, i18n, router
@@ -161,6 +164,7 @@ chat_mate/
 │   │   │   ├── articles.js             # Reading articles by level with [[word]] markers
 │   │   │   ├── vocabulary.js           # Legacy vocabulary data
 │   │   │   ├── chapterLoader.js        # YAML loader via import.meta.glob + js-yaml
+│   │   │   ├── topics.yml              # Topic lists: patterns' pack, words' topics, chapters' meta.topics
 │   │   │   ├── daily/                 # Daily practice patterns + vocab YAML
 │   │   │   │   ├── en/                 # beginner / intermediate / advanced
 │   │   │   │   └── zh/beginner/        # Taiwan Mandarin patterns + vocab (with pinyin)
@@ -290,8 +294,12 @@ cd frontend && VITE_EDITION=zh npm run dev
 # Backend (port 3000)
 cd backend && npm start
 
-# Lock screen widget data (after changing daily en beginner/intermediate yml; ships with the next TestFlight build)
+# Lock screen widget data (after changing daily en beginner/intermediate yml; ships with the next TestFlight build).
+# Then run WidgetSnapshots/render.swift on a Mac: it fails when text no longer fits or lock-screen-excluded.json is stale
 cd frontend && npm run widget:data
+
+# Daily practice content checks (en + zh); new items: node scripts/check-daily.mjs --new-since origin/master
+cd frontend && npm run check:daily
 ```
 
 ## API Endpoints
@@ -414,4 +422,4 @@ When modifying backend logic, remember to sync changes between:
 - `backend/Code.gs` (Google Apps Script)
 
 Both files contain the same prompt logic and should stay in sync.
-Shared rules live in `backend/lib/rules.js`; Code.gs carries a word-for-word copy between the `// === SHARED RULES ...` markers. Edit rules.js first, copy it over, then run `cd backend && npm test`. The Taiwan Mandarin prompts sit between `// === TAIWAN MANDARIN PROMPTS ...` markers and must be identical in server.js and Code.gs (the same test checks it). Run the frontend tests for both editions: `npx vitest run` and `VITE_EDITION=zh npx vitest run`.
+Shared rules live in `backend/lib/rules.js`; Code.gs carries a word-for-word copy between the `// === SHARED RULES ...` markers. Edit rules.js first, copy it over, then run `cd backend && npm test`. The Taiwan Mandarin prompts sit between `// === TAIWAN MANDARIN PROMPTS ...` markers and must be identical in server.js and Code.gs (the same test checks it). Run the frontend tests for both editions: `npx vitest run` and `VITE_EDITION=zh npx vitest run`. After changing daily practice content (`frontend/src/data/daily/`), also run `cd frontend && npm run check:daily` (and `npm run widget:data` for en beginner/intermediate).

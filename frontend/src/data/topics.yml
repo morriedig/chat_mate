@@ -1,0 +1,57 @@
+# Topic lists for daily practice and chapters (docs/plans/content-plan.md §2.2).
+# scripts/check-daily.mjs, scripts/check-chapter.mjs and the vitest specs read this file;
+# a value that is not listed here is an error (English daily items, English chapters, and the Chinese
+# edition's daily patterns' `pack`).
+# Format (checked by check-daily.mjs): every entry has an id unique across both lists and a non-empty
+# `languages` list; `wordsOnly` only in topics.
+#
+# packs: what a sentence is for. Daily patterns' `pack` (one, required).
+#   `languages` says which content may use it: English content using a zh-only pack is an error,
+#   and so is Chinese content using a pack without zh.
+# topics: where it is used. Daily words' `topics` (1-2, required) and patterns' `topics` (optional).
+# Chapters' `meta.topics` (1-3, required) take values from either list (packs or topics), usable in
+#   English (so not the zh-only `grammar` / `reasons`).
+#   `general` is for words that belong to no situation (adverbs, connectors, prepositions...):
+#   words only, and only on its own; patterns and chapters can't use it.
+# Nothing fits a new chapter? Pick the closest values; don't add to this file for one chapter.
+
+packs:
+  - { id: daily, zh: 日常需求（要東西、問資訊）, languages: [en, zh] }
+  - { id: smalltalk, zh: 閒聊, languages: [en, zh] }
+  - { id: opinion, zh: 意見＋理由, languages: [en, zh] }
+  - { id: suggest, zh: 建議, languages: [en, zh] }
+  - { id: agree, zh: 同意、接話, languages: [en, zh] }
+  - { id: disagree, zh: 委婉不同意, languages: [en, zh] }
+  - { id: clarify, zh: 確認、釐清, languages: [en, zh] }
+  - { id: meeting, zh: 開會, languages: [en, zh] }
+  - { id: request, zh: 請求、拜託, languages: [en, zh] }
+  - { id: status, zh: 回報進度、卡關, languages: [en, zh] }
+  - { id: problem, zh: 說明問題, languages: [en, zh] }
+  - { id: feedback, zh: 給回饋、接受回饋, languages: [en, zh] }
+  - { id: negotiate, zh: 協調時間、條件, languages: [en, zh] }
+  - { id: numbers, zh: 數字、趨勢, languages: [en, zh] }
+  - { id: followup, zh: 會後確認、追蹤, languages: [en, zh] }
+  - { id: apology, zh: 道歉、補救, languages: [en, zh] }
+  - { id: story, zh: 講經過、講故事, languages: [en, zh] }
+  - { id: grammar, zh: 文法句型（華語專用）, languages: [zh] }
+  - { id: reasons, zh: 說理由（華語專用）, languages: [zh] }
+
+topics:
+  - { id: work-meeting, zh: 開會、視訊, languages: [en] }
+  - { id: work-report, zh: 回報、進度、期限, languages: [en] }
+  - { id: work-people, zh: 同事、主管、跨部門, languages: [en] }
+  - { id: work-client, zh: 客戶、廠商、談判, languages: [en] }
+  - { id: work-career, zh: 面試、自我介紹、經歷, languages: [en] }
+  - { id: food, zh: 吃飯、點餐, languages: [en] }
+  - { id: transport, zh: 交通、問路, languages: [en] }
+  - { id: shopping, zh: 購物、退換貨, languages: [en] }
+  - { id: home, zh: 家、租屋, languages: [en] }
+  - { id: health, zh: 身體、看醫生, languages: [en] }
+  - { id: travel, zh: 旅行、飯店、機場, languages: [en] }
+  - { id: people, zh: 家人、朋友、個性, languages: [en] }
+  - { id: leisure, zh: 嗜好、娛樂、評論, languages: [en] }
+  - { id: time-plans, zh: 時間、行程、計畫, languages: [en] }
+  - { id: weather-daily, zh: 天氣、日常作息, languages: [en] }
+  - { id: ideas, zh: 社會、科技、觀點, languages: [en] }
+  - { id: money-tech, zh: 錢、手機、網路服務, languages: [en] }
+  - { id: general, zh: 不分情境（只給單字用、只能單獨用）, languages: [en], wordsOnly: true }

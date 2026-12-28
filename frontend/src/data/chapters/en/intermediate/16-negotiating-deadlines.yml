@@ -14,6 +14,7 @@ meta:
   icon: "event_available"
   order: 16
   level: intermediate
+  topics: [negotiate, work-report]
 
 words:
   - id: ask-offer-confirm

@@ -1,7 +1,8 @@
-import { describe, it, expect, vi, beforeEach } from 'vitest'
+import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
 import { mount, flushPromises } from '@vue/test-utils'
 import VoiceConversationBar from '../../components/chat/VoiceConversationBar.vue'
 import ChatMessage from '../../components/chat/ChatMessage.vue'
+import { setVisibility, resetVisibility } from '../helpers/visibility'
 
 vi.mock('vue-i18n', () => ({
   useI18n: () => ({ t: (key) => key })
@@ -10,16 +11,18 @@ vi.mock('vue-i18n', () => ({
 const playTTS = vi.fn(() => Promise.resolve())
 vi.mock('../../utils/tts', () => ({
   playTTS: (...args) => playTTS(...args),
-  stopTTS: vi.fn(),
+  stopTTS: (...args) => stopTTS(...args),
   isTTSAvailable: () => true,
 }))
 
 let nextHeard = 'I think working from home is better.'
 const listenOnce = vi.fn(() => Promise.resolve(nextHeard))
 const extendListening = vi.fn(() => true)
+const stopListening = vi.fn()
+const stopTTS = vi.fn()
 vi.mock('../../utils/stt', () => ({
   listenOnce: (...args) => listenOnce(...args),
-  stopListening: vi.fn(),
+  stopListening: (...args) => stopListening(...args),
   extendListening: (...args) => extendListening(...args),
   isSTTAvailable: () => true,
 }))
@@ -72,6 +75,96 @@ describe('VoiceConversationBar', () => {
 
     expect(wrapper.emitted('send')).toBeUndefined()
     expect(wrapper.text()).toContain('voiceChat.didntHear')
+  })
+})
+
+describe('VoiceConversationBar in the background', () => {
+  beforeEach(() => {
+    nextHeard = ''
+    playTTS.mockClear()
+    listenOnce.mockClear()
+    stopListening.mockClear()
+    stopTTS.mockClear()
+  })
+  afterEach(resetVisibility)
+
+  it('sends nothing when the listen is interrupted by the app going to the background, and does not listen again on return', async () => {
+    let interrupt
+    listenOnce.mockImplementationOnce(() => new Promise((resolve, reject) => { interrupt = reject }))
+    const wrapper = mount(VoiceConversationBar, { props: { lastReply: 'Hi!' } })
+    await wrapper.find('button.voice-start').trigger('click')
+    await flushPromises()
+    expect(wrapper.find('.voice-mic.is-listening').exists()).toBe(true)
+
+    setVisibility('hidden')
+    // stt.js is the one place that stops the listening; the bar only settles its own state
+    expect(stopListening).not.toHaveBeenCalled()
+    // The listen ends with 'interrupted' and what was heard so far: it is not sent, and it is not a mic failure
+    interrupt(Object.assign(new Error('interrupted'), { heard: 'half a sentence' }))
+    await flushPromises()
+    expect(wrapper.emitted('send')).toBeUndefined()
+    expect(wrapper.find('.voice-mic.is-listening').exists()).toBe(false)
+    expect(wrapper.text()).not.toContain('voiceChat.micBlocked')
+
+    setVisibility('visible')
+    await flushPromises()
+    expect(listenOnce).toHaveBeenCalledTimes(1)
+    expect(wrapper.find('.voice-mic.is-listening').exists()).toBe(false)
+  })
+
+  it('stays thinking when the app goes to the background while waiting for the reply, and does not read the reply out', async () => {
+    nextHeard = 'I like it.'
+    const wrapper = mount(VoiceConversationBar, { props: { lastReply: 'Hi!' } })
+    await wrapper.find('button.voice-start').trigger('click')
+    await flushPromises()
+    expect(wrapper.emitted('send')).toHaveLength(1)
+    await wrapper.setProps({ isLoading: true })
+    expect(wrapper.find('button.voice-mic').attributes('disabled')).toBeDefined()
+
+    setVisibility('hidden')
+    await flushPromises()
+    setVisibility('visible')
+    await flushPromises()
+    // Back in the foreground, the reply is still on its way: nothing to tap yet
+    expect(wrapper.find('button.voice-mic').attributes('disabled')).toBeDefined()
+
+    await wrapper.setProps({ isLoading: false, lastReply: 'Why is that?' })
+    await flushPromises()
+    expect(playTTS).toHaveBeenCalledTimes(1)
+    expect(listenOnce).toHaveBeenCalledTimes(1)
+    expect(wrapper.find('button.voice-mic').attributes('disabled')).toBeUndefined()
+  })
+
+  it('does not speak or listen for a reply that arrives in the background, and the mic works again after a tap', async () => {
+    const wrapper = mount(VoiceConversationBar, { props: { lastReply: 'Hi!' } })
+    await wrapper.find('button.voice-start').trigger('click')
+    await flushPromises()
+    expect(listenOnce).toHaveBeenCalledTimes(1)
+
+    setVisibility('hidden')
+    await wrapper.setProps({ lastReply: 'Why is that?' })
+    await flushPromises()
+    expect(playTTS).toHaveBeenCalledTimes(1)
+    expect(listenOnce).toHaveBeenCalledTimes(1)
+
+    setVisibility('visible')
+    await wrapper.find('button.voice-mic').trigger('click')
+    await flushPromises()
+    expect(listenOnce).toHaveBeenCalledTimes(2)
+  })
+
+  it('stops speaking when the app goes to the background and does not go on to listen', async () => {
+    let endSpeech
+    playTTS.mockImplementationOnce(() => new Promise(resolve => { endSpeech = resolve }))
+    const wrapper = mount(VoiceConversationBar, { props: { lastReply: 'Hi!' } })
+    await wrapper.find('button.voice-start').trigger('click')
+    await flushPromises()
+
+    setVisibility('hidden')
+    expect(stopTTS).toHaveBeenCalled()
+    endSpeech()
+    await flushPromises()
+    expect(listenOnce).not.toHaveBeenCalled()
   })
 })
 

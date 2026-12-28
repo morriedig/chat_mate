@@ -3,6 +3,7 @@ words:
   - id: nuance
     word: nuance
     pos: n.
+    topics: [ideas]
     phonetic: "/ˈnuːɑːns/"
     meaning: "細微差別、微妙之處"
     example:
@@ -14,6 +15,7 @@ words:
   - id: trade-off
     word: trade-off
     pos: n.
+    topics: [ideas]
     phonetic: "/ˈtreɪd ɔːf/"
     meaning: "取捨、權衡（為了得到一樣而犧牲另一樣）"
     example:
@@ -25,6 +27,7 @@ words:
   - id: implication
     word: implication
     pos: n.
+    topics: [ideas]
     phonetic: "/ˌɪmplɪˈkeɪʃən/"
     meaning: "（可能的）影響、後果；言外之意"
     example:
@@ -36,6 +39,7 @@ words:
   - id: rationale
     word: rationale
     pos: n.
+    topics: [work-meeting]
     phonetic: "/ˌræʃəˈnæl/"
     meaning: "根本理由、背後的邏輯"
     example:
@@ -47,6 +51,7 @@ words:
   - id: caveat
     word: caveat
     pos: n.
+    topics: [work-client]
     phonetic: "/ˈkæviæt/"
     meaning: "附帶條件、但書、需要注意的地方"
     example:
@@ -57,6 +62,7 @@ words:
   - id: bottleneck
     word: bottleneck
     pos: n.
+    topics: [work-report]
     phonetic: "/ˈbɑːtlnek/"
     meaning: "瓶頸（拖慢整體進度的環節）"
     example:
@@ -67,6 +73,7 @@ words:
   - id: leeway
     word: leeway
     pos: n.
+    topics: [work-people]
     phonetic: "/ˈliːweɪ/"
     meaning: "（行動、決定上的）彈性空間、餘地"
     example:
@@ -78,6 +85,7 @@ words:
   - id: consensus
     word: consensus
     pos: n.
+    topics: [work-meeting]
     phonetic: "/kənˈsensəs/"
     meaning: "共識"
     example:
@@ -89,6 +97,7 @@ words:
   - id: premise
     word: premise
     pos: n.
+    topics: [ideas]
     phonetic: "/ˈpremɪs/"
     meaning: "前提、立論基礎"
     example:
@@ -100,6 +109,7 @@ words:
   - id: discrepancy
     word: discrepancy
     pos: n.
+    topics: [money-tech, work-client]
     phonetic: "/dɪˈskrepənsi/"
     meaning: "（數字、說法之間的）不一致、落差"
     example:
@@ -110,6 +120,7 @@ words:
   - id: incentive
     word: incentive
     pos: n.
+    topics: [ideas]
     phonetic: "/ɪnˈsentɪv/"
     meaning: "誘因、激勵"
     example:
@@ -120,6 +131,7 @@ words:
   - id: precedent
     word: precedent
     pos: n.
+    topics: [work-client]
     phonetic: "/ˈpresɪdənt/"
     meaning: "先例"
     example:
@@ -131,6 +143,7 @@ words:
   - id: leverage
     word: leverage
     pos: v.
+    topics: [work-report]
     phonetic: "/ˈlevərɪdʒ/"
     meaning: "善用、借助（既有的資源或優勢）"
     example:
@@ -142,6 +155,7 @@ words:
   - id: mitigate
     word: mitigate
     pos: v.
+    topics: [work-report]
     phonetic: "/ˈmɪtɪɡeɪt/"
     meaning: "減輕、降低（風險或負面影響）"
     example:
@@ -153,6 +167,7 @@ words:
   - id: exacerbate
     word: exacerbate
     pos: v.
+    topics: [work-report]
     phonetic: "/ɪɡˈzæsərbeɪt/"
     meaning: "使（問題、情況）惡化"
     example:
@@ -164,6 +179,7 @@ words:
   - id: undermine
     word: undermine
     pos: v.
+    topics: [work-people]
     phonetic: "/ˌʌndərˈmaɪn/"
     meaning: "逐漸削弱、破壞（信心、權威、努力）"
     example:
@@ -174,6 +190,7 @@ words:
   - id: reconcile
     word: reconcile
     pos: v.
+    topics: [home, people]
     phonetic: "/ˈrekənsaɪl/"
     meaning: "調和（兩個看似衝突的東西）；使和好"
     example:
@@ -185,6 +202,7 @@ words:
   - id: streamline
     word: streamline
     pos: v.
+    topics: [work-report]
     phonetic: "/ˈstriːmlaɪn/"
     meaning: "簡化、精簡（流程），使更有效率"
     example:
@@ -195,6 +213,7 @@ words:
   - id: articulate
     word: articulate
     pos: v.
+    topics: [work-meeting]
     phonetic: "/ɑːrˈtɪkjəleɪt/"
     meaning: "清楚表達（想法、感受）"
     example:
@@ -206,6 +225,7 @@ words:
   - id: scrutinize
     word: scrutinize
     pos: v.
+    topics: [work-report]
     phonetic: "/ˈskruːtənaɪz/"
     meaning: "仔細檢查、細細審視"
     example:
@@ -217,6 +237,7 @@ words:
   - id: alleviate
     word: alleviate
     pos: v.
+    topics: [work-people]
     phonetic: "/əˈliːvieɪt/"
     meaning: "緩解、減輕（痛苦、壓力、問題）"
     example:
@@ -227,6 +248,7 @@ words:
   - id: entail
     word: entail
     pos: v.
+    topics: [work-career]
     phonetic: "/ɪnˈteɪl/"
     meaning: "必然包含、牽涉到"
     example:
@@ -238,6 +260,7 @@ words:
   - id: warrant
     word: warrant
     pos: v.
+    topics: [work-meeting]
     phonetic: "/ˈwɔːrənt/"
     meaning: "使有正當理由、值得（採取某行動）"
     example:
@@ -248,6 +271,7 @@ words:
   - id: compelling
     word: compelling
     pos: adj.
+    topics: [work-meeting]
     phonetic: "/kəmˈpelɪŋ/"
     meaning: "有說服力的；引人入勝的"
     example:
@@ -258,6 +282,7 @@ words:
   - id: viable
     word: viable
     pos: adj.
+    topics: [money-tech]
     phonetic: "/ˈvaɪəbəl/"
     meaning: "可行的、能長久運作的"
     example:
@@ -269,6 +294,7 @@ words:
   - id: inherent
     word: inherent
     pos: adj.
+    topics: [money-tech]
     phonetic: "/ɪnˈhɪrənt/"
     meaning: "固有的、本身就存在的"
     example:
@@ -280,6 +306,7 @@ words:
   - id: feasible
     word: feasible
     pos: adj.
+    topics: [work-report]
     phonetic: "/ˈfiːzəbəl/"
     meaning: "（實際上）做得到的、可行的"
     example:
@@ -290,6 +317,7 @@ words:
   - id: tangible
     word: tangible
     pos: adj.
+    topics: [work-report]
     phonetic: "/ˈtændʒəbəl/"
     meaning: "具體的、看得到的（成果、好處）"
     example:
@@ -300,6 +328,7 @@ words:
   - id: plausible
     word: plausible
     pos: adj.
+    topics: [general]
     phonetic: "/ˈplɔːzəbəl/"
     meaning: "聽起來合理的、說得通的"
     example:
@@ -311,6 +340,7 @@ words:
   - id: pragmatic
     word: pragmatic
     pos: adj.
+    topics: [work-report]
     phonetic: "/præɡˈmætɪk/"
     meaning: "務實的"
     example:
@@ -321,6 +351,7 @@ words:
   - id: ambiguous
     word: ambiguous
     pos: adj.
+    topics: [work-people]
     phonetic: "/æmˈbɪɡjuəs/"
     meaning: "模稜兩可的、不明確的"
     example:
@@ -331,6 +362,7 @@ words:
   - id: counterproductive
     word: counterproductive
     pos: adj.
+    topics: [general]
     phonetic: "/ˌkaʊntərprəˈdʌktɪv/"
     meaning: "適得其反的"
     example:
@@ -341,6 +373,7 @@ words:
   - id: contentious
     word: contentious
     pos: adj.
+    topics: [work-people]
     phonetic: "/kənˈtenʃəs/"
     meaning: "有爭議的、容易引起爭論的"
     example:
@@ -351,6 +384,7 @@ words:
   - id: arguably
     word: arguably
     pos: adv.
+    topics: [general]
     phonetic: "/ˈɑːrɡjuəbli/"
     meaning: "可以說、說不定是（提出一個有理由支持的看法）"
     example:
@@ -362,6 +396,7 @@ words:
   - id: inevitably
     word: inevitably
     pos: adv.
+    topics: [general]
     phonetic: "/ɪnˈevɪtəbli/"
     meaning: "不可避免地、必然"
     example:
@@ -372,6 +407,7 @@ words:
   - id: ostensibly
     word: ostensibly
     pos: adv.
+    topics: [general]
     phonetic: "/ɑːˈstensəbli/"
     meaning: "表面上、名義上（暗示實際可能不是這樣）"
     example:
@@ -382,6 +418,7 @@ words:
   - id: predominantly
     word: predominantly
     pos: adv.
+    topics: [general]
     phonetic: "/prɪˈdɑːmɪnəntli/"
     meaning: "主要地、大部分"
     example:
@@ -393,6 +430,7 @@ words:
   - id: conversely
     word: conversely
     pos: adv.
+    topics: [general]
     phonetic: "/ˈkɑːnvɜːrsli/"
     meaning: "反過來說、相反地"
     example:
@@ -403,6 +441,7 @@ words:
   - id: albeit
     word: albeit
     pos: conj.
+    topics: [general]
     phonetic: "/ɔːlˈbiːɪt/"
     meaning: "雖然、儘管（後面接簡短的讓步補充）"
     example:
@@ -414,6 +453,7 @@ words:
   - id: notwithstanding
     word: notwithstanding
     pos: prep.
+    topics: [general]
     phonetic: "/ˌnɑːtwɪθˈstændɪŋ/"
     meaning: "儘管、雖然有（某事）"
     example:
@@ -425,6 +465,7 @@ words:
   - id: take-into-account
     word: take into account
     pos: phr.
+    topics: [general]
     phonetic: "/teɪk ˈɪntuː əˈkaʊnt/"
     meaning: "把……考慮進去"
     example:
@@ -436,6 +477,7 @@ words:
   - id: be-wary-of
     word: be wary of
     pos: phr.
+    topics: [money-tech]
     phonetic: "/bi ˈweri əv/"
     meaning: "對……保持警覺、小心提防"
     example:
@@ -446,6 +488,7 @@ words:
   - id: come-across-as
     word: come across as
     pos: phr.
+    topics: [work-people]
     phonetic: "/kʌm əˈkrɔːs æz/"
     meaning: "給人……的印象"
     example:
@@ -457,6 +500,7 @@ words:
   - id: at-the-expense-of
     word: at the expense of
     pos: phr.
+    topics: [general]
     phonetic: "/æt ði ɪkˈspens əv/"
     meaning: "以犧牲……為代價"
     example:
@@ -468,6 +512,7 @@ words:
   - id: in-light-of
     word: in light of
     pos: phr.
+    topics: [general]
     phonetic: "/ɪn ˈlaɪt əv/"
     meaning: "鑑於、考慮到（新的資訊）"
     example:
@@ -479,6 +524,7 @@ words:
   - id: rule-out
     word: rule out
     pos: phr.
+    topics: [general]
     phonetic: "/ruːl ˈaʊt/"
     meaning: "排除（可能性）"
     example:
@@ -489,6 +535,7 @@ words:
   - id: weigh-up
     word: weigh up
     pos: phr.
+    topics: [work-career]
     phonetic: "/weɪ ˈʌp/"
     meaning: "權衡、仔細比較（利弊）"
     example:
@@ -500,6 +547,7 @@ words:
   - id: bring-up
     word: bring up
     pos: phr.
+    topics: [work-meeting]
     phonetic: "/brɪŋ ˈʌp/"
     meaning: "提出（話題、問題）"
     example:
@@ -511,6 +559,7 @@ words:
   - id: stem-from
     word: stem from
     pos: phr.
+    topics: [work-report]
     phonetic: "/ˈstem frʌm/"
     meaning: "源自、起因於"
     example:
@@ -522,6 +571,7 @@ words:
   - id: play-down
     word: play down
     pos: phr.
+    topics: [ideas]
     phonetic: "/pleɪ ˈdaʊn/"
     meaning: "淡化、輕描淡寫（某事的重要性）"
     example:
@@ -532,6 +582,7 @@ words:
   - id: follow-through-on
     word: follow through on
     pos: phr.
+    topics: [work-people]
     phonetic: "/ˈfɑːloʊ θruː ɑːn/"
     meaning: "（說到）做到、把承諾執行到底"
     example:
@@ -543,6 +594,7 @@ words:
   - id: on-the-grounds-that
     word: on the grounds that
     pos: phr.
+    topics: [work-meeting]
     phonetic: "/ɑːn ðə ˈɡraʊndz ðæt/"
     meaning: "以……為理由"
     example:
@@ -554,6 +606,7 @@ words:
   - id: by-and-large
     word: by and large
     pos: phr.
+    topics: [general]
     phonetic: "/baɪ ən ˈlɑːrdʒ/"
     meaning: "大體上、整體來說"
     example:
@@ -564,6 +617,7 @@ words:
   - id: in-hindsight
     word: in hindsight
     pos: phr.
+    topics: [general]
     phonetic: "/ɪn ˈhaɪndsaɪt/"
     meaning: "事後回想、事後看來"
     example:
@@ -575,6 +629,7 @@ words:
   - id: factor-in
     word: factor in
     pos: phr.
+    topics: [money-tech, shopping]
     phonetic: "/ˈfæktər ɪn/"
     meaning: "把……算進去、納入考量"
     example:
@@ -585,6 +640,7 @@ words:
   - id: iron-out
     word: iron out
     pos: phr.
+    topics: [work-client]
     phonetic: "/ˈaɪərn aʊt/"
     meaning: "解決（小問題）、把細節處理好"
     example:
@@ -595,6 +651,7 @@ words:
   - id: touch-on
     word: touch on
     pos: phr.
+    topics: [work-meeting]
     phonetic: "/ˈtʌtʃ ɑːn/"
     meaning: "簡單提到、稍微談到"
     example:
@@ -605,6 +662,7 @@ words:
   - id: err-on-the-side-of-caution
     word: err on the side of caution
     pos: phr.
+    topics: [general]
     phonetic: "/ɝː ɑːn ðə saɪd əv ˈkɔːʃən/"
     meaning: "寧可謹慎一點、保守為上"
     example:
@@ -615,6 +673,7 @@ words:
   - id: hold-off-on
     word: hold off on
     pos: phr.
+    topics: [time-plans]
     phonetic: "/hoʊld ˈɔːf ɑːn/"
     meaning: "暫緩、先不（做某事）"
     example:
@@ -626,6 +685,7 @@ words:
   - id: get-across
     word: get across
     pos: phr.
+    topics: [work-meeting]
     phonetic: "/ɡet əˈkrɔːs/"
     meaning: "把（想法、訊息）傳達清楚、讓人理解"
     example:

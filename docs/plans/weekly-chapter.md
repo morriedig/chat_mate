@@ -1,7 +1,7 @@
 # 每週新增一個中級章節（給 agent 照做的指南）
 
 > 目的：每週在 `frontend/src/data/chapters/en/intermediate/` 加一個英文中級（B1–B2）章節。
-> 這份文件自成一體：沒有其他背景也能照著做完。做完的樣子 = 新的 YAML 通過檢查腳本、vitest 全綠、`npm run build` 成功、路線圖打勾、commit 並 push。
+> 這份文件自成一體：沒有其他背景也能照著做完。做完的樣子 = 新的 YAML 通過檢查腳本、vitest 全綠、`npm run check:daily` 通過、`npm run build` 與 `VITE_EDITION=zh npm run build` 都成功、`npm run check:build-size` 通過、路線圖打勾、commit 並 push。
 > **測試或 build 失敗且修不好 → 不要 push**，停下來回報失敗的指令與輸出。
 
 ## 0. 這個 app 和使用者
@@ -39,6 +39,8 @@ meta:
   icon: "update"                     # Material Symbols 名稱（小寫加底線），不是 emoji，見第 4 節
   order: 10                          # 整數 = 週數
   level: intermediate
+  topics: [status, work-report]      # 1–3 個，從 frontend/src/data/topics.yml 挑（功能 packs 或情境 topics）；不能用 general（只給單字用）、grammar、reasons（只給華語用）
+                                     # 挑不到合適的就選最接近的，不要改 topics.yml
 
 words:                               # 14–18 個（Week 9 = 16、Week 10 = 17）
   - id: on-track
@@ -95,33 +97,59 @@ quiz:
 - **zh = 台灣繁體中文、台灣上班族的講法**：「上線、主管、簡報、加班、站會、跟進、卡關、下班前」，不要「上綫、領導、匯報、视频」。不得出現簡體字（檢查腳本會擋常見的簡體字，但不是全部，自己再看一遍）。中英混排時英文前後留半形空格（`API key`、`Excel 公式`）。
 - **ja = 自然的日語**，日本職場會這麼說的說法（「朝会」「1on1」「経理」），不要逐字翻英文。
 - **程度 B1–B2**：句子 8–20 字，常用字；難的是「在對的情境用對的片語」，不是生字。
-- **情境**：台灣成人的真實日常，偏職場（站會、跟主管回報、跨部門、客戶、廠商、日本或海外分公司、Slack／Teams、視訊會議）。可以夾一段生活情境，但每章至少 2 段對話是工作場景。人名用常見英文名或不用名字。
+- **情境**：台灣成人的真實日常，偏職場（站會、跟主管回報、跨部門、客戶、廠商、日本或海外分公司、Slack／Teams、視訊會議）。可以夾一段生活情境，但每章至少 2 段對話是工作場景。例外：路線圖標「生活」的週次（例：Week 25、29、33、37），三段對話都可以是生活場景（仍是台灣成人的真實情境）。人名用常見英文名或不用名字。
 - **不用 emoji**：學習畫面不顯示 YAML 裡的 emoji。`meta.icon` 由 `frontend/src/utils/chapterSymbol.js` 轉成 Material Symbols 圖示：舊章節的 emoji 查表轉換；**新章節直接寫 Material Symbols 名稱**（`update`、`help`、`call`、`handshake`…，到 https://fonts.google.com/icons 確認名稱存在），寫錯或不認得會退回 `menu_book`。內文（description、sentence、對話）也不放 emoji。`✗ / ✓ / →` 是一般符號，可以用。
 - **不跟已有章節重複**：先讀路線圖的「已做」與舊章節的 words 清單（`grep -h "      en:" <檔>` 可快速看），同一個片語不要在兩章當主角。
+- **不跟每日練習重複**：`word.en` 不能跟英文每日練習（`frontend/src/data/daily/en/` 三個程度的單字 `word` 與句型 `pattern`）完全相同；比對前轉小寫、去標點與 `...` 這類佔位符，句型的「 / 」並列說法逐一比。`check-chapter.mjs` 會擋，並寫出撞到哪一則。只是包含不算（每日有 `take care of`，章節教整句 `Who's taking care of ...?` 可以）。路線圖那一行註明「每日練習已有」的片語，照註記改教別的說法。
 - 例句、對話一律自己寫，不照搬影片、教材原文。
 - 三語意思要對得上：en 改了，ja、zh 要跟著改。
 
 ## 5. 驗證（全部要過）
 
+**不要為了讓檢查變綠去改檢查本身**：`frontend/scripts/check-*.mjs`、豁免清單（`check-daily.mjs` 的 `TRANSLATIONESE_EXEMPT`、`widgetData.spec.js` 的 `WHEN_LEAD_EXEMPT`）和測試檔（`frontend/src/__tests__/`）都不能動。紅了只能改本週新檔；改本週新檔修不好，就照下面各步停下來回報。
+
 在 `frontend/` 下：
 
 ```bash
-# 1. YAML 能解析，欄位齊全、id 不重複、order 不重複、cloze 答案對得上 words、沒有 emoji、沒有常見簡體字
+# 1. YAML 能解析，欄位齊全、id 不重複、order 不重複、cloze 答案對得上 words、沒有 emoji、沒有常見簡體字、
+#    meta.topics 在 topics.yml 內、word.en 沒有跟每日練習的單字或句型完全相同
 node scripts/check-chapter.mjs src/data/chapters/en/intermediate/NN-slug.yml
 #    要看到：OK <meta.id>: N words, 3 conversations, 8 cloze
+#    結束碼 1＝本週新檔的內容錯（含 YAML 解析失敗：印「FAIL」與「<檔名>: YAML does not parse: <錯誤與行列>」）：照訊息修本週新檔。
+#    結束碼 2＝檢查跑不起來，stderr 印「ERROR (exit 2): <檔名>: ...」：指定的章節檔不存在（路徑打錯）、本週新檔是空的或沒有 meta、
+#    讀每日 yml 或 topics.yml 失敗（訊息帶檔名，例如 daily/en/beginner/vocab.yml 解析失敗）。前兩種先確認路徑與檔案真的寫進去了；
+#    第三種不是本週的檔，不要改每日 yml 或 topics.yml，停下來回報輸出，不推。
 
 # 2. 全部單元／整合測試（一定要加 NODE_OPTIONS，否則 localStorage 相關測試會大量失敗）
 NODE_OPTIONS=--no-experimental-webstorage npx vitest run
 #    要看到：Tests  NNN passed (NNN)，沒有 failed
+#    chapterTopics.spec.js 或 checkDaily.spec.js 因為「不是本週新檔」的檔案變紅（舊章節、每日 yml）：
+#    不要改舊章節或每日 yml，停下來回報失敗的測試名稱與輸出，不推。
 
-# 3. 正式 build
+# 3. 每日練習的檢查（只讀每日練習的檔案，新章節不會讓它變紅；紅了代表有人改了每日 yml）
+npm run check:daily
+#    要看到：OK daily en、OK daily zh/beginner patterns、OK daily zh/beginner vocab
+#    輸出裡的 WARN／EXEMPT 是現有內容的提醒（長度、翻譯腔候選、已登記的豁免），不影響結束碼；
+#    不要為了消警告去改每日 yml（那不是本週的範圍）。
+#    結束碼 1（內容有錯）或 2（參數／工具錯、缺檔、每日 yml 解析失敗）：不要自己修每日 yml，照下面小工具那段的做法停下來、
+#    在通知裡寫明哪個指令紅了與輸出，不推。第 1 步的 check-chapter 紅了且改本週新檔也修不好，同樣不推。
+
+# 4. 正式 build（英文版、華語版都建：deploy.yml 華語版建不起來英文版也發佈不了），再查離線快取的檔案大小
 npm run build
-#    要看到：✓ built in ...
+VITE_EDITION=zh npm run build
+npm run check:build-size
+#    要看到：兩次 ✓ built in ...，最後 OK: every precached file is at most 1.60 MiB
+#    兩版都要建好：只有 dist/ 或只有 dist-zh/ 時它會 FAIL（結束碼 2）。--allow-one 只給人手動單建一版時用，排程不要加
+#    check:build-size FAIL（結束碼 1，有檔案超過門檻）：不要改門檻、不要改 vite.config.js，
+#    停下來回報輸出裡 FAIL 的檔名與大小，不推。
+#    結束碼 2（檢查跑不起來：缺一版、dist 沒有 index.html 或沒有要快取的檔、讀檔錯誤）：先往上看兩次 build
+#    是不是都印了 ✓ built in ...；有一次失敗就照 build 的錯誤修本週新檔，兩次都重建再跑一次。不要加 --allow-one 繞過。
+#    重建後仍是 2，停下來回報輸出，不推。
 ```
 
-（`check-chapter.mjs` 對舊章節會報 icon／emoji／cloze 的錯，那是舊規則，只對新檔案跑。）
+（`check-chapter.mjs` 對舊章節會報 icon／emoji／cloze 的錯，撞字檢查（`word.en` 跟每日練習相同）對舊章節也會報錯，那是舊規則或舊內容，一樣只對新檔案跑。）
 
-（vitest 若只有 `widgetData.spec.js` 的「matches the committed widget-data.json」失敗，原因是有人改了 `src/data/daily/en/` 的 yml 卻沒重新產生鎖定畫面小工具的資料，跟本週章節無關。不要自己修小工具相關檔案：停下來，在通知裡寫明這個原因，由人跑 `npm run widget:data` 並重新上傳 TestFlight。）
+（vitest 若只有 `widgetData.spec.js` 的「matches the committed widget-data.json」或斷詞存檔那一組失敗，原因是有人改了 `src/data/daily/en/` 的 yml 卻沒重新產生鎖定畫面小工具的資料，跟本週章節無關。斷詞結果已存檔（`frontend/scripts/widget-segments.json`），升級 Node 不會再讓同步測試紅；紅了代表真的有人改了每日 yml 沒重跑。不要自己修小工具相關檔案：停下來，在通知裡寫明這個原因，由人跑 `npm run widget:data`、在 Mac 跑 render 檢查鎖定畫面排除名單（`frontend/src/data/daily/README.md`），再重新上傳 TestFlight。改初級／中級句型或中文時也一樣：名單過期 render 會 exit 1；名單裡的 id 被改名或刪掉時，整個 `widgetData.spec.js` 在載入階段就失敗。）
 
 建議再做一次畫面檢查（手機寬度不能有水平捲動）：
 
@@ -169,7 +197,7 @@ EOF
 
 ## 8. 回報
 
-附上：新檔路徑、words／對話／cloze 數量、三個驗證指令的輸出最後幾行、截圖路徑、commit SHA 與 push 到哪些分支（或為什麼沒 push）、路線圖剩下幾週。
+附上：新檔路徑、words／對話／cloze 數量、第 5 節每個指令（check-chapter、vitest、`npm run check:daily`、`npm run build`、`VITE_EDITION=zh npm run build`、`npm run check:build-size`）的輸出最後幾行、截圖路徑、commit SHA 與 push 到哪些分支（或為什麼沒 push）、路線圖剩下幾週。
 
 ---
 
@@ -189,3 +217,22 @@ EOF
 - [ ] Week 19 開會時插話與拉回主題（meetings：Sorry to interrupt / Can I add something? / Let's get back to… / Let's take this offline / Can we park that?）
 - [ ] Week 20 會後確認與追蹤（following up：Just to recap… / Action items / Who's taking care of…? / I'll send a summary / Let me confirm…）
 - [ ] Week 21 出錯時道歉與補救（handling mistakes：That's on me / I should have… / Here's how I'll fix it / It won't happen again / Thanks for catching that）
+- [ ] Week 22 跟客戶報價（quoting a price：Our quote covers… / The price is based on… / That's the best we can do / We can offer … off if… / This quote is valid until…）
+- [ ] Week 23 跟廠商催進度（chasing a supplier：I'm writing about our order… / Do you have an update on…? / We need this by… / Is anything holding it up? / Can you give us a firm date?）（開頭不用 Just checking in on… 或 Just following up on…：追蹤的說法已經教過，第 10 章的 follow up 與每日練習中級的 follow up on（follow-up-on））
+- [ ] Week 24 回覆客訴（handling complaints：I understand your frustration / Thank you for letting us know / We're on it / We'll make it right / To make up for it, we'd like to…）（別重用第 5 章店員的回覆 "I'm sorry to hear that"：第 5 章對話已用過兩次）
+- [ ] Week 25 訂位與改期（生活；restaurant bookings：I'd like to book a table for… / Could we move our reservation to…? / Do you have anything around…? / It's under the name… / We're running late）
+- [ ] Week 26 績效面談（performance reviews：One thing I'm proud of is… / An area I want to grow in is… / What do you see as my next step? / What would it take to…? / I'd welcome more feedback on…）
+- [ ] Week 27 談加薪與升遷（asking for a raise：I wanted to discuss my compensation / Over the past year, I've… / The market rate for this role is… / Is there room to adjust…? / What's the timeline for a decision?）
+- [ ] Week 28 比較兩個方案（comparing options：On the one hand… on the other hand… / The main difference is… / It's cheaper, but… / The deciding factor is… / Either way, we'll need to…）
+- [ ] Week 29 退換貨（生活；returns & exchanges：I'd like to return this / Can I exchange it for a different size? / It doesn't fit / I have the receipt / Can I get store credit?）
+- [ ] Week 30 跟同事聊一則產業新聞（talking about industry news：Have you seen the news about…? / According to… / Apparently, … / What do you make of…? / It's been all over the news）
+- [ ] Week 31 向國外軟體廠商開客服單（opening a support ticket：I'm writing to report… / Steps to reproduce: … / The error message says… / Could you escalate this? / Our ticket number is…）（用寫的開單，不是打電話；別重用第 17 章說明問題的片語，尤其 it's affecting、the impact is、the issue seems to be、we've tried、it keeps happening）
+- [ ] Week 32 公司軟體的方案與帳單（plans & billing with a vendor：We'd like to downgrade our plan / We were charged after we canceled / Are we eligible for a refund? / The free trial ends on… / How do we turn off auto-renew?）（跟廠商的帳務窗口開會或寫信談，不寫成客服電話）
+- [ ] Week 33 改機票與轉機（生活；changing flights：I need to change my flight / Is there a change fee? / What's the next available flight? / I missed my connection / Could I get an aisle seat?）
+- [ ] Week 34 向客戶提案（pitching to a client：What we're proposing is… / This will save you… / The key benefit is… / Here's how it works / Does that address your concern?）
+- [ ] Week 35 跨時區合作（working across time zones：What time works on your end? / I'll be offline after… / Let's handle this async / first thing in your morning / Our hours overlap from… to…）
+- [ ] Week 36 帶新同事上手（onboarding a teammate：Welcome aboard / Feel free to ask me anything / The way we do … here is… / Let me show you around / … is the person to ask about…）
+- [ ] Week 37 租車（生活；renting a car：I'm here to pick up a car / Does that include insurance? / Does it come with unlimited mileage? / Where should I return it? / Do I need to return it with a full tank?）
+- [ ] Week 38 宣布改變（announcing a change：We've decided to… / Starting next week, … / Here's the thinking behind it / What this means for you is… / If you have any concerns, …）
+- [ ] Week 39 委婉拒絕（saying no at work：I'd love to, but… / My plate is full right now / Can we revisit this next month? / I'll have to pass this time / I can help with … instead）（別重用第 16 章的協調句：would it work if、the earliest I can do is、if we push it to、split it into phases、what's flexible here、I'm at capacity、I can take that on；也別用 what if I／what if we：第 14 章與每日練習已教過）
+- [ ] Week 40 感謝與表揚同事（recognizing teammates：I'm grateful for… / Thanks for going the extra mile / You made a big difference / I couldn't have done it without you / Shout-out to … for…）

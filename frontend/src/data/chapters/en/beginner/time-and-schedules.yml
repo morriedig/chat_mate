@@ -12,6 +12,7 @@ meta:
   icon: "⏰"
   order: 6
   level: beginner
+  topics: [time-plans]
 
 words:
   # Day 1: Core Nouns (Time Units)
