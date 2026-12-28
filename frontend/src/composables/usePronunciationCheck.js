@@ -1,5 +1,5 @@
 import { ref, getCurrentInstance, onBeforeUnmount } from 'vue'
-import { isSTTAvailable, listenOnce, stopListening as stopSTT } from '../utils/stt'
+import { isSTTAvailable, isInterrupted, listenOnce, stopListening as stopSTT } from '../utils/stt'
 
 // One word or phrase: end the turn sooner than a full answer
 const PAUSE_MS = 1500
@@ -58,7 +58,7 @@ export function usePronunciationCheck() {
       // A stopped or replaced check ends quietly, like an aborted recognition
       if (!isCurrent()) return { transcript: '', score: 0 }
       // The app went to the background: no score from half a word, and no error either
-      if (error?.message === 'interrupted') return { transcript: '', score: 0 }
+      if (isInterrupted(error)) return { transcript: '', score: 0 }
       throw error
     } finally {
       if (myCheck === id) isListening.value = false

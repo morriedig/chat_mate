@@ -6,7 +6,8 @@ let available = true
 let pending = null
 const listenOnce = vi.fn(() => new Promise((resolve, reject) => { pending = { resolve, reject } }))
 const stopListening = vi.fn()
-vi.mock('../../utils/stt', () => ({
+vi.mock('../../utils/stt', async () => ({
+  isInterrupted: (await import('../helpers/webSpeech')).isInterrupted,
   isSTTAvailable: () => available,
   listenOnce: (...args) => listenOnce(...args),
   stopListening: (...args) => stopListening(...args),

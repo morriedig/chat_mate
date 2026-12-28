@@ -37,11 +37,18 @@ let nativeStopping = null
 // The plugin resolves stop() within ~2s (final result or its own fallback); never wait longer than this
 export const NATIVE_STOP_TIMEOUT_MS = 3000
 
+const INTERRUPTED = 'interrupted'
+
 // The app went to the background: not a finished utterance. error.heard is what was heard so far.
 function interruptedError(heard = '') {
-  const error = new Error('interrupted')
+  const error = new Error(INTERRUPTED)
   error.heard = heard
   return error
+}
+
+/** Whether a listenOnce rejection means "the app went to the background" (error.heard = what was heard) */
+export function isInterrupted(error) {
+  return error?.message === INTERRUPTED
 }
 
 function stopNative() {
@@ -205,6 +212,7 @@ function listenWeb({ language, onInterim, pauseMs, maxMs }) {
     recognition.continuous = true
 
     let finalText = ''
+    let lastInterim = ''
     let failed = false
     let interrupted = false
     let ended = false
@@ -223,6 +231,7 @@ function listenWeb({ language, onInterim, pauseMs, maxMs }) {
           interim += event.results[i][0].transcript
         }
       }
+      lastInterim = interim
       onInterim?.((finalText + interim).trim())
       timers.heard()
     }
@@ -240,7 +249,7 @@ function listenWeb({ language, onInterim, pauseMs, maxMs }) {
       timers.clear()
       if (current?.recognition === recognition) current = null
       if (failed) return
-      if (interrupted) reject(interruptedError(finalText.trim()))
+      if (interrupted) reject(interruptedError((finalText + lastInterim).trim()))
       else resolve(finalText.trim())
     }
 

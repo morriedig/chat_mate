@@ -1,7 +1,7 @@
 <script setup>
 import { ref, computed, onBeforeUnmount } from 'vue'
 import { useI18n } from 'vue-i18n'
-import { listenOnce, stopListening, isSTTAvailable } from '../../utils/stt'
+import { listenOnce, stopListening, isSTTAvailable, isInterrupted } from '../../utils/stt'
 import { playTTS } from '../../utils/tts'
 import { usesPattern } from '../../composables/useSentenceCheck'
 import { countAnswerUnits } from '../../composables/useDailyPractice'
@@ -52,7 +52,7 @@ async function speakNow() {
     }
   } catch (e) {
     // The app went to the background: the half sentence is not an answer, and the mic did not fail
-    if (e.message === 'interrupted') return
+    if (isInterrupted(e)) return
     micMessage.value = e.message === 'not-allowed' ? t('voiceChat.micBlocked') : t('dailyPractice.speak.micFailed')
     inputMode.value = 'text'
   } finally {

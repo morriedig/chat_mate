@@ -10,7 +10,8 @@ const listenOnce = vi.fn((options) => new Promise((resolve, reject) => {
   listens.push({ options, resolve, reject })
 }))
 const stopListening = vi.fn()
-vi.mock('../../utils/stt', () => ({
+vi.mock('../../utils/stt', async () => ({
+  isInterrupted: (await import('../helpers/webSpeech')).isInterrupted,
   isSTTAvailable: () => true,
   listenOnce: (...args) => listenOnce(...args),
   stopListening: (...args) => stopListening(...args),

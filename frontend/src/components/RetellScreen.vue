@@ -5,7 +5,7 @@ import { useRouter } from 'vue-router'
 import { useMotherTongue } from '../composables/useMotherTongue'
 import { useDailyGoal } from '../composables/useDailyGoal'
 import { useRetell, getRetellTopic, countWords, wordsPerMinute, PLAN_SECONDS, ROUND_SECONDS } from '../composables/useRetell'
-import { listenOnce, stopListening, isSTTAvailable } from '../utils/stt'
+import { listenOnce, stopListening, isSTTAvailable, isInterrupted } from '../utils/stt'
 import CmAppBar from './ui/CmAppBar.vue'
 import CmButton from './ui/CmButton.vue'
 import CmProgress from './ui/CmProgress.vue'
@@ -81,7 +81,7 @@ async function listenLoop() {
       interim.value = ''
     } catch (e) {
       // The app went to the background: keep what was heard, and do not listen again there
-      if (e.message === 'interrupted') {
+      if (isInterrupted(e)) {
         if (e.heard) transcript.value = [transcript.value, e.heard].filter(Boolean).join(' ')
         interim.value = ''
         break
@@ -91,6 +91,12 @@ async function listenLoop() {
     }
   }
   listening.value = false
+}
+
+// Back from the background (the listen was interrupted) with the round still running: listen again for the time left
+function resumeListening() {
+  if (!roundActive || listening.value) return
+  listenLoop()
 }
 
 function startRound() {
@@ -147,7 +153,18 @@ function handleBack() {
   router.push('/')
 }
 
+// Back from the background: timers may have stood still there while the clock ran on, so match the countdown
+// to the real time left (the round ends now if it is up). Keeps "keep talking" from showing with no time left
+function onVisibilityChange() {
+  if (document.visibilityState !== 'visible' || !roundActive) return
+  const left = Math.ceil((roundLimit.value * 1000 - (Date.now() - roundStartedAt)) / 1000)
+  if (left <= 0) finishRound()
+  else if (left < secondsLeft.value) secondsLeft.value = left
+}
+document.addEventListener('visibilitychange', onVisibilityChange)
+
 onBeforeUnmount(() => {
+  document.removeEventListener('visibilitychange', onVisibilityChange)
   roundActive = false
   clearInterval(ticker)
   stopListening()
@@ -249,6 +266,7 @@ onBeforeUnmount(() => {
                 <span class="size-2 shrink-0 rounded-full" :class="listening ? 'bg-error' : 'bg-ink-muted'" aria-hidden="true"></span>
                 {{ listening ? t('retell.listening') : t('retell.paused') }}
               </p>
+              <CmButton v-if="!listening && secondsLeft > 1" variant="secondary" block class="resume-listen" @click="resumeListening">{{ t('retell.resume') }}</CmButton>
             </template>
             <template v-else>
               <p v-if="micError" class="flex items-start gap-1.5 rounded-[10px] bg-warning-soft px-3 py-2 text-caption text-warning" role="alert">

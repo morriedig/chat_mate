@@ -875,6 +875,7 @@
     }
   },
   "voiceChat": {
+    "replay": "もう一度",
     "stillThinking": "まだ考え中",
     "takeYourTime": "ゆっくりでいいよ、聞いてるよ",
     "pauseLength": "{sec}秒の間で送信",
@@ -882,6 +883,7 @@
     "speaking": "{name}が話しています",
     "thinking": "{name}が返信中",
     "listening": "あなたの番",
+    "friendReplied": "{name}が返信しました。「{replay}」をタップして聞いてください。",
     "listenFirst": "まず聞いてから文字を見る"
   },
   "rescue": {
@@ -954,6 +956,7 @@
     "speakNow": "話してみよう…",
     "listening": "聞いています",
     "paused": "一時停止中",
+    "resume": "続けて話す",
     "typePlaceholder": "話す内容を入力",
     "done": "話し終えた",
     "micFailed": "音声入力が止まりました。入力で続けよう。",

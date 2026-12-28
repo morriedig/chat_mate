@@ -18,7 +18,8 @@ vi.mock('../../utils/tts', () => ({
 }))
 // Speech recognition is off unless a scenario turns it on (listening states with a live transcript)
 const stt = vi.hoisted(() => ({ available: false, listenOnce: null }))
-vi.mock('../../utils/stt', () => ({
+vi.mock('../../utils/stt', async () => ({
+  isInterrupted: (await import('../helpers/webSpeech')).isInterrupted,
   isSTTAvailable: () => stt.available,
   listenOnce: (...args) => stt.listenOnce?.(...args) ?? new Promise(() => {}),
   stopListening: vi.fn(),

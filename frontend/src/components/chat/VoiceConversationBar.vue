@@ -2,7 +2,7 @@
 import { ref, watch, onBeforeUnmount } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { playTTS, stopTTS, isTTSAvailable } from '../../utils/tts'
-import { listenOnce, stopListening, extendListening, isSTTAvailable } from '../../utils/stt'
+import { listenOnce, stopListening, extendListening, isSTTAvailable, isInterrupted } from '../../utils/stt'
 import { useVoiceSettings } from '../../composables/useVoiceSettings'
 import SpeechRescue from './SpeechRescue.vue'
 import { TARGET_LANG_TAG } from '../../edition'
@@ -57,6 +57,8 @@ let pausedForRescue = false
 // The app went to the background (the page turned hidden): the loop is over until the user taps again. Coming back does not resume it, and a
 // reply that arrives meanwhile is not spoken
 let interrupted = false
+// A reply arrived while interrupted (background since the user last spoke): never read out, announced instead (onVisible)
+let replyMissed = false
 
 // "I'm still thinking": hold the turn open a little longer
 function stillThinking() {
@@ -109,7 +111,7 @@ async function listen() {
   } catch (e) {
     status.value = 'idle'
     // The app went to the background (stt.js stopped the listen): not a mic failure, and the half sentence is not an answer
-    if (e.message === 'interrupted') {
+    if (isInterrupted(e)) {
       heard.value = ''
       return
     }
@@ -119,6 +121,8 @@ async function listen() {
 
 // One turn: the friend speaks, then it's the user's turn to answer
 async function friendTurn() {
+  replyMissed = false
+  notice.value = ''
   await speak(props.lastReply)
   if (!stopped && !pausedForRescue && !interrupted) await listen()
 }
@@ -137,6 +141,7 @@ function handleMic() {
     stopTTS()
   } else if (status.value !== 'thinking') {
     interrupted = false
+    replyMissed = false
     listen()
   }
 }
@@ -144,6 +149,7 @@ function handleMic() {
 // "I'm stuck": stop talking and listening, then open the hint sheet
 function openRescue() {
   pausedForRescue = true
+  replyMissed = false
   stopTTS()
   stopListening()
   if (status.value !== 'thinking') status.value = 'idle'
@@ -168,8 +174,12 @@ function exit() {
   emit('exit')
 }
 
-// To the background: stop talking now and start no turn there
+// Back to the foreground: announce a reply missed while away. To the background: stop talking now and start no turn there
 function onVisibilityChange() {
+  if (document.visibilityState === 'visible') {
+    onVisible()
+    return
+  }
   if (document.visibilityState !== 'hidden') return
   // stt.js stops the listening itself; this only settles the bar's own state
   interrupted = true
@@ -178,15 +188,30 @@ function onVisibilityChange() {
   if (status.value !== 'ready' && status.value !== 'thinking') status.value = 'idle'
   notice.value = ''
 }
+// If a reply arrived since the app went away (replyMissed), say so instead of reading it out.
+// Called on the way back to the foreground, and when such a reply lands with the app already back
+function onVisible() {
+  if (!replyMissed) return
+  if (status.value === 'thinking') status.value = 'idle'
+  notice.value = t('voiceChat.friendReplied', { name: props.friendName, replay: t('voiceChat.replay') })
+}
 document.addEventListener('visibilitychange', onVisibilityChange)
 
+// A new reply: read it out and listen, unless the app was in the background since the user last spoke.
+// Then it is never read out (replyMissed); if the app is already back in the foreground, say so now.
 watch(() => props.lastReply, (reply, previous) => {
-  if (reply && reply !== previous && status.value !== 'ready' && !stopped && !interrupted) friendTurn()
+  if (!reply || reply === previous || status.value === 'ready' || stopped) return
+  if (!interrupted) {
+    friendTurn()
+    return
+  }
+  replyMissed = true
+  if (document.visibilityState === 'visible') onVisible()
 })
 
 watch(() => props.isLoading, (loading) => {
   if (loading && status.value !== 'ready') status.value = 'thinking'
-  // The reply came while the app was in the background: it is not read out, the bar waits for a tap
+  // The reply came while the app was away: it is not read out; the bar waits for a tap (with the friend-replied notice)
   if (!loading && interrupted && status.value === 'thinking') status.value = 'idle'
 })
 

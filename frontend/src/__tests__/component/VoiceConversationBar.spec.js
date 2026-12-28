@@ -5,7 +5,7 @@ import ChatMessage from '../../components/chat/ChatMessage.vue'
 import { setVisibility, resetVisibility } from '../helpers/visibility'
 
 vi.mock('vue-i18n', () => ({
-  useI18n: () => ({ t: (key) => key })
+  useI18n: () => ({ t: (key, params) => (params ? `${key} ${JSON.stringify(params)}` : key) })
 }))
 
 const playTTS = vi.fn(() => Promise.resolve())
@@ -20,7 +20,8 @@ const listenOnce = vi.fn(() => Promise.resolve(nextHeard))
 const extendListening = vi.fn(() => true)
 const stopListening = vi.fn()
 const stopTTS = vi.fn()
-vi.mock('../../utils/stt', () => ({
+vi.mock('../../utils/stt', async () => ({
+  isInterrupted: (await import('../helpers/webSpeech')).isInterrupted,
   listenOnce: (...args) => listenOnce(...args),
   stopListening: (...args) => stopListening(...args),
   extendListening: (...args) => extendListening(...args),
@@ -151,6 +152,143 @@ describe('VoiceConversationBar in the background', () => {
     await wrapper.find('button.voice-mic').trigger('click')
     await flushPromises()
     expect(listenOnce).toHaveBeenCalledTimes(2)
+  })
+
+  it('tells the user the friend replied when they come back, and replay reads that reply out', async () => {
+    const wrapper = mount(VoiceConversationBar, { props: { lastReply: 'Hi!', friendName: 'Emma' } })
+    await wrapper.find('button.voice-start').trigger('click')
+    await flushPromises()
+
+    setVisibility('hidden')
+    await wrapper.setProps({ lastReply: 'Why is that?' })
+    await flushPromises()
+    // Nothing is said in the background, and no notice is shown there yet
+    expect(playTTS).toHaveBeenCalledTimes(1)
+
+    setVisibility('visible')
+    await flushPromises()
+    expect(wrapper.find('.voice-status').text()).toContain('voiceChat.friendReplied')
+    expect(wrapper.find('.voice-status').text()).toContain('Emma')
+    expect(wrapper.find('.voice-status').text()).toContain('"replay":"voiceChat.replay"')
+
+    await wrapper.find('button.voice-replay').trigger('click')
+    await flushPromises()
+    expect(playTTS).toHaveBeenLastCalledWith('Why is that?', 'en', 'normal')
+    expect(wrapper.find('.voice-status').text()).not.toContain('voiceChat.friendReplied')
+  })
+
+  it('shows the friend-replied notice when the reply arrives after the user left while it was thinking, and clears it on the mic', async () => {
+    nextHeard = 'I like it.'
+    const wrapper = mount(VoiceConversationBar, { props: { lastReply: 'Hi!', friendName: 'Emma' } })
+    await wrapper.find('button.voice-start').trigger('click')
+    await flushPromises()
+    await wrapper.setProps({ isLoading: true })
+
+    setVisibility('hidden')
+    await wrapper.setProps({ isLoading: false, lastReply: 'Why is that?' })
+    await flushPromises()
+    setVisibility('visible')
+    await flushPromises()
+    expect(wrapper.find('.voice-status').text()).toContain('voiceChat.friendReplied')
+
+    await wrapper.find('button.voice-mic').trigger('click')
+    await flushPromises()
+    expect(wrapper.find('.voice-status').text()).not.toContain('voiceChat.friendReplied')
+    expect(listenOnce).toHaveBeenCalledTimes(2)
+  })
+
+  it('shows the friend-replied notice at once when the reply arrives in the foreground after a background trip while thinking, without reading it out', async () => {
+    nextHeard = 'I like it.'
+    const wrapper = mount(VoiceConversationBar, { props: { lastReply: 'Hi!', friendName: 'Emma' } })
+    await wrapper.find('button.voice-start').trigger('click')
+    await flushPromises()
+    await wrapper.setProps({ isLoading: true })
+
+    setVisibility('hidden')
+    await flushPromises()
+    setVisibility('visible')
+    await flushPromises()
+    expect(playTTS).toHaveBeenCalledTimes(1)
+
+    await wrapper.setProps({ isLoading: false, lastReply: 'Why is that?' })
+    await flushPromises()
+    expect(wrapper.find('.voice-status').text()).toContain('voiceChat.friendReplied')
+    expect(wrapper.find('.voice-status').text()).not.toContain('voiceChat.tapToTalk')
+    expect(wrapper.find('button.voice-replay').attributes('disabled')).toBeUndefined()
+    expect(playTTS).toHaveBeenCalledTimes(1)
+    expect(listenOnce).toHaveBeenCalledTimes(1)
+  })
+
+  it('clears the friend-replied notice when the rescue panel opens', async () => {
+    const wrapper = mount(VoiceConversationBar, {
+      props: { lastReply: 'Hi!', friendName: 'Emma', rescueContext: { title: 'x', goal: 'y' } },
+    })
+    await wrapper.find('button.voice-start').trigger('click')
+    await flushPromises()
+    setVisibility('hidden')
+    await wrapper.setProps({ lastReply: 'Why is that?' })
+    setVisibility('visible')
+    await flushPromises()
+    expect(wrapper.find('.voice-status').text()).toContain('voiceChat.friendReplied')
+
+    await wrapper.find('button.rescue-trigger').trigger('click')
+    await flushPromises()
+    expect(wrapper.find('.voice-status').text()).not.toContain('voiceChat.friendReplied')
+    setVisibility('hidden')
+    setVisibility('visible')
+    await flushPromises()
+    expect(wrapper.find('.voice-status').text()).not.toContain('voiceChat.friendReplied')
+  })
+
+  it('does not bring the friend-replied notice back after the mic starts a new turn and the user leaves and returns', async () => {
+    const wrapper = mount(VoiceConversationBar, { props: { lastReply: 'Hi!', friendName: 'Emma' } })
+    await wrapper.find('button.voice-start').trigger('click')
+    await flushPromises()
+    setVisibility('hidden')
+    await wrapper.setProps({ lastReply: 'Why is that?' })
+    setVisibility('visible')
+    await flushPromises()
+    expect(wrapper.find('.voice-status').text()).toContain('voiceChat.friendReplied')
+
+    listenOnce.mockImplementationOnce(() => new Promise(() => {}))
+    await wrapper.find('button.voice-mic').trigger('click')
+    await flushPromises()
+    setVisibility('hidden')
+    setVisibility('visible')
+    await flushPromises()
+    expect(wrapper.find('.voice-status').text()).not.toContain('voiceChat.friendReplied')
+  })
+
+  it('keeps the plain prompt when no reply came while in the background', async () => {
+    const wrapper = mount(VoiceConversationBar, { props: { lastReply: 'Hi!', friendName: 'Emma' } })
+    await wrapper.find('button.voice-start').trigger('click')
+    await flushPromises()
+
+    setVisibility('hidden')
+    await flushPromises()
+    setVisibility('visible')
+    await flushPromises()
+    expect(wrapper.find('.voice-status').text()).not.toContain('voiceChat.friendReplied')
+    expect(wrapper.find('.voice-status').text()).toContain('voiceChat.tapToTalk')
+  })
+
+  it('does not bring the friend-replied notice back after a replay when the user leaves and returns again', async () => {
+    const wrapper = mount(VoiceConversationBar, { props: { lastReply: 'Hi!', friendName: 'Emma' } })
+    await wrapper.find('button.voice-start').trigger('click')
+    await flushPromises()
+    setVisibility('hidden')
+    await wrapper.setProps({ lastReply: 'Why is that?' })
+    setVisibility('visible')
+    await flushPromises()
+    expect(wrapper.find('.voice-status').text()).toContain('voiceChat.friendReplied')
+
+    // Already seen: going away and back again with nothing new does not bring it back after a replay
+    await wrapper.find('button.voice-replay').trigger('click')
+    await flushPromises()
+    setVisibility('hidden')
+    setVisibility('visible')
+    await flushPromises()
+    expect(wrapper.find('.voice-status').text()).not.toContain('voiceChat.friendReplied')
   })
 
   it('stops speaking when the app goes to the background and does not go on to listen', async () => {

@@ -11,7 +11,7 @@ vi.mock('../../utils/tts', () => ({
   isTTSAvailable: () => true,
   splitTextForHighlight: text => text.split(' '),
 }))
-vi.mock('../../utils/stt', () => ({ isSTTAvailable: () => false, listenOnce: vi.fn(), stopListening: vi.fn() }))
+vi.mock('../../utils/stt', async () => ({ isInterrupted: (await import('../helpers/webSpeech')).isInterrupted, isSTTAvailable: () => false, listenOnce: vi.fn(), stopListening: vi.fn() }))
 vi.mock('../../composables/useLearningProgress', () => ({
   useLearningProgress: () => ({ markConversationCompleted: vi.fn(), markQuizCompleted: vi.fn() }),
 }))

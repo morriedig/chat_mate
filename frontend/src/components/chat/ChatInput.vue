@@ -2,7 +2,7 @@
 import { ref, watch, nextTick, onBeforeUnmount } from 'vue'
 import { useI18n } from 'vue-i18n'
 import SpeechRescue from './SpeechRescue.vue'
-import { isSTTAvailable, listenOnce, stopListening } from '../../utils/stt'
+import { isSTTAvailable, isInterrupted, listenOnce, stopListening } from '../../utils/stt'
 import { TARGET_LANG_TAG } from '../../edition'
 
 const { t } = useI18n()
@@ -108,7 +108,7 @@ async function startSpeech() {
     if (isCurrent()) write(heard)
   } catch (error) {
     // 'interrupted' (the app went to the background): the words heard stay in the field, nothing to report
-    if (isCurrent() && error?.message !== 'interrupted') console.error('Speech recognition error:', error?.message)
+    if (isCurrent() && !isInterrupted(error)) console.error('Speech recognition error:', error?.message)
   } finally {
     if (isCurrent()) isListening.value = false
   }

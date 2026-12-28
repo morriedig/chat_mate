@@ -1,48 +1,14 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
 import { setVisibility, resetVisibility } from '../helpers/visibility'
+import { FakeRecognition, installFakeRecognition, removeFakeRecognition, importFreshStt } from '../helpers/webSpeech'
 
 const mocks = vi.hoisted(() => ({ native: false, plugin: {} }))
 vi.mock('@capacitor/core', () => ({ Capacitor: { isNativePlatform: () => mocks.native } }))
 vi.mock('@capgo/capacitor-speech-recognition', () => ({ SpeechRecognition: mocks.plugin }))
 
-// Minimal Web Speech API stand-in: tests drive results and the end event by hand
-class FakeRecognition {
-  constructor() {
-    FakeRecognition.last = this
-    this.stopped = false
-  }
-  start() {}
-  stop() {
-    if (this.stopped) return
-    this.stopped = true
-    this.onend?.()
-  }
-  say(text) {
-    this.onresult?.({ resultIndex: 0, results: [Object.assign([{ transcript: text }], { isFinal: true })] })
-  }
-}
-
-// Each load of the module adds its own visibilitychange listener: take the earlier ones off, so a listen an earlier test left running is not stopped by this test's event
-let loadedHandlers = []
-async function importStt() {
-  loadedHandlers.forEach(handler => document.removeEventListener('visibilitychange', handler))
-  loadedHandlers = []
-  vi.resetModules()
-  const original = document.addEventListener
-  const spy = vi.spyOn(document, 'addEventListener').mockImplementation(function (type, handler, options) {
-    if (type === 'visibilitychange') loadedHandlers.push(handler)
-    return original.call(this, type, handler, options)
-  })
-  try {
-    return await import('../../utils/stt')
-  } finally {
-    spy.mockRestore()
-  }
-}
-
 async function loadStt() {
-  window.webkitSpeechRecognition = FakeRecognition
-  return importStt()
+  installFakeRecognition()
+  return importFreshStt()
 }
 
 describe('stt (web)', () => {
@@ -52,7 +18,7 @@ describe('stt (web)', () => {
   })
   afterEach(() => {
     vi.useRealTimers()
-    delete window.webkitSpeechRecognition
+    removeFakeRecognition()
   })
 
   it('ends the turn after the chosen pause following speech', async () => {
@@ -122,6 +88,45 @@ describe('stt (web)', () => {
     const error = await outcome
     expect(error.message).toBe('interrupted')
     expect(error.heard).toBe('Half a sentence')
+  })
+
+  it('keeps the last unfinished words in what was heard when the page goes to the background', async () => {
+    const { listenOnce } = await loadStt()
+    const outcome = listenOnce({ pauseMs: 2500 }).then(() => 'resolved', error => error)
+    FakeRecognition.last.say('I think ')
+    FakeRecognition.last.sayInterim('it is better')
+
+    setVisibility('hidden')
+    const error = await outcome
+    expect(error.message).toBe('interrupted')
+    expect(error.heard).toBe('I think it is better')
+  })
+
+  it('keeps interim words when nothing was final yet', async () => {
+    const { listenOnce } = await loadStt()
+    const outcome = listenOnce({ pauseMs: 2500 }).then(() => 'resolved', error => error)
+    FakeRecognition.last.sayInterim('  half a sentence ')
+
+    setVisibility('hidden')
+    expect((await outcome).heard).toBe('half a sentence')
+  })
+
+  it('does not add the unfinished words to a normal finish', async () => {
+    const { listenOnce } = await loadStt()
+    const result = listenOnce({ pauseMs: 100 })
+    FakeRecognition.last.say('Done ')
+    FakeRecognition.last.sayInterim('maybe')
+    FakeRecognition.last.say('Done')
+    vi.advanceTimersByTime(200)
+    expect(await result).toBe('Done Done')
+  })
+
+  it('isInterrupted tells an interruption from other errors', async () => {
+    const { isInterrupted } = await loadStt()
+    expect(isInterrupted(new Error('interrupted'))).toBe(true)
+    expect(isInterrupted(new Error('not-allowed'))).toBe(false)
+    expect(isInterrupted(undefined)).toBe(false)
+    expect(isInterrupted(null)).toBe(false)
   })
 
   it('does not start listening while the page is in the background', async () => {
@@ -203,7 +208,7 @@ describe('stt (native)', () => {
   })
 
   async function loadNativeStt() {
-    return importStt()
+    return importFreshStt()
   }
 
   it('finishes the running listen before starting a new one', async () => {

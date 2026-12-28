@@ -27,7 +27,8 @@ vi.mock('../../composables/useSpeechRescue', async () => {
 
 let resolveListen = null
 const stopListening = vi.fn(() => resolveListen?.(''))
-vi.mock('../../utils/stt', () => ({
+vi.mock('../../utils/stt', async () => ({
+  isInterrupted: (await import('../helpers/webSpeech')).isInterrupted,
   listenOnce: vi.fn(() => new Promise(resolve => { resolveListen = resolve })),
   stopListening: (...args) => stopListening(...args),
   extendListening: vi.fn(() => true),

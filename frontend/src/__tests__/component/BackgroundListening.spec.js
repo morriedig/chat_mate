@@ -3,6 +3,7 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
 import { mount, flushPromises } from '@vue/test-utils'
 import { setVisibility, resetVisibility } from '../helpers/visibility'
+import { FakeRecognition, installFakeRecognition, removeFakeRecognition, importFreshStt } from '../helpers/webSpeech'
 
 vi.mock('vue-i18n', () => ({ useI18n: () => ({ t: (key, params) => (params ? `${key} ${JSON.stringify(params)}` : key) }) }))
 vi.mock('vue-router', () => ({ useRouter: () => ({ push: vi.fn() }) }))
@@ -12,55 +13,22 @@ vi.mock('../../utils/tts', () => ({ playTTS: vi.fn(), stopTTS: vi.fn(), isTTSAva
 vi.mock('@capacitor/core', () => ({ Capacitor: { isNativePlatform: () => false } }))
 vi.mock('@capgo/capacitor-speech-recognition', () => ({ SpeechRecognition: {} }))
 
-class FakeRecognition {
-  static count = 0
-  static last = null
-  constructor() {
-    FakeRecognition.count++
-    FakeRecognition.last = this
-    this.stopped = false
-  }
-  start() {}
-  stop() {
-    if (this.stopped) return
-    this.stopped = true
-    this.onend?.()
-  }
-  say(text) {
-    this.onresult?.({ resultIndex: 0, results: [Object.assign([{ transcript: text }], { isFinal: true })] })
-  }
-}
-
 let RetellScreen
 let CoreSpeakingCard
-let loadedHandlers = []
 
 beforeEach(async () => {
   vi.useFakeTimers()
   localStorage.clear()
-  FakeRecognition.count = 0
-  FakeRecognition.last = null
-  window.webkitSpeechRecognition = FakeRecognition
-  loadedHandlers.forEach(handler => document.removeEventListener('visibilitychange', handler))
-  loadedHandlers = []
-  vi.resetModules()
-  // A fresh stt.js adds its own visibilitychange listener each load: remember it, so the next test can take it off
-  const original = document.addEventListener
-  const spy = vi.spyOn(document, 'addEventListener').mockImplementation(function (type, handler, options) {
-    if (type === 'visibilitychange') loadedHandlers.push(handler)
-    return original.call(this, type, handler, options)
-  })
-  try {
+  installFakeRecognition()
+  await importFreshStt(async () => {
     RetellScreen = (await import('../../components/RetellScreen.vue')).default
     CoreSpeakingCard = (await import('../../components/practice/CoreSpeakingCard.vue')).default
-  } finally {
-    spy.mockRestore()
-  }
+  })
 })
 afterEach(() => {
   vi.useRealTimers()
   resetVisibility()
-  delete window.webkitSpeechRecognition
+  removeFakeRecognition()
 })
 
 describe('RetellScreen in the background', () => {

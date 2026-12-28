@@ -11,7 +11,7 @@ vi.mock('vue-router', () => ({ useRouter: () => ({ push: vi.fn() }) }))
 vi.mock('../../composables/useDailyGoal', () => ({ useDailyGoal: () => ({ startTimer: vi.fn(), stopTimer: vi.fn() }) }))
 vi.mock('../../composables/useTaskChatLauncher', () => ({ useTaskChatLauncher: () => ({ startTaskChat: vi.fn() }) }))
 vi.mock('../../utils/tts', () => ({ playTTS: vi.fn(), stopTTS: vi.fn() }))
-vi.mock('../../utils/stt', () => ({ isSTTAvailable: () => false, listenOnce: vi.fn(), stopListening: vi.fn() }))
+vi.mock('../../utils/stt', async () => ({ isInterrupted: (await import('../helpers/webSpeech')).isInterrupted, isSTTAvailable: () => false, listenOnce: vi.fn(), stopListening: vi.fn() }))
 
 const PATTERN = {
   id: 'pattern:beginner:yao',
