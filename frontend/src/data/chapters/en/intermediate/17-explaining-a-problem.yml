@@ -13,6 +13,7 @@ meta:
     zh: "把問題講清楚：It's not working since、The issue seems to be、We've tried、The impact is，也學怎麼說發生什麼事、試過什麼、影響到哪裡。"
   icon: "build"
   order: 17
+  topics: [problem, work-report]
   level: intermediate
 
 words:
