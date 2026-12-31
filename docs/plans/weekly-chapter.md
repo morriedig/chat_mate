@@ -212,8 +212,8 @@ EOF
 - [x] Week 14 給回饋與接受回饋（giving & receiving feedback：What worked well… / One thing I'd change… / Have you considered…? / Thanks, that's helpful / 三明治法） — `14-feedback.yml`
 - [x] Week 15 電話與視訊會議（phone & video calls：You're on mute / Can you see my screen? / You broke up a bit / Let me share my screen / I'll drop off now） — `15-phone-video-calls.yml`
 - [x] Week 16 協調期限與工作量（negotiating deadlines：Would it work if… / The earliest I can do is… / If we push X, we can… / I can commit to… / What's flexible here?） — `16-negotiating-deadlines.yml`
-- [ ] Week 17 說明問題與狀況（explaining a problem：It's not working since… / The issue seems to be… / Here's what happened / We've tried… / The impact is…）
-- [ ] Week 18 報告數字與趨勢（presenting numbers：increased by / dropped to / roughly / compared to last quarter / doubled / a slight dip / peaked）
+- [x] Week 17 說明問題與狀況（explaining a problem：It's not working since… / The issue seems to be… / Here's what happened / We've tried… / The impact is…） — `17-explaining-a-problem.yml`
+- [x] Week 18 報告數字與趨勢（presenting numbers：increased by / dropped to / roughly / compared to last quarter / doubled / a slight dip / peaked） — `18-presenting-numbers.yml`
 - [ ] Week 19 開會時插話與拉回主題（meetings：Sorry to interrupt / Can I add something? / Let's get back to… / Let's take this offline / Can we park that?）
 - [ ] Week 20 會後確認與追蹤（following up：Just to recap… / Action items / Who's taking care of…? / I'll send a summary / Let me confirm…）
 - [ ] Week 21 出錯時道歉與補救（handling mistakes：That's on me / I should have… / Here's how I'll fix it / It won't happen again / Thanks for catching that）

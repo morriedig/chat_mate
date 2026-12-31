@@ -1,0 +1,431 @@
+# Chapter: Week 18 - Presenting Numbers & Trends
+# Phrases for telling people what a number did, how big the change was, and why.
+# Structure: Number -> Change -> Reason.
+meta:
+  id: presenting-numbers
+  title:
+    en: "Presenting Numbers & Trends"
+    ja: "数字と傾向の報告"
+    zh: "報告數字與趨勢"
+  description:
+    en: "Talk about numbers clearly: increased by, dropped to, roughly, compared to last quarter, doubled, a slight dip. Say what changed, how much and why."
+    ja: "数字を分かりやすく伝える。increased by、dropped to、roughly、compared to last quarter、doubled、a slight dip。何がどれだけ、なぜ変わったかを話します。"
+    zh: "把數字講清楚：increased by、dropped to、roughly、compared to last quarter、doubled、a slight dip，也學怎麼說變了什麼、變多少、為什麼。"
+  icon: "trending_up"
+  order: 18
+  level: intermediate
+
+words:
+  - id: number-change-reason
+    word:
+      en: "Number → Change → Reason"
+      ja: "数字 → 変化 → 理由"
+      zh: "數字 → 變化 → 原因"
+    reading: "NUM-ber, CHAYNJ, REE-zun"
+    phonetic: "/ˈnʌmbər tʃeɪndʒ ˈriːzn/"
+    description:
+      en: "A clear order for reporting a figure: say the number, say how it changed, then give the reason. One sentence each is enough."
+      ja: "数字を報告するときの分かりやすい順番：数字 → どう変わったか → 理由。それぞれ一文で十分。"
+      zh: "報告數字的清楚順序：先講數字、再講怎麼變、最後講原因。每段一句就夠。"
+    sentence:
+      en: "Sales were 120,000 dollars. That's up 10%. The new ad worked well."
+      ja: "売上は12万ドルでした。10%増えています。新しい広告が効きました。"
+      zh: "營收是十二萬美元，成長了一成，是因為新廣告效果不錯。"
+
+  - id: increased-by
+    word:
+      en: increased by
+      ja: 〜増えた
+      zh: 增加了
+    reading: "in-KREEST by"
+    phonetic: "/ɪnˈkriːst baɪ/"
+    description:
+      en: "'By' gives the size of the change. ✗ Sales increased to 15% → ✓ Sales increased by 15%. (Use 'to' for the new total.)"
+      ja: "by は変化の大きさを表す。✗ Sales increased to 15% → ✓ Sales increased by 15%（変化後の数字には to）"
+      zh: "by 後面接「變動的幅度」。✗ Sales increased to 15% → ✓ Sales increased by 15%（變動後的數字才用 to）"
+    sentence:
+      en: "Website traffic increased by 15% after we changed the homepage."
+      ja: "トップページを変えたあと、サイトのアクセスが15%増えました。"
+      zh: "改完首頁之後，網站流量增加了 15%。"
+
+  - id: dropped-to
+    word:
+      en: dropped to
+      ja: 〜に下がった
+      zh: 下滑到
+    reading: "DROPT too"
+    phonetic: "/drɑːpt tuː/"
+    description:
+      en: "'To' gives the new level. For the size of the drop, use 'by': dropped by 5 points, dropped to 80%."
+      ja: "to は変化後の数字。下がった幅は by：dropped by 5 points / dropped to 80%"
+      zh: "to 後面接「變動後的數字」。下降多少用 by：dropped by 5 points、dropped to 80%"
+    sentence:
+      en: "Our customer satisfaction score dropped to 78 this month."
+      ja: "今月、顧客満足度のスコアは78まで下がりました。"
+      zh: "這個月我們的客戶滿意度下滑到 78 分。"
+
+  - id: roughly
+    word:
+      en: roughly
+      ja: だいたい
+      zh: 大約
+    reading: "RUF-lee"
+    phonetic: "/ˈrʌfli/"
+    description:
+      en: "Use it before a number you did not check exactly. Similar: about, around, approximately (more formal)."
+      ja: "正確に確認していない数字の前に付ける。about、around も同じ意味。approximately は少し硬い。"
+      zh: "放在沒有精確核對過的數字前面。about、around 意思差不多，approximately 比較正式。"
+    sentence:
+      en: "We have roughly 2,000 active users, but I'll confirm the exact number."
+      ja: "アクティブユーザーはだいたい2,000人ですが、正確な数字は確認します。"
+      zh: "活躍使用者大約兩千人，確切數字我再確認。"
+
+  - id: compared-to-last-quarter
+    word:
+      en: compared to last quarter
+      ja: 前の四半期と比べて
+      zh: 跟上一季相比
+    reading: "kum-PAIRD too last KWOR-ter"
+    phonetic: "/kəmˈperd tuː læst ˈkwɔːrtər/"
+    description:
+      en: "Gives a point of comparison so the number means something. Also: compared to last year, compared to the same month."
+      ja: "比べる対象を示して、数字に意味を持たせる。compared to last year、compared to the same month なども使える。"
+      zh: "給數字一個比較的基準，數字才有意義。也可以說 compared to last year、compared to the same month。"
+    sentence:
+      en: "Compared to last quarter, our costs are about the same."
+      ja: "前の四半期と比べると、コストはほぼ同じです。"
+      zh: "跟上一季相比，我們的成本差不多。"
+
+  - id: year-over-year
+    word:
+      en: year over year
+      ja: 前年比
+      zh: 年成長・與去年同期相比
+    reading: "YEER OH-ver YEER"
+    phonetic: "/ˈjɪr ˈoʊvər ˈjɪr/"
+    description:
+      en: "Compares this period with the same period last year. Often shortened to YoY. Month over month = MoM."
+      ja: "今期を前年の同じ時期と比べる。YoY と略すことが多い。前月比は month over month（MoM）。"
+      zh: "拿這段期間跟去年同期比。常縮寫成 YoY，跟上個月比則是 month over month（MoM）。"
+    sentence:
+      en: "Revenue is up 8% year over year, mostly from returning customers."
+      ja: "売上は前年比で8%増えていて、主にリピーターのおかげです。"
+      zh: "營收比去年同期成長 8%，主要來自回頭客。"
+
+  - id: doubled
+    word:
+      en: doubled
+      ja: 2倍になった
+      zh: 變成兩倍
+    reading: "DUB-uld"
+    phonetic: "/ˈdʌbld/"
+    description:
+      en: "Became twice as big. No 'by' needed: ✗ doubled by two times → ✓ doubled. Also: tripled, halved."
+      ja: "2倍になった。by は不要：✗ doubled by two times → ✓ doubled。tripled（3倍）、halved（半分）も同じ形。"
+      zh: "變成原本的兩倍，不用再加 by。✗ doubled by two times → ✓ doubled。三倍是 tripled，減半是 halved。"
+    sentence:
+      en: "The number of app downloads doubled in just two weeks."
+      ja: "アプリのダウンロード数は、わずか2週間で2倍になりました。"
+      zh: "App 的下載數在短短兩週內變成兩倍。"
+
+  - id: a-sharp-increase
+    word:
+      en: a sharp increase
+      ja: 急激な増加
+      zh: 大幅成長
+    reading: "uh SHARP IN-krees"
+    phonetic: "/ə ʃɑːrp ˈɪnkriːs/"
+    description:
+      en: "A big, fast rise. As a noun, say 'an increase in' something: ✗ an increase of sales → ✓ an increase in sales."
+      ja: "大きくて速い上昇。名詞なら an increase in ＋ 対象：✗ an increase of sales → ✓ an increase in sales"
+      zh: "又大又快的上升。當名詞時，「什麼增加」用 in：✗ an increase of sales → ✓ an increase in sales"
+    sentence:
+      en: "We saw a sharp increase in orders right after the holiday sale started."
+      ja: "セールが始まった直後に、注文が急激に増えました。"
+      zh: "假期特賣一開始，訂單就大幅成長。"
+
+  - id: a-slight-dip
+    word:
+      en: a slight dip
+      ja: わずかな下落
+      zh: 小幅下滑
+    reading: "uh SLYT DIP"
+    phonetic: "/ə slaɪt ˈdɪp/"
+    description:
+      en: "A small, short drop that is not a big worry. Good for bad news you want to say calmly: 'a slight dip in sales'."
+      ja: "小さくて短い下がり方で、心配するほどではない。悪い数字を落ち着いて伝えたいときに便利。"
+      zh: "小小的、短暫的下滑，不用太擔心。想平靜地講壞消息時很好用。"
+    sentence:
+      en: "There was a slight dip in sign-ups last week because of the typhoon."
+      ja: "先週は台風の影響で、新規登録がわずかに減りました。"
+      zh: "上週因為颱風，註冊人數小幅下滑。"
+
+  - id: peaked-at
+    word:
+      en: peaked at
+      ja: 〜でピークになった
+      zh: 最高來到
+    reading: "PEEKT at"
+    phonetic: "/piːkt æt/"
+    description:
+      en: "Reached the highest point, then usually came down. 'At' is followed by the number: peaked at 5,000 visitors."
+      ja: "最高点に達した（そのあと下がることが多い）。at の後ろに数字：peaked at 5,000 visitors"
+      zh: "到達最高點，之後通常會下來。at 後面接那個最高的數字：peaked at 5,000 visitors"
+    sentence:
+      en: "Daily visitors peaked at 5,000 on the day of the live stream."
+      ja: "ライブ配信の日、1日の訪問者数は5,000人でピークになりました。"
+      zh: "直播那天，單日訪客最高來到 5,000 人。"
+
+  - id: remained-flat
+    word:
+      en: remained flat
+      ja: 横ばいだった
+      zh: 持平
+    reading: "ree-MAYND FLAT"
+    phonetic: "/rɪˈmeɪnd flæt/"
+    description:
+      en: "Did not go up or down. Also: stayed the same, stayed steady. Use an adjective after 'remained': ✗ remained flatly."
+      ja: "上がりも下がりもしなかった。stayed the same、stayed steady も同じ意味。remained の後ろは形容詞。"
+      zh: "沒有上升也沒有下降。stayed the same、stayed steady 意思相近。remained 後面接形容詞。"
+    sentence:
+      en: "Our monthly sales remained flat from March to May."
+      ja: "月ごとの売上は、3月から5月まで横ばいでした。"
+      zh: "我們每月的銷售額從三月到五月都持平。"
+
+  - id: on-average
+    word:
+      en: on average
+      ja: 平均すると
+      zh: 平均來說
+    reading: "on AV-rij"
+    phonetic: "/ɑːn ˈævrɪdʒ/"
+    description:
+      en: "Gives the typical number, not the highest or lowest. Usually at the start of the sentence."
+      ja: "最大・最小ではなく、ふつうの数字を示す。文頭で使うことが多い。"
+      zh: "講的是一般的數字，不是最高或最低。通常放在句首。"
+    sentence:
+      en: "On average, each customer orders twice a month."
+      ja: "平均すると、お客様1人あたり月に2回注文しています。"
+      zh: "平均來說，每位客戶一個月下兩次訂單。"
+
+  - id: account-for
+    word:
+      en: account for
+      ja: 〜を占める
+      zh: 佔了
+    reading: "uh-KOWNT for"
+    phonetic: "/əˈkaʊnt fɔːr/"
+    description:
+      en: "Shows what share of the total something makes up: 'Mobile accounts for 60% of traffic.' No -ing needed."
+      ja: "全体の中で占める割合を表す：Mobile accounts for 60% of traffic."
+      zh: "表示某部分佔整體的多少比例：Mobile accounts for 60% of traffic."
+    sentence:
+      en: "Orders from Japan account for about a third of our total sales."
+      ja: "日本からの注文が、売上全体のおよそ3分の1を占めています。"
+      zh: "來自日本的訂單大約佔了我們總銷售額的三分之一。"
+
+  - id: the-main-driver
+    word:
+      en: the main driver
+      ja: 主な要因
+      zh: 主要原因
+    reading: "thuh MAYN DRY-ver"
+    phonetic: "/ðə meɪn ˈdraɪvər/"
+    description:
+      en: "The biggest reason behind a change in a number. Use it with 'of': 'The main driver of the growth was…'"
+      ja: "数字が変わった一番大きな理由。of と一緒に：The main driver of the growth was…"
+      zh: "讓數字變動的最大原因，後面常接 of：The main driver of the growth was…"
+    sentence:
+      en: "The main driver of the drop was the price increase in April."
+      ja: "下落の主な要因は、4月の値上げでした。"
+      zh: "下滑的主要原因是四月的漲價。"
+
+  - id: in-line-with
+    word:
+      en: in line with
+      ja: 〜と一致して
+      zh: 符合・跟…差不多
+    reading: "in LYN with"
+    phonetic: "/ɪn ˈlaɪn wɪð/"
+    description:
+      en: "Matches what you expected or planned. 'The result is in line with our forecast.'"
+      ja: "予想や計画どおりであること：The result is in line with our forecast."
+      zh: "結果跟預期或計畫一致：The result is in line with our forecast."
+    sentence:
+      en: "This month's numbers are in line with our forecast."
+      ja: "今月の数字は、予測どおりです。"
+      zh: "這個月的數字跟我們的預測差不多。"
+
+chat:
+  conversations:
+    - id: numbers-1-monthly-meeting
+      title:
+        en: "Monthly Sales Meeting"
+        ja: "月次の売上会議"
+        zh: "月會報告銷售"
+      messages:
+        - role: partner
+          text:
+            en: "Okay, let's start with sales. How did we do in June?"
+            ja: "では、売上から始めましょう。6月はどうでしたか？"
+            zh: "好，我們先從銷售開始。六月狀況如何？"
+        - role: user
+          text:
+            en: "Sales increased by 12%, and we had roughly 800 new customers."
+            ja: "売上は12%増えて、新規のお客様はだいたい800人でした。"
+            zh: "銷售增加了 12%，新客戶大約有 800 位。"
+        - role: partner
+          text:
+            en: "That's great. How does it look compared to last quarter?"
+            ja: "いいですね。前の四半期と比べるとどうですか？"
+            zh: "很好。那跟上一季相比呢？"
+        - role: user
+          text:
+            en: "Compared to last quarter, we're up 8%. It's in line with our forecast."
+            ja: "前の四半期と比べると8%増です。予測どおりでした。"
+            zh: "跟上一季相比成長了 8%，跟我們的預測差不多。"
+        - role: partner
+          text:
+            en: "What was the main driver?"
+            ja: "主な要因は何でしたか？"
+            zh: "主要原因是什麼？"
+        - role: user
+          text:
+            en: "The main driver was the new online store. Online orders now account for 40% of sales."
+            ja: "主な要因は新しいオンラインストアです。オンライン注文が売上の4割を占めるようになりました。"
+            zh: "主要原因是新的線上商店。現在線上訂單佔了銷售的 40%。"
+
+    - id: numbers-2-bad-news
+      title:
+        en: "Explaining a Drop"
+        ja: "数字の下落を説明する"
+        zh: "解釋數字下滑"
+      messages:
+        - role: partner
+          text:
+            en: "I noticed the chart. Did something happen to our website traffic?"
+            ja: "グラフを見たんですが、サイトのアクセスに何かありましたか？"
+            zh: "我看到圖表了，網站流量是不是發生了什麼事？"
+        - role: user
+          text:
+            en: "Yes, there was a slight dip in the second week. Daily visitors dropped to about 3,000."
+            ja: "はい、2週目にわずかな落ち込みがありました。1日の訪問者数が3,000人くらいまで下がったんです。"
+            zh: "有，第二週有小幅下滑，單日訪客降到大約 3,000 人。"
+        - role: partner
+          text:
+            en: "Was that a one-time thing?"
+            ja: "一時的なものでしたか？"
+            zh: "那只是一次性的嗎？"
+        - role: user
+          text:
+            en: "I think so. The week after, it was back to normal. On average, we get 4,000 visitors a day."
+            ja: "そう思います。翌週には元に戻りました。平均すると1日4,000人です。"
+            zh: "我想是。隔週就恢復正常了。平均來說，我們一天有 4,000 位訪客。"
+        - role: partner
+          text:
+            en: "And the sign-ups? Same story?"
+            ja: "登録数はどうですか？同じ状況ですか？"
+            zh: "那註冊人數呢？也一樣嗎？"
+        - role: user
+          text:
+            en: "No, sign-ups remained flat. Compared to last quarter, there's almost no change."
+            ja: "いえ、登録数は横ばいでした。前の四半期と比べても、ほとんど変わっていません。"
+            zh: "不會，註冊人數持平。跟上一季相比，幾乎沒有變化。"
+
+    - id: numbers-3-campaign-results
+      title:
+        en: "Campaign Results"
+        ja: "キャンペーンの結果"
+        zh: "活動成果報告"
+      messages:
+        - role: partner
+          text:
+            en: "Thanks for joining. How did the holiday campaign go?"
+            ja: "ご参加ありがとうございます。連休のキャンペーンはどうでしたか？"
+            zh: "謝謝你來。假期活動成果怎麼樣？"
+        - role: user
+          text:
+            en: "Really well. We saw a sharp increase in orders, and downloads doubled in two weeks."
+            ja: "とても良かったです。注文が急激に増えて、ダウンロード数は2週間で2倍になりました。"
+            zh: "非常好。訂單大幅成長，下載數兩週內變成兩倍。"
+        - role: partner
+          text:
+            en: "Wow. When did it peak?"
+            ja: "すごい。ピークはいつでしたか？"
+            zh: "哇。最高點是什麼時候？"
+        - role: user
+          text:
+            en: "It peaked at 6,000 orders on the last Saturday, and then slowly came down."
+            ja: "最後の土曜日に注文が6,000件でピークになって、そのあとゆっくり落ち着きました。"
+            zh: "最後一個週六來到最高，有 6,000 筆訂單，之後慢慢降下來。"
+        - role: partner
+          text:
+            en: "Is the growth good compared to last year?"
+            ja: "去年と比べても良い伸びですか？"
+            zh: "跟去年比，成長算不錯嗎？"
+        - role: user
+          text:
+            en: "Yes, we're up 25% year over year. Customers from Japan account for roughly a third of that."
+            ja: "はい、前年比で25%増です。そのうち日本のお客様がだいたい3分の1を占めています。"
+            zh: "是的，比去年同期成長 25%，其中日本客戶大約佔了三分之一。"
+
+quiz:
+  questionsPerRound: 5
+  xpReward: 25
+  cloze:
+    - sentence: "Our sales ___ 15% after we launched the new product."
+      options: ["increased by", "dropped to", "peaked at", "account for"]
+      answer: "increased by"
+      explain:
+        en: "15% is the size of the rise, so use 'by': 'increased by 15%'. Use 'to' only for the new total."
+        ja: "15%は増えた幅なので by を使う：increased by 15%。to は変化後の数字のとき。"
+        zh: "15% 是增加的幅度，所以用 by：increased by 15%。變動後的數字才用 to。"
+    - sentence: "Customer satisfaction ___ 78 this month, down from 85."
+      options: ["dropped to", "increased by", "doubled", "remained flat"]
+      answer: "dropped to"
+      explain:
+        en: "78 is the new level after the fall, so 'dropped to 78'."
+        ja: "78は下がったあとの数字なので dropped to 78。"
+        zh: "78 是下降後的新數字，所以用 dropped to 78。"
+    - sentence: "We have ___ 2,000 active users, but I'll check the exact number."
+      options: ["roughly", "on average", "in line with", "year over year"]
+      answer: "roughly"
+      explain:
+        en: "You are not sure of the exact number, so 'roughly' (about) goes before it."
+        ja: "正確な数字は未確認なので、数字の前に roughly（だいたい）。"
+        zh: "還沒確認精確數字，所以在數字前面加 roughly（大約）。"
+    - sentence: "___, our costs are about the same, but revenue is higher."
+      options: ["Compared to last quarter", "A slight dip", "The main driver", "Peaked at"]
+      answer: "Compared to last quarter"
+      explain:
+        en: "You are comparing this period with the one before it, so 'Compared to last quarter' starts the sentence."
+        ja: "今期と前の期を比べているので、文頭に Compared to last quarter。"
+        zh: "是拿這一季跟前一季比，所以句首用 Compared to last quarter。"
+    - sentence: "The number of downloads ___ in just two weeks. We had 500, and now it's 1,000."
+      options: ["doubled", "remained flat", "dropped to", "accounts for"]
+      answer: "doubled"
+      explain:
+        en: "500 became 1,000 — twice as big — so 'doubled'. No 'by' is needed."
+        ja: "500が1,000になったので2倍、doubled。by は不要。"
+        zh: "500 變成 1,000 就是兩倍，用 doubled，不用加 by。"
+    - sentence: "There was ___ in sign-ups last week, but nothing to worry about."
+      options: ["a slight dip", "a sharp increase", "the main driver", "year over year"]
+      answer: "a slight dip"
+      explain:
+        en: "The drop was small and not worrying, so 'a slight dip'."
+        ja: "小さくて心配のいらない下がり方なので a slight dip。"
+        zh: "下滑幅度小、不用擔心，所以用 a slight dip。"
+    - sentence: "Daily visitors ___ 5,000 on the day of the live stream."
+      options: ["peaked at", "increased by", "remained flat", "in line with"]
+      answer: "peaked at"
+      explain:
+        en: "5,000 was the highest point, so 'peaked at 5,000'."
+        ja: "5,000が最高点なので peaked at 5,000。"
+        zh: "5,000 是最高點，所以用 peaked at 5,000。"
+    - sentence: "___, each customer orders twice a month. Some order more, some less."
+      options: ["On average", "Roughly", "A sharp increase", "Account for"]
+      answer: "On average"
+      explain:
+        en: "You give the typical number, not the highest or lowest — 'On average' at the start."
+        ja: "最大でも最小でもない、ふつうの数字なので文頭に On average。"
+        zh: "講的是一般的數字，不是最高也不是最低，句首用 On average。"
